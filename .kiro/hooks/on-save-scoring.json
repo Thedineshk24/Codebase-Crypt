@@ -1,15 +1,17 @@
 {
+  "version": "v1",
   "hooks": [
     {
-      "name": "Run tests on scoring.ts save",
-      "event": "file:save",
-      "filters": {
-        "path": "src/lib/scoring.ts"
-      },
+      "name": "Scoring tests on save",
+      "description": "Runs the scoring and classification test suite (unit + fast-check properties) whenever the agent saves the scoring module or its tests.",
+      "enabled": true,
+      "trigger": "PostFileSave",
+      "matcher": "src/lib/scoring(\\.test)?\\.ts$",
       "action": {
         "type": "command",
-        "command": "npm test"
-      }
+        "command": "npx vitest run src/lib/scoring.test.ts"
+      },
+      "timeout": 120
     }
   ]
 }

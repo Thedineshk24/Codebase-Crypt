@@ -2,7 +2,7 @@ import type { HauntingType, HauntingGrade, CryptNode } from '@/types'
 
 export const ENTRYPOINT_REGEX = /(?:^|\/)(?:index|page|layout|main|app)\.|\.(config|test|spec)\./
 
-/** Min-max normalization to [0, 1]. Zero variance (or empty) input yields zeros. */
+/** Min-max normalization to [0, 1]. Zero-variance (or empty) input yields zeros. */
 export function normalize(values: number[]): number[] {
   if (values.length === 0) return []
   let min = Infinity
