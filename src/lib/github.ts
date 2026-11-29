@@ -39,8 +39,13 @@ export interface FileEntry {
 }
 
 export interface FileTreeResult {
+  /** Displayed files: the 120 largest source files */
   files: FileEntry[]
   truncated: boolean
+  /** Every blob path in the repository, for the reference scan */
+  allPaths: string[]
+  /** True when the Git Trees API itself truncated the listing */
+  treeTruncated: boolean
 }
 
 export type GitHubError =
@@ -77,6 +82,8 @@ export async function fetchFileTree(owner: string, repo: string): Promise<FileTr
   return {
     files: sourceFiles.slice(0, 120),
     truncated,
+    allPaths: tree.filter(item => item.type === 'blob').map(item => item.path),
+    treeTruncated: data.truncated === true,
   }
 }
 
@@ -97,10 +104,13 @@ export async function fetchCommitHistory(
   const ninetyDaysAgo = new Date(now - 90 * 24 * 60 * 60 * 1000)
 
   if (process.env.GITHUB_TOKEN) {
-    // GraphQL batching: 40 files per request
+    // GraphQL batching: 40 files per request, batches in parallel (3 for a 120-file Crypt)
     const BATCH_SIZE = 40
+    const batches: string[][] = []
     for (let batchStart = 0; batchStart < paths.length; batchStart += BATCH_SIZE) {
-      const batch = paths.slice(batchStart, batchStart + BATCH_SIZE)
+      batches.push(paths.slice(batchStart, batchStart + BATCH_SIZE))
+    }
+    await Promise.all(batches.map(async batch => {
 
       const fields = batch
         .map((path, i) => {
@@ -128,7 +138,7 @@ export async function fetchCommitHistory(
 
       if (!res.ok) {
         // Fall back to REST for this batch on failure
-        break
+        return
       }
 
       const json = await res.json()
@@ -152,7 +162,7 @@ export async function fetchCommitHistory(
 
         result.set(path, { commits90d, daysSinceLastEdit })
       })
-    }
+    }))
 
     // If all batches succeeded, return
     if (result.size >= paths.length) return result

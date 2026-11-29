@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { fetchFileTree, fetchCommitHistory } from '@/lib/github'
 import { normalize, scoreFile, classifyFile, computeHauntingGrade } from '@/lib/scoring'
+import { fetchRawFile } from '@/lib/raw-file'
+import { scanReferences } from '@/lib/refs'
 import type { CryptNode, CryptData } from '@/types'
 
 export async function GET(request: NextRequest) {
@@ -39,11 +41,20 @@ export async function GET(request: NextRequest) {
     )
   }
 
-  const { files, truncated } = fileTree
+  const { files, truncated, allPaths, treeTruncated } = fileTree
   const paths = files.map(f => f.path)
 
   // Fetch commit history
-  const commitMap = await fetchCommitHistory(owner, repo, paths)
+  // Commit history (GitHub API) and the reference scan (raw.githubusercontent.com) run in parallel
+  const [commitMap, scan] = await Promise.all([
+    fetchCommitHistory(owner, repo, paths),
+    scanReferences({
+      allPaths,
+      displayedPaths: paths,
+      treeTruncated,
+      fetchBody: (p, signal) => fetchRawFile(owner, repo, p, signal),
+    }),
+  ])
 
   const infos = files.map(f => commitMap.get(f.path) ?? { commits90d: 0, daysSinceLastEdit: 0 })
   const historyAvailable = infos.every(i => i.historyAvailable !== false)
@@ -66,10 +77,15 @@ export async function GET(request: NextRequest) {
     const todoCount: number = 0
 
     const score = scoreFile({ churnNorm, ageNorm, sizeNorm, todoCount })
-    const type = classifyFile({ score, churnNorm, ageNorm, commits90d, todoCount, path: file.path })
+    const inboundRefs = scan.inboundRefs.get(file.path) ?? 0
+    const ghostEligible = scan.ghostEligible.get(file.path) ?? false
+    const type = classifyFile({
+      score, churnNorm, ageNorm, commits90d, todoCount, path: file.path, inboundRefs, ghostEligible,
+    })
 
     // Build reasons
     const reasons: string[] = []
+    if (type === 'ghost') reasons.push('No file imports this')
     if (!historyAvailable) {
       reasons.push('Commit history unavailable (no GITHUB_TOKEN)')
     } else {
@@ -92,6 +108,7 @@ export async function GET(request: NextRequest) {
         sizeBytes: file.sizeBytes,
         commits90d,
         daysSinceLastEdit,
+        inboundRefs,
       },
       score,
       type,
@@ -109,6 +126,7 @@ export async function GET(request: NextRequest) {
     hauntingGrade,
     truncated,
     analyzedAt: Date.now(),
+    ghostDetection: scan.ghostDetection,
   }
 
   return NextResponse.json(cryptData, {

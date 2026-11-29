@@ -1,6 +1,7 @@
 import type { HauntingType, HauntingGrade, CryptNode } from '@/types'
+import { ENTRYPOINT_REGEX, ghostExclusion } from './refs/exclusions'
 
-export const ENTRYPOINT_REGEX = /(?:^|\/)(?:index|page|layout|main|app)\.|\.(config|test|spec)\./
+export { ENTRYPOINT_REGEX }
 
 /** Min-max normalization to [0, 1]. Zero-variance (or empty) input yields zeros. */
 export function normalize(values: number[]): number[] {
@@ -31,6 +32,11 @@ export function scoreFile(params: {
   )
 }
 
+/**
+ * Pure classification. A Ghost needs all of: no inbound references, Ghost eligibility from
+ * the reference scan, no commits in 90 days, and age in the oldest 30% (ADR 0001).
+ * Missing reference data means "not a Ghost".
+ */
 export function classifyFile(params: {
   score: number
   churnNorm: number
@@ -38,10 +44,19 @@ export function classifyFile(params: {
   commits90d: number
   todoCount: number
   path: string
+  /** Files that import or reference this one; undefined when unknown */
+  inboundRefs?: number
+  /** From the reference scan; false (or unknown) means this file can never be a Ghost */
+  ghostEligible?: boolean
 }): HauntingType {
-  const isEntrypoint = ENTRYPOINT_REGEX.test(params.path)
+  const isGhost =
+    params.inboundRefs === 0 &&
+    params.ghostEligible === true &&
+    params.commits90d === 0 &&
+    params.ageNorm >= 0.7 &&
+    ghostExclusion(params.path) === null
   if (params.churnNorm >= 0.6 && params.score >= 60) return 'cursed-relic'
-  if (params.commits90d === 0 && params.ageNorm >= 0.7 && !isEntrypoint) return 'ghost'
+  if (isGhost) return 'ghost'
   if (params.score >= 35 || params.todoCount >= 3) return 'tombstone'
   return 'healthy'
 }

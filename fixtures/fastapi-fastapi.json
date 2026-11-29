@@ -9,7 +9,8 @@
         "path": "docs/en/docs/release-notes.md",
         "sizeBytes": 742261,
         "commits90d": 20,
-        "daysSinceLastEdit": 10
+        "daysSinceLastEdit": 10,
+        "inboundRefs": 0
       },
       "score": 100,
       "type": "cursed-relic",
@@ -27,10 +28,11 @@
         "path": "tests/test_include_router_defaults_overrides.py",
         "sizeBytes": 394863,
         "commits90d": 0,
-        "daysSinceLastEdit": 293
+        "daysSinceLastEdit": 293,
+        "inboundRefs": 0
       },
       "score": 83,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 293 days ago"
@@ -45,7 +47,8 @@
         "path": "fastapi/routing.py",
         "sizeBytes": 277959,
         "commits90d": 10,
-        "daysSinceLastEdit": 10
+        "daysSinceLastEdit": 10,
+        "inboundRefs": 11
       },
       "score": 45,
       "type": "tombstone",
@@ -62,7 +65,8 @@
         "path": "fastapi/applications.py",
         "sizeBytes": 198556,
         "commits90d": 6,
-        "daysSinceLastEdit": 10
+        "daysSinceLastEdit": 10,
+        "inboundRefs": 0
       },
       "score": 28,
       "type": "healthy",
@@ -79,10 +83,11 @@
         "path": "tests/test_generate_unique_id_function.py",
         "sizeBytes": 76760,
         "commits90d": 0,
-        "daysSinceLastEdit": 293
+        "daysSinceLastEdit": 293,
+        "inboundRefs": 0
       },
       "score": 68,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 293 days ago"
@@ -97,7 +102,8 @@
         "path": "fastapi/param_functions.py",
         "sizeBytes": 76369,
         "commits90d": 4,
-        "daysSinceLastEdit": 14
+        "daysSinceLastEdit": 14,
+        "inboundRefs": 1
       },
       "score": 16,
       "type": "healthy",
@@ -114,7 +120,8 @@
         "path": "docs/en/data/translation_reviewers.yml",
         "sizeBytes": 68035,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 34,
       "type": "healthy",
@@ -131,10 +138,11 @@
         "path": "tests/test_application.py",
         "sizeBytes": 58296,
         "commits90d": 0,
-        "daysSinceLastEdit": 293
+        "daysSinceLastEdit": 293,
+        "inboundRefs": 0
       },
       "score": 67,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 293 days ago"
@@ -149,7 +157,8 @@
         "path": "fastapi/dependencies/utils.py",
         "sizeBytes": 57721,
         "commits90d": 20,
-        "daysSinceLastEdit": 11
+        "daysSinceLastEdit": 11,
+        "inboundRefs": 2
       },
       "score": 67,
       "type": "cursed-relic",
@@ -166,7 +175,8 @@
         "path": "tests/test_response_model_as_return_annotation.py",
         "sizeBytes": 51969,
         "commits90d": 0,
-        "daysSinceLastEdit": 166
+        "daysSinceLastEdit": 166,
+        "inboundRefs": 0
       },
       "score": 37,
       "type": "tombstone",
@@ -183,7 +193,8 @@
         "path": "docs/hi/docs/deployment/docker.md",
         "sizeBytes": 46716,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -200,7 +211,8 @@
         "path": "docs/uk/docs/deployment/docker.md",
         "sizeBytes": 46013,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -217,7 +229,8 @@
         "path": "docs/ru/docs/deployment/docker.md",
         "sizeBytes": 44603,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -234,7 +247,8 @@
         "path": "tests/test_frontend.py",
         "sizeBytes": 42856,
         "commits90d": 3,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -251,7 +265,8 @@
         "path": "docs/hi/docs/async.md",
         "sizeBytes": 42121,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -268,7 +283,8 @@
         "path": "docs/hi/docs/alternatives.md",
         "sizeBytes": 41294,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -285,7 +301,8 @@
         "path": "tests/test_request_params/test_form/test_nullable_and_defaults.py",
         "sizeBytes": 39766,
         "commits90d": 6,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 20,
       "type": "healthy",
@@ -302,7 +319,8 @@
         "path": "docs/hi/docs/index.md",
         "sizeBytes": 38895,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -319,7 +337,8 @@
         "path": "docs/ru/docs/async.md",
         "sizeBytes": 38867,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -336,7 +355,8 @@
         "path": "tests/test_openapi_separate_input_output_schemas.py",
         "sizeBytes": 38073,
         "commits90d": 1,
-        "daysSinceLastEdit": 13
+        "daysSinceLastEdit": 13,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -353,7 +373,8 @@
         "path": "docs/ru/docs/alternatives.md",
         "sizeBytes": 37940,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -370,7 +391,8 @@
         "path": "docs/uk/docs/alternatives.md",
         "sizeBytes": 37930,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -387,7 +409,8 @@
         "path": "docs/ja/docs/deployment/docker.md",
         "sizeBytes": 37662,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -404,7 +427,8 @@
         "path": "docs/uk/docs/async.md",
         "sizeBytes": 37535,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -421,10 +445,11 @@
         "path": "tests/test_schema_extra_examples.py",
         "sizeBytes": 35532,
         "commits90d": 0,
-        "daysSinceLastEdit": 284
+        "daysSinceLastEdit": 284,
+        "inboundRefs": 0
       },
       "score": 64,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 284 days ago"
@@ -439,7 +464,8 @@
         "path": "docs/hi/docs/deployment/concepts.md",
         "sizeBytes": 35240,
         "commits90d": 0,
-        "daysSinceLastEdit": 137
+        "daysSinceLastEdit": 137,
+        "inboundRefs": 0
       },
       "score": 30,
       "type": "healthy",
@@ -456,7 +482,8 @@
         "path": "tests/test_router_include_context.py",
         "sizeBytes": 35008,
         "commits90d": 1,
-        "daysSinceLastEdit": 45
+        "daysSinceLastEdit": 45,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -473,7 +500,8 @@
         "path": "docs/ru/docs/index.md",
         "sizeBytes": 34910,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -490,7 +518,8 @@
         "path": "docs/uk/docs/index.md",
         "sizeBytes": 34771,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -507,9 +536,10 @@
         "path": "docs/ko/docs/deployment/docker.md",
         "sizeBytes": 33507,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -524,7 +554,8 @@
         "path": "docs/en/data/people.yml",
         "sizeBytes": 33502,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 33,
       "type": "healthy",
@@ -541,7 +572,8 @@
         "path": "docs/de/docs/deployment/docker.md",
         "sizeBytes": 33114,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -558,9 +590,10 @@
         "path": "docs/fr/docs/deployment/docker.md",
         "sizeBytes": 33033,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -575,7 +608,8 @@
         "path": "docs/hi/docs/tutorial/bigger-applications.md",
         "sizeBytes": 31799,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -592,7 +626,8 @@
         "path": "tests/test_request_params/test_file/test_nullable_and_defaults.py",
         "sizeBytes": 31614,
         "commits90d": 6,
-        "daysSinceLastEdit": 38
+        "daysSinceLastEdit": 38,
+        "inboundRefs": 0
       },
       "score": 20,
       "type": "healthy",
@@ -609,9 +644,10 @@
         "path": "docs/pt/docs/deployment/docker.md",
         "sizeBytes": 31598,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -626,7 +662,8 @@
         "path": "docs/ru/docs/tutorial/bigger-applications.md",
         "sizeBytes": 31594,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -643,9 +680,10 @@
         "path": "docs/es/docs/deployment/docker.md",
         "sizeBytes": 31426,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -660,9 +698,10 @@
         "path": "docs/ja/docs/alternatives.md",
         "sizeBytes": 31324,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -677,7 +716,8 @@
         "path": "docs/uk/docs/deployment/concepts.md",
         "sizeBytes": 30376,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 33,
       "type": "healthy",
@@ -694,7 +734,8 @@
         "path": "docs/ru/docs/deployment/concepts.md",
         "sizeBytes": 30374,
         "commits90d": 0,
-        "daysSinceLastEdit": 148
+        "daysSinceLastEdit": 148,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -711,7 +752,8 @@
         "path": "tests/test_union_form_normalization.py",
         "sizeBytes": 30311,
         "commits90d": 6,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 20,
       "type": "healthy",
@@ -728,9 +770,10 @@
         "path": "docs/tr/docs/deployment/docker.md",
         "sizeBytes": 30270,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
-      "score": 21,
+      "score": 22,
       "type": "healthy",
       "reasons": [
         "No commits in 90 days"
@@ -745,7 +788,8 @@
         "path": "fastapi/params.py",
         "sizeBytes": 29896,
         "commits90d": 4,
-        "daysSinceLastEdit": 14
+        "daysSinceLastEdit": 14,
+        "inboundRefs": 6
       },
       "score": 13,
       "type": "healthy",
@@ -762,7 +806,8 @@
         "path": "docs/ja/docs/index.md",
         "sizeBytes": 29882,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -779,7 +824,8 @@
         "path": "tests/test_dependency_concurrency.py",
         "sizeBytes": 29478,
         "commits90d": 1,
-        "daysSinceLastEdit": 14
+        "daysSinceLastEdit": 14,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -796,7 +842,8 @@
         "path": "docs/uk/docs/tutorial/bigger-applications.md",
         "sizeBytes": 29264,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -813,7 +860,8 @@
         "path": "fastapi/openapi/utils.py",
         "sizeBytes": 29114,
         "commits90d": 3,
-        "daysSinceLastEdit": 38
+        "daysSinceLastEdit": 38,
+        "inboundRefs": 3
       },
       "score": 10,
       "type": "healthy",
@@ -830,7 +878,8 @@
         "path": "docs/en/docs/deployment/docker.md",
         "sizeBytes": 28940,
         "commits90d": 0,
-        "daysSinceLastEdit": 127
+        "daysSinceLastEdit": 127,
+        "inboundRefs": 0
       },
       "score": 27,
       "type": "healthy",
@@ -847,7 +896,8 @@
         "path": "docs/ja/docs/async.md",
         "sizeBytes": 28667,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -864,7 +914,8 @@
         "path": "docs/ko/docs/async.md",
         "sizeBytes": 28185,
         "commits90d": 1,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -881,7 +932,8 @@
         "path": "docs/de/docs/async.md",
         "sizeBytes": 27966,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -898,7 +950,8 @@
         "path": "docs/fr/docs/async.md",
         "sizeBytes": 27664,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -915,7 +968,8 @@
         "path": "docs/fr/docs/index.md",
         "sizeBytes": 27633,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -932,7 +986,8 @@
         "path": "tests/test_request_params/test_nullable_and_defaults.py",
         "sizeBytes": 27552,
         "commits90d": 2,
-        "daysSinceLastEdit": 40
+        "daysSinceLastEdit": 40,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -949,7 +1004,8 @@
         "path": "docs/hi/docs/tutorial/query-params-str-validations.md",
         "sizeBytes": 27507,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -966,7 +1022,8 @@
         "path": "docs/de/docs/index.md",
         "sizeBytes": 27490,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -983,7 +1040,8 @@
         "path": "docs/uk/docs/tutorial/query-params-str-validations.md",
         "sizeBytes": 27463,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1000,7 +1058,8 @@
         "path": "docs/ko/docs/index.md",
         "sizeBytes": 27411,
         "commits90d": 1,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1017,7 +1076,8 @@
         "path": "docs/fr/docs/alternatives.md",
         "sizeBytes": 27288,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1034,7 +1094,8 @@
         "path": "docs/tr/docs/index.md",
         "sizeBytes": 27037,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1051,7 +1112,8 @@
         "path": "docs/ko/docs/alternatives.md",
         "sizeBytes": 26897,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1068,7 +1130,8 @@
         "path": "docs/de/docs/alternatives.md",
         "sizeBytes": 26663,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1085,7 +1148,8 @@
         "path": "docs/pt/docs/index.md",
         "sizeBytes": 26634,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1102,7 +1166,8 @@
         "path": "docs/es/docs/index.md",
         "sizeBytes": 26535,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1119,7 +1184,8 @@
         "path": "docs/ru/docs/tutorial/query-params-str-validations.md",
         "sizeBytes": 26452,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1136,7 +1202,8 @@
         "path": "docs/hi/docs/tutorial/response-model.md",
         "sizeBytes": 26403,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1153,7 +1220,8 @@
         "path": "docs/hi/docs/tutorial/sql-databases.md",
         "sizeBytes": 26403,
         "commits90d": 1,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -1170,7 +1238,8 @@
         "path": "docs/hi/docs/advanced/advanced-dependencies.md",
         "sizeBytes": 26285,
         "commits90d": 2,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1187,7 +1256,8 @@
         "path": "docs/ru/docs/tutorial/response-model.md",
         "sizeBytes": 26033,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1204,7 +1274,8 @@
         "path": "docs/pt/docs/async.md",
         "sizeBytes": 25835,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1221,7 +1292,8 @@
         "path": "scripts/docs.py",
         "sizeBytes": 25812,
         "commits90d": 4,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -1238,7 +1310,8 @@
         "path": "docs/uk/docs/tutorial/response-model.md",
         "sizeBytes": 25741,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1255,7 +1328,8 @@
         "path": "docs/zh-hant/docs/deployment/docker.md",
         "sizeBytes": 25612,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 101,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1272,7 +1346,8 @@
         "path": "docs/zh/docs/deployment/docker.md",
         "sizeBytes": 25458,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1289,7 +1364,8 @@
         "path": "docs/es/docs/async.md",
         "sizeBytes": 25353,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1306,7 +1382,8 @@
         "path": "tests/test_forms_optional_models.py",
         "sizeBytes": 25329,
         "commits90d": 3,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1323,7 +1400,8 @@
         "path": "docs/en/docs/index.md",
         "sizeBytes": 25208,
         "commits90d": 2,
-        "daysSinceLastEdit": 21
+        "daysSinceLastEdit": 21,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1340,7 +1418,8 @@
         "path": "docs/ja/docs/deployment/concepts.md",
         "sizeBytes": 25020,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1357,7 +1436,8 @@
         "path": "docs/pt/docs/alternatives.md",
         "sizeBytes": 24997,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1374,7 +1454,8 @@
         "path": "docs/es/docs/alternatives.md",
         "sizeBytes": 24989,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1391,7 +1472,8 @@
         "path": "docs/hi/docs/deployment/https.md",
         "sizeBytes": 24839,
         "commits90d": 0,
-        "daysSinceLastEdit": 137
+        "daysSinceLastEdit": 137,
+        "inboundRefs": 0
       },
       "score": 29,
       "type": "healthy",
@@ -1408,7 +1490,8 @@
         "path": "docs/zh-hant/docs/index.md",
         "sizeBytes": 24546,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1425,7 +1508,8 @@
         "path": "docs/tr/docs/alternatives.md",
         "sizeBytes": 24512,
         "commits90d": 0,
-        "daysSinceLastEdit": 101
+        "daysSinceLastEdit": 102,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1442,7 +1526,8 @@
         "path": "docs/zh/docs/index.md",
         "sizeBytes": 24449,
         "commits90d": 2,
-        "daysSinceLastEdit": 20
+        "daysSinceLastEdit": 20,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1459,7 +1544,8 @@
         "path": "docs/ja/docs/tutorial/bigger-applications.md",
         "sizeBytes": 24368,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1476,7 +1562,8 @@
         "path": "tests/test_forms_multiple_unions.py",
         "sizeBytes": 24366,
         "commits90d": 2,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1493,7 +1580,8 @@
         "path": "docs/tr/docs/async.md",
         "sizeBytes": 24285,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1510,7 +1598,8 @@
         "path": "fastapi/security/oauth2.py",
         "sizeBytes": 24206,
         "commits90d": 1,
-        "daysSinceLastEdit": 41
+        "daysSinceLastEdit": 41,
+        "inboundRefs": 1
       },
       "score": 7,
       "type": "healthy",
@@ -1527,7 +1616,8 @@
         "path": "docs/hi/docs/advanced/security/oauth2-scopes.md",
         "sizeBytes": 24148,
         "commits90d": 1,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -1544,7 +1634,8 @@
         "path": "scripts/doc_parsing_utils.py",
         "sizeBytes": 24121,
         "commits90d": 0,
-        "daysSinceLastEdit": 166
+        "daysSinceLastEdit": 166,
+        "inboundRefs": 0
       },
       "score": 36,
       "type": "tombstone",
@@ -1561,7 +1652,8 @@
         "path": "tests/test_telemetry/test_http.py",
         "sizeBytes": 24077,
         "commits90d": 2,
-        "daysSinceLastEdit": 41
+        "daysSinceLastEdit": 41,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1578,7 +1670,8 @@
         "path": "docs/en/docs/async.md",
         "sizeBytes": 23978,
         "commits90d": 1,
-        "daysSinceLastEdit": 44
+        "daysSinceLastEdit": 44,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -1595,7 +1688,8 @@
         "path": "tests/test_telemetry/test_runtime.py",
         "sizeBytes": 23915,
         "commits90d": 3,
-        "daysSinceLastEdit": 51
+        "daysSinceLastEdit": 51,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1612,7 +1706,8 @@
         "path": "tests/test_header_cookie_alias_choices.py",
         "sizeBytes": 23716,
         "commits90d": 3,
-        "daysSinceLastEdit": 38
+        "daysSinceLastEdit": 39,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1629,7 +1724,8 @@
         "path": "docs/ru/docs/tutorial/sql-databases.md",
         "sizeBytes": 23460,
         "commits90d": 1,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -1646,7 +1742,8 @@
         "path": "tests/test_tutorial/test_bigger_applications/test_main.py",
         "sizeBytes": 23320,
         "commits90d": 1,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -1663,7 +1760,8 @@
         "path": "docs/ru/docs/advanced/advanced-dependencies.md",
         "sizeBytes": 23255,
         "commits90d": 2,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1680,7 +1778,8 @@
         "path": "docs/ru/docs/deployment/https.md",
         "sizeBytes": 23207,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1697,7 +1796,8 @@
         "path": "docs/de/docs/tutorial/bigger-applications.md",
         "sizeBytes": 23192,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1714,7 +1814,8 @@
         "path": "docs/hi/docs/advanced/behind-a-proxy.md",
         "sizeBytes": 23098,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1731,7 +1832,8 @@
         "path": "docs/ko/docs/tutorial/bigger-applications.md",
         "sizeBytes": 22974,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1748,7 +1850,8 @@
         "path": "docs/zh-hant/docs/async.md",
         "sizeBytes": 22911,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1765,7 +1868,8 @@
         "path": "README.md",
         "sizeBytes": 22830,
         "commits90d": 6,
-        "daysSinceLastEdit": 24
+        "daysSinceLastEdit": 24,
+        "inboundRefs": 0
       },
       "score": 20,
       "type": "healthy",
@@ -1782,7 +1886,8 @@
         "path": "docs/fr/docs/tutorial/bigger-applications.md",
         "sizeBytes": 22721,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1799,7 +1904,8 @@
         "path": "docs/en/docs/alternatives.md",
         "sizeBytes": 22663,
         "commits90d": 0,
-        "daysSinceLastEdit": 127
+        "daysSinceLastEdit": 127,
+        "inboundRefs": 0
       },
       "score": 27,
       "type": "healthy",
@@ -1816,7 +1922,8 @@
         "path": "docs/uk/docs/advanced/advanced-dependencies.md",
         "sizeBytes": 22592,
         "commits90d": 2,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1833,7 +1940,8 @@
         "path": "docs/uk/docs/tutorial/sql-databases.md",
         "sizeBytes": 22490,
         "commits90d": 1,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -1850,7 +1958,8 @@
         "path": "docs/zh/docs/async.md",
         "sizeBytes": 22395,
         "commits90d": 1,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1867,7 +1976,8 @@
         "path": "tests/test_forms_multiple_models.py",
         "sizeBytes": 22372,
         "commits90d": 3,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1884,7 +1994,8 @@
         "path": "docs/uk/docs/deployment/https.md",
         "sizeBytes": 22297,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1901,7 +2012,8 @@
         "path": "docs/uk/docs/advanced/behind-a-proxy.md",
         "sizeBytes": 21968,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1918,7 +2030,8 @@
         "path": "docs/de/docs/deployment/concepts.md",
         "sizeBytes": 21888,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1935,7 +2048,8 @@
         "path": "docs/fr/docs/deployment/concepts.md",
         "sizeBytes": 21887,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1952,7 +2066,8 @@
         "path": "docs/tr/docs/tutorial/bigger-applications.md",
         "sizeBytes": 21858,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1969,7 +2084,8 @@
         "path": "docs/ko/docs/deployment/concepts.md",
         "sizeBytes": 21748,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -1986,7 +2102,8 @@
         "path": "docs/ru/docs/advanced/behind-a-proxy.md",
         "sizeBytes": 21674,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -2003,7 +2120,8 @@
         "path": "docs/hi/docs/_llm-test.md",
         "sizeBytes": 21621,
         "commits90d": 0,
-        "daysSinceLastEdit": 162
+        "daysSinceLastEdit": 162,
+        "inboundRefs": 0
       },
       "score": 35,
       "type": "tombstone",
@@ -2020,7 +2138,8 @@
         "path": "docs/pt/docs/tutorial/bigger-applications.md",
         "sizeBytes": 21394,
         "commits90d": 2,
-        "daysSinceLastEdit": 19
+        "daysSinceLastEdit": 19,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -2037,7 +2156,8 @@
         "path": "docs/en/data/contributors.yml",
         "sizeBytes": 21392,
         "commits90d": 0,
-        "daysSinceLastEdit": 150
+        "daysSinceLastEdit": 150,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -2050,5 +2170,12 @@
   ],
   "hauntingGrade": "sanctified",
   "truncated": true,
-  "analyzedAt": 1795928132206
+  "analyzedAt": 1795939188898,
+  "ghostDetection": {
+    "status": "limited",
+    "reason": "too_many_files",
+    "scannedFiles": 400,
+    "sourceFiles": 1237,
+    "scanLimit": 400
+  }
 }

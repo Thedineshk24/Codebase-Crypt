@@ -8,15 +8,17 @@ export interface ParsedFile {
 const BRANCHES = ['HEAD', 'main', 'master']
 
 /** Fetches raw file text from raw.githubusercontent.com, trying HEAD, main, then master. */
-export async function fetchRawFile(owner: string, repo: string, path: string): Promise<string | null> {
+export async function fetchRawFile(owner: string, repo: string, path: string, signal?: AbortSignal): Promise<string | null> {
   const encodedPath = path.split('/').map(encodeURIComponent).join('/')
   for (const branch of BRANCHES) {
     try {
       const res = await fetch(
         `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/${branch}/${encodedPath}`,
+        { signal },
       )
       if (res.ok) return await res.text()
     } catch {
+      if (signal?.aborted) return null
       // try next branch
     }
   }

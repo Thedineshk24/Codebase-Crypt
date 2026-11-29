@@ -9,7 +9,8 @@
         "path": "History.md",
         "sizeBytes": 121595,
         "commits90d": 1,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 0
       },
       "score": 41,
       "type": "tombstone",
@@ -26,7 +27,8 @@
         "path": "test/app.router.js",
         "sizeBytes": 29833,
         "commits90d": 1,
-        "daysSinceLastEdit": 53
+        "daysSinceLastEdit": 53,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -43,7 +45,8 @@
         "path": "test/res.sendFile.js",
         "sizeBytes": 27108,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -60,7 +63,8 @@
         "path": "test/express.urlencoded.js",
         "sizeBytes": 26741,
         "commits90d": 0,
-        "daysSinceLastEdit": 519
+        "daysSinceLastEdit": 519,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -77,7 +81,8 @@
         "path": "lib/response.js",
         "sizeBytes": 25089,
         "commits90d": 4,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 1
       },
       "score": 31,
       "type": "healthy",
@@ -94,7 +99,8 @@
         "path": "test/express.json.js",
         "sizeBytes": 23675,
         "commits90d": 0,
-        "daysSinceLastEdit": 519
+        "daysSinceLastEdit": 519,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -111,7 +117,8 @@
         "path": "test/express.static.js",
         "sizeBytes": 23498,
         "commits90d": 2,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 0
       },
       "score": 18,
       "type": "healthy",
@@ -128,7 +135,8 @@
         "path": "test/Router.js",
         "sizeBytes": 17372,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -145,7 +153,8 @@
         "path": "test/express.text.js",
         "sizeBytes": 17277,
         "commits90d": 0,
-        "daysSinceLastEdit": 519
+        "daysSinceLastEdit": 519,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -162,7 +171,8 @@
         "path": "test/app.render.js",
         "sizeBytes": 16932,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -179,7 +189,8 @@
         "path": "test/express.raw.js",
         "sizeBytes": 16296,
         "commits90d": 0,
-        "daysSinceLastEdit": 519
+        "daysSinceLastEdit": 519,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -196,7 +207,8 @@
         "path": "test/res.send.js",
         "sizeBytes": 15572,
         "commits90d": 1,
-        "daysSinceLastEdit": 74
+        "daysSinceLastEdit": 74,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -213,7 +225,8 @@
         "path": "lib/application.js",
         "sizeBytes": 13953,
         "commits90d": 0,
-        "daysSinceLastEdit": 166
+        "daysSinceLastEdit": 166,
+        "inboundRefs": 1
       },
       "score": 6,
       "type": "healthy",
@@ -230,7 +243,8 @@
         "path": "test/res.download.js",
         "sizeBytes": 13112,
         "commits90d": 0,
-        "daysSinceLastEdit": 166
+        "daysSinceLastEdit": 166,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -247,7 +261,8 @@
         "path": "test/app.use.js",
         "sizeBytes": 12605,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -264,7 +279,8 @@
         "path": "lib/request.js",
         "sizeBytes": 12283,
         "commits90d": 1,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 1
       },
       "score": 9,
       "type": "healthy",
@@ -281,7 +297,8 @@
         "path": "test/res.jsonp.js",
         "sizeBytes": 10853,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -298,7 +315,8 @@
         "path": "Readme.md",
         "sizeBytes": 10375,
         "commits90d": 2,
-        "daysSinceLastEdit": 42
+        "daysSinceLastEdit": 42,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -315,7 +333,8 @@
         "path": "test/res.render.js",
         "sizeBytes": 9738,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -332,7 +351,8 @@
         "path": "test/res.location.js",
         "sizeBytes": 8421,
         "commits90d": 0,
-        "daysSinceLastEdit": 287
+        "daysSinceLastEdit": 287,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -349,7 +369,8 @@
         "path": "test/app.param.js",
         "sizeBytes": 7560,
         "commits90d": 0,
-        "daysSinceLastEdit": 983
+        "daysSinceLastEdit": 983,
+        "inboundRefs": 0
       },
       "score": 16,
       "type": "healthy",
@@ -366,7 +387,8 @@
         "path": "test/res.cookie.js",
         "sizeBytes": 7428,
         "commits90d": 0,
-        "daysSinceLastEdit": 689
+        "daysSinceLastEdit": 689,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -383,7 +405,8 @@
         "path": "test/req.is.js",
         "sizeBytes": 7020,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -400,7 +423,8 @@
         "path": "test/Route.js",
         "sizeBytes": 6480,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -417,7 +441,8 @@
         "path": "test/res.redirect.js",
         "sizeBytes": 6121,
         "commits90d": 0,
-        "daysSinceLastEdit": 316
+        "daysSinceLastEdit": 316,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -434,7 +459,8 @@
         "path": "test/res.format.js",
         "sizeBytes": 5901,
         "commits90d": 0,
-        "daysSinceLastEdit": 591
+        "daysSinceLastEdit": 591,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -451,7 +477,8 @@
         "path": "test/config.js",
         "sizeBytes": 5823,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -468,7 +495,8 @@
         "path": "lib/utils.js",
         "sizeBytes": 5293,
         "commits90d": 0,
-        "daysSinceLastEdit": 362
+        "daysSinceLastEdit": 362,
+        "inboundRefs": 7
       },
       "score": 6,
       "type": "healthy",
@@ -485,7 +513,8 @@
         "path": "test/res.json.js",
         "sizeBytes": 4812,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -502,7 +531,8 @@
         "path": "test/res.status.js",
         "sizeBytes": 4807,
         "commits90d": 0,
-        "daysSinceLastEdit": 851
+        "daysSinceLastEdit": 851,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -519,7 +549,8 @@
         "path": "test/app.route.js",
         "sizeBytes": 4762,
         "commits90d": 0,
-        "daysSinceLastEdit": 746
+        "daysSinceLastEdit": 746,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -536,7 +567,8 @@
         "path": "test/req.hostname.js",
         "sizeBytes": 4420,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 26,
       "type": "healthy",
@@ -553,7 +585,8 @@
         "path": "test/req.subdomains.js",
         "sizeBytes": 4328,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 26,
       "type": "healthy",
@@ -570,7 +603,8 @@
         "path": "lib/view.js",
         "sizeBytes": 3809,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 2
       },
       "score": 10,
       "type": "healthy",
@@ -587,7 +621,8 @@
         "path": "test/utils.js",
         "sizeBytes": 3768,
         "commits90d": 0,
-        "daysSinceLastEdit": 301
+        "daysSinceLastEdit": 301,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -604,7 +639,8 @@
         "path": "examples/auth/index.js",
         "sizeBytes": 3570,
         "commits90d": 0,
-        "daysSinceLastEdit": 272
+        "daysSinceLastEdit": 272,
+        "inboundRefs": 1
       },
       "score": 4,
       "type": "healthy",
@@ -621,7 +657,8 @@
         "path": "test/req.host.js",
         "sizeBytes": 3536,
         "commits90d": 0,
-        "daysSinceLastEdit": 1745
+        "daysSinceLastEdit": 1746,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -638,7 +675,8 @@
         "path": "test/res.append.js",
         "sizeBytes": 3373,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -655,10 +693,11 @@
         "path": "test/acceptance/mvc.js",
         "sizeBytes": 3292,
         "commits90d": 0,
-        "daysSinceLastEdit": 4213
+        "daysSinceLastEdit": 4213,
+        "inboundRefs": 0
       },
       "score": 61,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 4213 days ago"
@@ -673,7 +712,8 @@
         "path": ".github/workflows/ci.yml",
         "sizeBytes": 3230,
         "commits90d": 2,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -690,7 +730,8 @@
         "path": "test/acceptance/web-service.js",
         "sizeBytes": 3129,
         "commits90d": 0,
-        "daysSinceLastEdit": 1808
+        "daysSinceLastEdit": 1808,
+        "inboundRefs": 0
       },
       "score": 26,
       "type": "healthy",
@@ -707,7 +748,8 @@
         "path": "examples/view-locals/index.js",
         "sizeBytes": 3127,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -724,7 +766,8 @@
         "path": "test/acceptance/auth.js",
         "sizeBytes": 3064,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -741,7 +784,8 @@
         "path": "examples/web-service/index.js",
         "sizeBytes": 3044,
         "commits90d": 0,
-        "daysSinceLastEdit": 1375
+        "daysSinceLastEdit": 1375,
+        "inboundRefs": 1
       },
       "score": 20,
       "type": "healthy",
@@ -758,7 +802,8 @@
         "path": "test/res.attachment.js",
         "sizeBytes": 3020,
         "commits90d": 0,
-        "daysSinceLastEdit": 166
+        "daysSinceLastEdit": 166,
+        "inboundRefs": 0
       },
       "score": 3,
       "type": "healthy",
@@ -775,7 +820,8 @@
         "path": "test/app.request.js",
         "sizeBytes": 2983,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -792,7 +838,8 @@
         "path": ".github/workflows/scorecard.yml",
         "sizeBytes": 2981,
         "commits90d": 3,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 18,
       "type": "healthy",
@@ -809,7 +856,8 @@
         "path": "test/req.ip.js",
         "sizeBytes": 2979,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -826,7 +874,8 @@
         "path": "test/app.response.js",
         "sizeBytes": 2973,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -843,7 +892,8 @@
         "path": "test/req.accepts.js",
         "sizeBytes": 2964,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -860,7 +910,8 @@
         "path": "test/res.set.js",
         "sizeBytes": 2960,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -877,7 +928,8 @@
         "path": "test/app.options.js",
         "sizeBytes": 2845,
         "commits90d": 0,
-        "daysSinceLastEdit": 1745
+        "daysSinceLastEdit": 1746,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -894,7 +946,8 @@
         "path": ".github/workflows/npm-publish.yml",
         "sizeBytes": 2826,
         "commits90d": 2,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -911,7 +964,8 @@
         "path": "test/res.type.js",
         "sizeBytes": 2812,
         "commits90d": 0,
-        "daysSinceLastEdit": 278
+        "daysSinceLastEdit": 278,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -928,7 +982,8 @@
         "path": ".github/workflows/legacy.yml",
         "sizeBytes": 2748,
         "commits90d": 2,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -945,7 +1000,8 @@
         "path": "test/app.js",
         "sizeBytes": 2738,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -962,7 +1018,8 @@
         "path": "package.json",
         "sizeBytes": 2731,
         "commits90d": 11,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 66,
       "type": "cursed-relic",
@@ -979,7 +1036,8 @@
         "path": "test/req.query.js",
         "sizeBytes": 2703,
         "commits90d": 0,
-        "daysSinceLastEdit": 362
+        "daysSinceLastEdit": 362,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -996,7 +1054,8 @@
         "path": "test/req.fresh.js",
         "sizeBytes": 2695,
         "commits90d": 0,
-        "daysSinceLastEdit": 139
+        "daysSinceLastEdit": 139,
+        "inboundRefs": 0
       },
       "score": 2,
       "type": "healthy",
@@ -1013,7 +1072,8 @@
         "path": "examples/error-pages/index.js",
         "sizeBytes": 2665,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1030,7 +1090,8 @@
         "path": ".github/workflows/codeql.yml",
         "sizeBytes": 2654,
         "commits90d": 3,
-        "daysSinceLastEdit": 26
+        "daysSinceLastEdit": 26,
+        "inboundRefs": 0
       },
       "score": 18,
       "type": "healthy",
@@ -1047,7 +1108,8 @@
         "path": "test/req.protocol.js",
         "sizeBytes": 2579,
         "commits90d": 0,
-        "daysSinceLastEdit": 464
+        "daysSinceLastEdit": 464,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1064,10 +1126,11 @@
         "path": "test/acceptance/route-separation.js",
         "sizeBytes": 2541,
         "commits90d": 0,
-        "daysSinceLastEdit": 4464
+        "daysSinceLastEdit": 4464,
+        "inboundRefs": 0
       },
       "score": 64,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 4464 days ago"
@@ -1082,7 +1145,8 @@
         "path": "test/req.secure.js",
         "sizeBytes": 2457,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1099,7 +1163,8 @@
         "path": "examples/route-middleware/index.js",
         "sizeBytes": 2399,
         "commits90d": 0,
-        "daysSinceLastEdit": 272
+        "daysSinceLastEdit": 272,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1116,7 +1181,8 @@
         "path": "test/req.range.js",
         "sizeBytes": 2351,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1133,7 +1199,8 @@
         "path": "test/exports.js",
         "sizeBytes": 2344,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1150,7 +1217,8 @@
         "path": "examples/mvc/index.js",
         "sizeBytes": 2320,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1167,13 +1235,14 @@
         "path": "test/acceptance/error-pages.js",
         "sizeBytes": 2315,
         "commits90d": 0,
-        "daysSinceLastEdit": 3237
+        "daysSinceLastEdit": 3238,
+        "inboundRefs": 0
       },
       "score": 46,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
-        "Last edited 3237 days ago"
+        "Last edited 3238 days ago"
       ],
       "directory": "test",
       "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/error-pages.js"
@@ -1185,7 +1254,8 @@
         "path": "examples/resource/index.js",
         "sizeBytes": 2295,
         "commits90d": 0,
-        "daysSinceLastEdit": 810
+        "daysSinceLastEdit": 810,
+        "inboundRefs": 1
       },
       "score": 12,
       "type": "healthy",
@@ -1202,7 +1272,8 @@
         "path": "examples/mvc/lib/boot.js",
         "sizeBytes": 2263,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1219,7 +1290,8 @@
         "path": "test/app.engine.js",
         "sizeBytes": 2246,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1236,7 +1308,8 @@
         "path": "test/req.baseUrl.js",
         "sizeBytes": 2120,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1253,7 +1326,8 @@
         "path": "test/app.listen.js",
         "sizeBytes": 2118,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1270,7 +1344,8 @@
         "path": "test/support/utils.js",
         "sizeBytes": 2089,
         "commits90d": 2,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 10
       },
       "score": 12,
       "type": "healthy",
@@ -1287,7 +1362,8 @@
         "path": "test/res.vary.js",
         "sizeBytes": 1984,
         "commits90d": 0,
-        "daysSinceLastEdit": 1745
+        "daysSinceLastEdit": 1746,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1304,7 +1380,8 @@
         "path": "test/res.links.js",
         "sizeBytes": 1877,
         "commits90d": 0,
-        "daysSinceLastEdit": 652
+        "daysSinceLastEdit": 652,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -1321,13 +1398,14 @@
         "path": "test/acceptance/resource.js",
         "sizeBytes": 1844,
         "commits90d": 0,
-        "daysSinceLastEdit": 4419
+        "daysSinceLastEdit": 4420,
+        "inboundRefs": 0
       },
       "score": 63,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
-        "Last edited 4419 days ago"
+        "Last edited 4420 days ago"
       ],
       "directory": "test",
       "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/resource.js"
@@ -1339,13 +1417,14 @@
         "path": "test/acceptance/cookies.js",
         "sizeBytes": 1746,
         "commits90d": 0,
-        "daysSinceLastEdit": 3853
+        "daysSinceLastEdit": 3854,
+        "inboundRefs": 0
       },
       "score": 55,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
-        "Last edited 3853 days ago"
+        "Last edited 3854 days ago"
       ],
       "directory": "test",
       "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/cookies.js"
@@ -1357,7 +1436,8 @@
         "path": "test/req.ips.js",
         "sizeBytes": 1743,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1374,7 +1454,8 @@
         "path": "lib/express.js",
         "sizeBytes": 1636,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 3
       },
       "score": 10,
       "type": "healthy",
@@ -1391,7 +1472,8 @@
         "path": "test/req.acceptsCharsets.js",
         "sizeBytes": 1609,
         "commits90d": 0,
-        "daysSinceLastEdit": 325
+        "daysSinceLastEdit": 325,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1408,7 +1490,8 @@
         "path": "test/res.clearCookie.js",
         "sizeBytes": 1606,
         "commits90d": 0,
-        "daysSinceLastEdit": 848
+        "daysSinceLastEdit": 848,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1425,7 +1508,8 @@
         "path": "examples/README.md",
         "sizeBytes": 1592,
         "commits90d": 0,
-        "daysSinceLastEdit": 1013
+        "daysSinceLastEdit": 1013,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -1442,7 +1526,8 @@
         "path": "examples/search/index.js",
         "sizeBytes": 1577,
         "commits90d": 0,
-        "daysSinceLastEdit": 301
+        "daysSinceLastEdit": 301,
+        "inboundRefs": 0
       },
       "score": 4,
       "type": "healthy",
@@ -1459,7 +1544,8 @@
         "path": "test/app.routes.error.js",
         "sizeBytes": 1504,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1476,7 +1562,8 @@
         "path": "test/req.acceptsLanguages.js",
         "sizeBytes": 1425,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1493,7 +1580,8 @@
         "path": "examples/route-map/index.js",
         "sizeBytes": 1419,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 1
       },
       "score": 25,
       "type": "healthy",
@@ -1510,7 +1598,8 @@
         "path": "test/req.get.js",
         "sizeBytes": 1415,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1527,7 +1616,8 @@
         "path": "test/app.head.js",
         "sizeBytes": 1412,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1544,10 +1634,11 @@
         "path": "test/acceptance/content-negotiation.js",
         "sizeBytes": 1402,
         "commits90d": 0,
-        "daysSinceLastEdit": 4575
+        "daysSinceLastEdit": 4575,
+        "inboundRefs": 0
       },
       "score": 65,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 4575 days ago"
@@ -1562,7 +1653,8 @@
         "path": "examples/static-files/index.js",
         "sizeBytes": 1363,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1579,7 +1671,8 @@
         "path": "examples/params/index.js",
         "sizeBytes": 1353,
         "commits90d": 0,
-        "daysSinceLastEdit": 731
+        "daysSinceLastEdit": 731,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1596,7 +1689,8 @@
         "path": "examples/error/index.js",
         "sizeBytes": 1333,
         "commits90d": 0,
-        "daysSinceLastEdit": 1375
+        "daysSinceLastEdit": 1375,
+        "inboundRefs": 1
       },
       "score": 19,
       "type": "healthy",
@@ -1613,7 +1707,8 @@
         "path": "examples/ejs/index.js",
         "sizeBytes": 1331,
         "commits90d": 0,
-        "daysSinceLastEdit": 272
+        "daysSinceLastEdit": 272,
+        "inboundRefs": 1
       },
       "score": 4,
       "type": "healthy",
@@ -1630,7 +1725,8 @@
         "path": "examples/cookies/index.js",
         "sizeBytes": 1311,
         "commits90d": 0,
-        "daysSinceLastEdit": 810
+        "daysSinceLastEdit": 810,
+        "inboundRefs": 1
       },
       "score": 11,
       "type": "healthy",
@@ -1647,7 +1743,8 @@
         "path": "test/acceptance/downloads.js",
         "sizeBytes": 1261,
         "commits90d": 2,
-        "daysSinceLastEdit": 50
+        "daysSinceLastEdit": 50,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1664,10 +1761,11 @@
         "path": "LICENSE",
         "sizeBytes": 1249,
         "commits90d": 0,
-        "daysSinceLastEdit": 4301
+        "daysSinceLastEdit": 4301,
+        "inboundRefs": 0
       },
       "score": 61,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 4301 days ago"
@@ -1682,7 +1780,8 @@
         "path": "examples/downloads/index.js",
         "sizeBytes": 1193,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1699,10 +1798,11 @@
         "path": "test/acceptance/vhost.js",
         "sizeBytes": 1190,
         "commits90d": 0,
-        "daysSinceLastEdit": 4555
+        "daysSinceLastEdit": 4555,
+        "inboundRefs": 0
       },
       "score": 65,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 4555 days ago"
@@ -1717,7 +1817,8 @@
         "path": "test/acceptance/multi-router.js",
         "sizeBytes": 1173,
         "commits90d": 0,
-        "daysSinceLastEdit": 2998
+        "daysSinceLastEdit": 2998,
+        "inboundRefs": 0
       },
       "score": 43,
       "type": "tombstone",
@@ -1734,7 +1835,8 @@
         "path": "examples/view-constructor/index.js",
         "sizeBytes": 1167,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1751,7 +1853,8 @@
         "path": "examples/route-separation/index.js",
         "sizeBytes": 1136,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1768,7 +1871,8 @@
         "path": "test/req.stale.js",
         "sizeBytes": 1102,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1785,7 +1889,8 @@
         "path": "examples/view-constructor/github-view.js",
         "sizeBytes": 1069,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 10,
       "type": "healthy",
@@ -1802,10 +1907,11 @@
         "path": "test/acceptance/params.js",
         "sizeBytes": 1064,
         "commits90d": 0,
-        "daysSinceLastEdit": 3482
+        "daysSinceLastEdit": 3482,
+        "inboundRefs": 0
       },
       "score": 49,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 3482 days ago"
@@ -1820,7 +1926,8 @@
         "path": "test/middleware.basic.js",
         "sizeBytes": 1051,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 0
       },
       "score": 10,
       "type": "healthy",
@@ -1837,10 +1944,11 @@
         "path": "test/acceptance/route-map.js",
         "sizeBytes": 1048,
         "commits90d": 0,
-        "daysSinceLastEdit": 3402
+        "daysSinceLastEdit": 3402,
+        "inboundRefs": 0
       },
       "score": 48,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 3402 days ago"
@@ -1855,7 +1963,8 @@
         "path": "examples/vhost/index.js",
         "sizeBytes": 1037,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 1
       },
       "score": 25,
       "type": "healthy",
@@ -1872,7 +1981,8 @@
         "path": "test/req.xhr.js",
         "sizeBytes": 1030,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1889,7 +1999,8 @@
         "path": "examples/markdown/index.js",
         "sizeBytes": 1025,
         "commits90d": 0,
-        "daysSinceLastEdit": 687
+        "daysSinceLastEdit": 687,
+        "inboundRefs": 1
       },
       "score": 9,
       "type": "healthy",
@@ -1906,7 +2017,8 @@
         "path": "examples/online/index.js",
         "sizeBytes": 1024,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1923,7 +2035,8 @@
         "path": "examples/route-separation/user.js",
         "sizeBytes": 1006,
         "commits90d": 0,
-        "daysSinceLastEdit": 810
+        "daysSinceLastEdit": 810,
+        "inboundRefs": 1
       },
       "score": 11,
       "type": "healthy",
@@ -1940,7 +2053,8 @@
         "path": "examples/content-negotiation/index.js",
         "sizeBytes": 1003,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 1
       },
       "score": 25,
       "type": "healthy",
@@ -1957,7 +2071,8 @@
         "path": "examples/session/redis.js",
         "sizeBytes": 957,
         "commits90d": 0,
-        "daysSinceLastEdit": 1760
+        "daysSinceLastEdit": 1761,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1974,7 +2089,8 @@
         "path": "test/req.acceptsEncodings.js",
         "sizeBytes": 953,
         "commits90d": 0,
-        "daysSinceLastEdit": 1745
+        "daysSinceLastEdit": 1746,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -1991,7 +2107,8 @@
         "path": "test/res.sendStatus.js",
         "sizeBytes": 951,
         "commits90d": 0,
-        "daysSinceLastEdit": 851
+        "daysSinceLastEdit": 851,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -2008,7 +2125,8 @@
         "path": "test/acceptance/cookie-sessions.js",
         "sizeBytes": 942,
         "commits90d": 0,
-        "daysSinceLastEdit": 1808
+        "daysSinceLastEdit": 1808,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -2025,7 +2143,8 @@
         "path": "examples/mvc/controllers/user/index.js",
         "sizeBytes": 873,
         "commits90d": 1,
-        "daysSinceLastEdit": 53
+        "daysSinceLastEdit": 53,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -2042,7 +2161,8 @@
         "path": "test/req.signedCookies.js",
         "sizeBytes": 851,
         "commits90d": 0,
-        "daysSinceLastEdit": 1753
+        "daysSinceLastEdit": 1754,
+        "inboundRefs": 0
       },
       "score": 25,
       "type": "healthy",
@@ -2055,5 +2175,9 @@
   ],
   "hauntingGrade": "restless",
   "truncated": true,
-  "analyzedAt": 1795928119603
+  "analyzedAt": 1795939177498,
+  "ghostDetection": {
+    "status": "full",
+    "scannedFiles": 142
+  }
 }

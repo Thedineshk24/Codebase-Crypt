@@ -27,24 +27,34 @@ describe('classifyFile', () => {
     expect(classifyFile({ score: 70, churnNorm: 0.8, ageNorm: 0, commits90d: 10, todoCount: 0, path: 'src/utils.ts' })).toBe('cursed-relic')
   })
 
-  it('returns ghost when commits90d=0, ageNorm=0.9, non-entrypoint path', () => {
-    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/utils.ts' })).toBe('ghost')
+  it('returns ghost when unreferenced, eligible, commits90d=0, ageNorm=0.9, non-entrypoint path', () => {
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/utils.ts', inboundRefs: 0, ghostEligible: true })).toBe('ghost')
+  })
+  it('does NOT return ghost when another file imports it (ADR 0001)', () => {
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/utils.ts', inboundRefs: 1, ghostEligible: true })).not.toBe('ghost')
+  })
+  it('does NOT return ghost when not ghost-eligible or reference data is missing', () => {
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/utils.ts', inboundRefs: 0, ghostEligible: false })).not.toBe('ghost')
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/utils.ts' })).not.toBe('ghost')
+  })
+  it('does NOT return ghost for test files even when eligible is passed', () => {
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'test/res.send.js', inboundRefs: 0, ghostEligible: true })).not.toBe('ghost')
   })
 
   it('does NOT return ghost for src/index.ts (entrypoint immunity)', () => {
-    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/index.ts' })).not.toBe('ghost')
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/index.ts', inboundRefs: 0, ghostEligible: true })).not.toBe('ghost')
   })
 
   it('does NOT return ghost for src/app.ts (entrypoint immunity)', () => {
-    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/app.ts' })).not.toBe('ghost')
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/app.ts', inboundRefs: 0, ghostEligible: true })).not.toBe('ghost')
   })
 
   it('does NOT return ghost for src/foo.config.ts (entrypoint immunity)', () => {
-    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/foo.config.ts' })).not.toBe('ghost')
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/foo.config.ts', inboundRefs: 0, ghostEligible: true })).not.toBe('ghost')
   })
 
   it('does NOT return ghost for src/foo.test.ts (entrypoint immunity)', () => {
-    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/foo.test.ts' })).not.toBe('ghost')
+    expect(classifyFile({ score: 10, churnNorm: 0, ageNorm: 0.9, commits90d: 0, todoCount: 0, path: 'src/foo.test.ts', inboundRefs: 0, ghostEligible: true })).not.toBe('ghost')
   })
 
   it('returns tombstone when score=40', () => {
@@ -129,7 +139,7 @@ describe('classifyFile — property: entrypoint immunity', () => {
       fc.float({ min: 0, max: 1, noNaN: true }),
       (path, ageNorm) => {
         const score = scoreFile({ churnNorm: 0, ageNorm, sizeNorm: 0.5, todoCount: 0 })
-        const type = classifyFile({ score, churnNorm: 0, ageNorm, commits90d: 0, todoCount: 0, path })
+        const type = classifyFile({ score, churnNorm: 0, ageNorm, commits90d: 0, todoCount: 0, path, inboundRefs: 0, ghostEligible: true })
         return type !== 'ghost'
       }
     ))

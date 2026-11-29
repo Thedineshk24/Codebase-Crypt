@@ -9,10 +9,11 @@
         "path": "compiler/apps/playground/public/graphvizlib.wasm",
         "sizeBytes": 928097,
         "commits90d": 0,
-        "daysSinceLastEdit": 1194
+        "daysSinceLastEdit": 1194,
+        "inboundRefs": 0
       },
       "score": 91,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 1194 days ago",
@@ -28,7 +29,8 @@
         "path": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
         "sizeBytes": 713923,
         "commits90d": 0,
-        "daysSinceLastEdit": 922
+        "daysSinceLastEdit": 922,
+        "inboundRefs": 0
       },
       "score": 69,
       "type": "tombstone",
@@ -46,10 +48,11 @@
         "path": "fixtures/ssr2/package-lock.json",
         "sizeBytes": 329195,
         "commits90d": 0,
-        "daysSinceLastEdit": 1108
+        "daysSinceLastEdit": 1108,
+        "inboundRefs": 0
       },
       "score": 63,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 1108 days ago"
@@ -64,7 +67,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMFloat-test.js",
         "sizeBytes": 329072,
         "commits90d": 2,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -81,7 +85,8 @@
         "path": "compiler/crates/react_compiler_lowering/src/build_hir.rs",
         "sizeBytes": 322427,
         "commits90d": 4,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 33,
       "type": "healthy",
@@ -98,7 +103,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js",
         "sizeBytes": 302950,
         "commits90d": 5,
-        "daysSinceLastEdit": 28
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 37,
       "type": "tombstone",
@@ -115,7 +121,8 @@
         "path": "CHANGELOG.md",
         "sizeBytes": 293193,
         "commits90d": 2,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -132,7 +139,8 @@
         "path": "packages/react-devtools-shared/src/backend/fiber/renderer.js",
         "sizeBytes": 290563,
         "commits90d": 2,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -149,7 +157,8 @@
         "path": "packages/react-server/src/ReactFlightServer.js",
         "sizeBytes": 272123,
         "commits90d": 11,
-        "daysSinceLastEdit": 3
+        "daysSinceLastEdit": 3,
+        "inboundRefs": 0
       },
       "score": 69,
       "type": "cursed-relic",
@@ -166,7 +175,8 @@
         "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRuleExhaustiveDeps-test.js",
         "sizeBytes": 265793,
         "commits90d": 0,
-        "daysSinceLastEdit": 297
+        "daysSinceLastEdit": 297,
+        "inboundRefs": 0
       },
       "score": 23,
       "type": "healthy",
@@ -183,7 +193,8 @@
         "path": "packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js",
         "sizeBytes": 244327,
         "commits90d": 3,
-        "daysSinceLastEdit": 28
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 24,
       "type": "healthy",
@@ -200,7 +211,8 @@
         "path": "packages/react-dom-bindings/src/client/ReactFiberConfigDOM.js",
         "sizeBytes": 239852,
         "commits90d": 12,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 1
       },
       "score": 73,
       "type": "cursed-relic",
@@ -217,7 +229,8 @@
         "path": "packages/react-server/src/ReactFizzServer.js",
         "sizeBytes": 234497,
         "commits90d": 8,
-        "daysSinceLastEdit": 40
+        "daysSinceLastEdit": 40,
+        "inboundRefs": 1
       },
       "score": 51,
       "type": "tombstone",
@@ -234,7 +247,8 @@
         "path": "packages/react-client/src/ReactFlightClient.js",
         "sizeBytes": 205375,
         "commits90d": 11,
-        "daysSinceLastEdit": 3
+        "daysSinceLastEdit": 3,
+        "inboundRefs": 0
       },
       "score": 66,
       "type": "cursed-relic",
@@ -251,7 +265,8 @@
         "path": "packages/react-reconciler/src/ReactFiberWorkLoop.js",
         "sizeBytes": 201110,
         "commits90d": 8,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 6
       },
       "score": 50,
       "type": "tombstone",
@@ -268,7 +283,8 @@
         "path": "compiler/crates/react_compiler_reactive_scopes/src/codegen_reactive_function.rs",
         "sizeBytes": 192312,
         "commits90d": 4,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 28,
       "type": "healthy",
@@ -285,7 +301,8 @@
         "path": "packages/react-reconciler/src/ReactFiberCommitWork.js",
         "sizeBytes": 184438,
         "commits90d": 6,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 1
       },
       "score": 38,
       "type": "tombstone",
@@ -302,7 +319,8 @@
         "path": "packages/react-reconciler/src/ReactFiberHooks.js",
         "sizeBytes": 176741,
         "commits90d": 3,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 4
       },
       "score": 22,
       "type": "healthy",
@@ -319,7 +337,8 @@
         "path": "compiler/crates/react_compiler/src/entrypoint/program.rs",
         "sizeBytes": 165412,
         "commits90d": 5,
-        "daysSinceLastEdit": 11
+        "daysSinceLastEdit": 11,
+        "inboundRefs": 0
       },
       "score": 32,
       "type": "healthy",
@@ -336,10 +355,11 @@
         "path": "scripts/bench/benchmarks/pe-class-components/benchmark.js",
         "sizeBytes": 157015,
         "commits90d": 0,
-        "daysSinceLastEdit": 1397
+        "daysSinceLastEdit": 1397,
+        "inboundRefs": 0
       },
       "score": 70,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 1397 days ago"
@@ -354,7 +374,8 @@
         "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_effects.rs",
         "sizeBytes": 155512,
         "commits90d": 4,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 26,
       "type": "healthy",
@@ -371,7 +392,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/BuildHIR.ts",
         "sizeBytes": 149554,
         "commits90d": 3,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 2
       },
       "score": 20,
       "type": "healthy",
@@ -388,7 +410,8 @@
         "path": "packages/react-reconciler/src/ReactFiberBeginWork.js",
         "sizeBytes": 146910,
         "commits90d": 4,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 2
       },
       "score": 26,
       "type": "healthy",
@@ -405,7 +428,8 @@
         "path": "packages/react-client/src/__tests__/ReactFlight-test.js",
         "sizeBytes": 141251,
         "commits90d": 3,
-        "daysSinceLastEdit": 52
+        "daysSinceLastEdit": 52,
+        "inboundRefs": 0
       },
       "score": 20,
       "type": "healthy",
@@ -422,7 +446,8 @@
         "path": "packages/react-refresh/src/__tests__/ReactFresh-test.js",
         "sizeBytes": 139857,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -439,10 +464,11 @@
         "path": "scripts/bench/benchmarks/pe-functional-components/benchmark.js",
         "sizeBytes": 139770,
         "commits90d": 0,
-        "daysSinceLastEdit": 1397
+        "daysSinceLastEdit": 1397,
+        "inboundRefs": 0
       },
       "score": 69,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 1397 days ago"
@@ -457,7 +483,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactHooksWithNoopRenderer-test.js",
         "sizeBytes": 136203,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -474,7 +501,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMComponent-test.js",
         "sizeBytes": 129257,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -491,7 +519,8 @@
         "path": "packages/react-devtools-shared/src/__tests__/store-test.js",
         "sizeBytes": 128837,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -508,7 +537,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydration-test.internal.js",
         "sizeBytes": 125565,
         "commits90d": 2,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 14,
       "type": "healthy",
@@ -525,7 +555,8 @@
         "path": "flow-typed/environments/node.js",
         "sizeBytes": 123461,
         "commits90d": 0,
-        "daysSinceLastEdit": 176
+        "daysSinceLastEdit": 176,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -542,7 +573,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMFragmentRefs-test.js",
         "sizeBytes": 122379,
         "commits90d": 8,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 46,
       "type": "tombstone",
@@ -559,10 +591,11 @@
         "path": "scripts/bench/benchmarks/pe-no-components/benchmark.js",
         "sizeBytes": 119464,
         "commits90d": 0,
-        "daysSinceLastEdit": 1397
+        "daysSinceLastEdit": 1397,
+        "inboundRefs": 0
       },
       "score": 68,
-      "type": "ghost",
+      "type": "tombstone",
       "reasons": [
         "No commits in 90 days",
         "Last edited 1397 days ago"
@@ -577,7 +610,8 @@
         "path": "packages/react-dom/src/events/__tests__/DOMPluginEventSystem-test.internal.js",
         "sizeBytes": 118899,
         "commits90d": 0,
-        "daysSinceLastEdit": 92
+        "daysSinceLastEdit": 92,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -594,7 +628,8 @@
         "path": "packages/react-server/src/__tests__/ReactFlightAsyncDebugInfo-test.js",
         "sizeBytes": 113182,
         "commits90d": 4,
-        "daysSinceLastEdit": 40
+        "daysSinceLastEdit": 40,
+        "inboundRefs": 0
       },
       "score": 24,
       "type": "healthy",
@@ -611,7 +646,8 @@
         "path": "flow-typed/environments/dom.js",
         "sizeBytes": 112333,
         "commits90d": 0,
-        "daysSinceLastEdit": 176
+        "daysSinceLastEdit": 176,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -628,7 +664,8 @@
         "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMBrowser-test.js",
         "sizeBytes": 109566,
         "commits90d": 4,
-        "daysSinceLastEdit": 9
+        "daysSinceLastEdit": 9,
+        "inboundRefs": 0
       },
       "score": 24,
       "type": "healthy",
@@ -645,7 +682,8 @@
         "path": "packages/react-devtools/CHANGELOG.md",
         "sizeBytes": 107827,
         "commits90d": 2,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -662,7 +700,8 @@
         "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMEdge-test.js",
         "sizeBytes": 107402,
         "commits90d": 4,
-        "daysSinceLastEdit": 17
+        "daysSinceLastEdit": 17,
+        "inboundRefs": 0
       },
       "score": 24,
       "type": "healthy",
@@ -679,7 +718,8 @@
         "path": "packages/react-dom-bindings/src/client/ReactDOMComponent.js",
         "sizeBytes": 105003,
         "commits90d": 2,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 1
       },
       "score": 13,
       "type": "healthy",
@@ -696,7 +736,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMInput-test.js",
         "sizeBytes": 102180,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -713,7 +754,8 @@
         "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOM-test.js",
         "sizeBytes": 100934,
         "commits90d": 1,
-        "daysSinceLastEdit": 22
+        "daysSinceLastEdit": 22,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -730,7 +772,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactSuspenseEffectsSemantics-test.js",
         "sizeBytes": 100338,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -747,7 +790,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactSuspenseWithNoopRenderer-test.js",
         "sizeBytes": 100097,
         "commits90d": 3,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 19,
       "type": "healthy",
@@ -764,7 +808,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/Inference/InferMutationAliasingEffects.ts",
         "sizeBytes": 98568,
         "commits90d": 4,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 5
       },
       "score": 24,
       "type": "healthy",
@@ -781,7 +826,8 @@
         "path": "packages/react-dom/src/__tests__/ReactErrorBoundaries-test.internal.js",
         "sizeBytes": 97000,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -798,7 +844,8 @@
         "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMNode-test.js",
         "sizeBytes": 93734,
         "commits90d": 6,
-        "daysSinceLastEdit": 8
+        "daysSinceLastEdit": 8,
+        "inboundRefs": 0
       },
       "score": 35,
       "type": "tombstone",
@@ -815,7 +862,8 @@
         "path": "compiler/docs/rust-port/rust-port-research.md",
         "sizeBytes": 92132,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -832,7 +880,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydrationActivity-test.internal.js",
         "sizeBytes": 91022,
         "commits90d": 2,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -849,7 +898,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactSuspenseList-test.js",
         "sizeBytes": 90242,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -866,7 +916,8 @@
         "path": "packages/react-devtools-shared/src/__tests__/inspectedElement-test.js",
         "sizeBytes": 90124,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -883,7 +934,8 @@
         "path": "compiler/crates/react_compiler/src/entrypoint/pipeline.rs",
         "sizeBytes": 87806,
         "commits90d": 1,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -900,7 +952,8 @@
         "path": "compiler/crates/react_compiler_inference/src/propagate_scope_dependencies_hir.rs",
         "sizeBytes": 87056,
         "commits90d": 0,
-        "daysSinceLastEdit": 96
+        "daysSinceLastEdit": 96,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -917,7 +970,8 @@
         "path": "packages/react-devtools-shared/src/devtools/store.js",
         "sizeBytes": 84501,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 2
       },
       "score": 7,
       "type": "healthy",
@@ -934,7 +988,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMEventPropagation-test.js",
         "sizeBytes": 83620,
         "commits90d": 2,
-        "daysSinceLastEdit": 75
+        "daysSinceLastEdit": 75,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -951,7 +1006,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMFizzStaticBrowser-test.js",
         "sizeBytes": 82766,
         "commits90d": 7,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 40,
       "type": "tombstone",
@@ -968,7 +1024,8 @@
         "path": "compiler/crates/react_compiler_hir/src/globals.rs",
         "sizeBytes": 81768,
         "commits90d": 4,
-        "daysSinceLastEdit": 33
+        "daysSinceLastEdit": 33,
+        "inboundRefs": 0
       },
       "score": 23,
       "type": "healthy",
@@ -985,7 +1042,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactIncremental-test.js",
         "sizeBytes": 81386,
         "commits90d": 0,
-        "daysSinceLastEdit": 634
+        "daysSinceLastEdit": 634,
+        "inboundRefs": 0
       },
       "score": 31,
       "type": "healthy",
@@ -1002,7 +1060,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactTransitionTracing-test.js",
         "sizeBytes": 79844,
         "commits90d": 0,
-        "daysSinceLastEdit": 442
+        "daysSinceLastEdit": 442,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -1019,7 +1078,8 @@
         "path": "packages/react-devtools-shared/src/__tests__/treeContext-test.js",
         "sizeBytes": 78480,
         "commits90d": 0,
-        "daysSinceLastEdit": 145
+        "daysSinceLastEdit": 145,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -1036,7 +1096,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/CodegenReactiveFunction.ts",
         "sizeBytes": 77824,
         "commits90d": 4,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 2
       },
       "score": 23,
       "type": "healthy",
@@ -1053,7 +1114,8 @@
         "path": "packages/react-reconciler/src/ReactFiberCompleteWork.js",
         "sizeBytes": 76978,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 1
       },
       "score": 12,
       "type": "healthy",
@@ -1070,7 +1132,8 @@
         "path": "packages/react-debug-tools/src/__tests__/ReactHooksInspectionIntegration-test.js",
         "sizeBytes": 75853,
         "commits90d": 1,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1087,7 +1150,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactUse-test.js",
         "sizeBytes": 75704,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1104,7 +1168,8 @@
         "path": "packages/react-devtools-facade/src/__tests__/DevToolsFacade-test.js",
         "sizeBytes": 75356,
         "commits90d": 3,
-        "daysSinceLastEdit": 11
+        "daysSinceLastEdit": 11,
+        "inboundRefs": 0
       },
       "score": 18,
       "type": "healthy",
@@ -1121,7 +1186,8 @@
         "path": "compiler/crates/react_compiler_validation/src/validate_exhaustive_dependencies.rs",
         "sizeBytes": 75052,
         "commits90d": 0,
-        "daysSinceLastEdit": 159
+        "daysSinceLastEdit": 159,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -1138,7 +1204,8 @@
         "path": "packages/eslint-plugin-react-hooks/src/rules/ExhaustiveDeps.ts",
         "sizeBytes": 73839,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1155,7 +1222,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMForm-test.js",
         "sizeBytes": 73765,
         "commits90d": 1,
-        "daysSinceLastEdit": 52
+        "daysSinceLastEdit": 52,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1172,7 +1240,8 @@
         "path": "packages/react-reconciler/src/ReactChildFiber.js",
         "sizeBytes": 72914,
         "commits90d": 3,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 3
       },
       "score": 17,
       "type": "healthy",
@@ -1189,7 +1258,8 @@
         "path": "fixtures/flight/src/LargeContent.js",
         "sizeBytes": 69583,
         "commits90d": 0,
-        "daysSinceLastEdit": 298
+        "daysSinceLastEdit": 298,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -1206,7 +1276,8 @@
         "path": "scripts/error-codes/codes.json",
         "sizeBytes": 68875,
         "commits90d": 4,
-        "daysSinceLastEdit": 3
+        "daysSinceLastEdit": 3,
+        "inboundRefs": 0
       },
       "score": 23,
       "type": "healthy",
@@ -1223,7 +1294,8 @@
         "path": "packages/react/src/__tests__/ReactProfiler-test.internal.js",
         "sizeBytes": 68082,
         "commits90d": 0,
-        "daysSinceLastEdit": 437
+        "daysSinceLastEdit": 437,
+        "inboundRefs": 0
       },
       "score": 21,
       "type": "healthy",
@@ -1240,7 +1312,8 @@
         "path": "packages/internal-test-utils/__tests__/ReactInternalTestUtils-test.js",
         "sizeBytes": 67214,
         "commits90d": 0,
-        "daysSinceLastEdit": 305
+        "daysSinceLastEdit": 305,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -1257,7 +1330,8 @@
         "path": "packages/react-refresh/src/__tests__/ReactFreshIntegration-test.js",
         "sizeBytes": 66549,
         "commits90d": 0,
-        "daysSinceLastEdit": 298
+        "daysSinceLastEdit": 298,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -1274,7 +1348,8 @@
         "path": "packages/react-dom/src/__tests__/ReactUpdates-test.js",
         "sizeBytes": 66233,
         "commits90d": 3,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 17,
       "type": "healthy",
@@ -1291,7 +1366,8 @@
         "path": "flow-typed/environments/bom.js",
         "sizeBytes": 66133,
         "commits90d": 1,
-        "daysSinceLastEdit": 67
+        "daysSinceLastEdit": 67,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1308,7 +1384,8 @@
         "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRulesOfHooks-test.js",
         "sizeBytes": 65193,
         "commits90d": 0,
-        "daysSinceLastEdit": 389
+        "daysSinceLastEdit": 389,
+        "inboundRefs": 0
       },
       "score": 19,
       "type": "healthy",
@@ -1325,7 +1402,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactHooks-test.internal.js",
         "sizeBytes": 64905,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1342,7 +1420,8 @@
         "path": "packages/react-server/src/ReactFlightReplyServer.js",
         "sizeBytes": 64689,
         "commits90d": 2,
-        "daysSinceLastEdit": 45
+        "daysSinceLastEdit": 45,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1359,7 +1438,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMHydrationDiff-test.js",
         "sizeBytes": 64548,
         "commits90d": 0,
-        "daysSinceLastEdit": 135
+        "daysSinceLastEdit": 135,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1376,7 +1456,8 @@
         "path": "compiler/crates/react_compiler_reactive_scopes/src/build_reactive_function.rs",
         "sizeBytes": 63145,
         "commits90d": 0,
-        "daysSinceLastEdit": 159
+        "daysSinceLastEdit": 159,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -1393,7 +1474,8 @@
         "path": "compiler/crates/react_compiler_hir/src/print.rs",
         "sizeBytes": 62430,
         "commits90d": 2,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1410,7 +1492,8 @@
         "path": "compiler/crates/react_compiler_typeinference/src/infer_types.rs",
         "sizeBytes": 61769,
         "commits90d": 2,
-        "daysSinceLastEdit": 31
+        "daysSinceLastEdit": 31,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1427,7 +1510,8 @@
         "path": "compiler/crates/react_compiler_hir/src/visitors.rs",
         "sizeBytes": 61200,
         "commits90d": 1,
-        "daysSinceLastEdit": 78
+        "daysSinceLastEdit": 78,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1444,7 +1528,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMSelect-test.js",
         "sizeBytes": 61009,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1461,7 +1546,8 @@
         "path": "compiler/packages/snap/src/minimize.ts",
         "sizeBytes": 59090,
         "commits90d": 0,
-        "daysSinceLastEdit": 172
+        "daysSinceLastEdit": 172,
+        "inboundRefs": 0
       },
       "score": 9,
       "type": "healthy",
@@ -1478,7 +1564,8 @@
         "path": "fixtures/attribute-behavior/src/attributes.js",
         "sizeBytes": 59027,
         "commits90d": 0,
-        "daysSinceLastEdit": 922
+        "daysSinceLastEdit": 922,
+        "inboundRefs": 0
       },
       "score": 44,
       "type": "tombstone",
@@ -1495,7 +1582,8 @@
         "path": "packages/react-dom/src/__tests__/DOMPropertyOperations-test.js",
         "sizeBytes": 58738,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1512,7 +1600,8 @@
         "path": "packages/react-client/src/ReactFlightReplyClient.js",
         "sizeBytes": 56980,
         "commits90d": 2,
-        "daysSinceLastEdit": 45
+        "daysSinceLastEdit": 45,
+        "inboundRefs": 1
       },
       "score": 11,
       "type": "healthy",
@@ -1529,7 +1618,8 @@
         "path": "compiler/crates/react_compiler/src/entrypoint/validate_source_locations.rs",
         "sizeBytes": 56869,
         "commits90d": 1,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1546,7 +1636,8 @@
         "path": "compiler/crates/react_compiler_ast/src/visitor.rs",
         "sizeBytes": 56836,
         "commits90d": 0,
-        "daysSinceLastEdit": 170
+        "daysSinceLastEdit": 170,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -1563,7 +1654,8 @@
         "path": "packages/react-dom/src/__tests__/ReactComponentLifeCycle-test.js",
         "sizeBytes": 55251,
         "commits90d": 0,
-        "daysSinceLastEdit": 305
+        "daysSinceLastEdit": 305,
+        "inboundRefs": 0
       },
       "score": 15,
       "type": "healthy",
@@ -1580,7 +1672,8 @@
         "path": "compiler/crates/react_compiler_validation/src/validate_no_ref_access_in_render.rs",
         "sizeBytes": 54993,
         "commits90d": 3,
-        "daysSinceLastEdit": 45
+        "daysSinceLastEdit": 45,
+        "inboundRefs": 0
       },
       "score": 17,
       "type": "healthy",
@@ -1597,7 +1690,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactIncrementalErrorHandling-test.internal.js",
         "sizeBytes": 54819,
         "commits90d": 0,
-        "daysSinceLastEdit": 269
+        "daysSinceLastEdit": 269,
+        "inboundRefs": 0
       },
       "score": 13,
       "type": "healthy",
@@ -1614,7 +1708,8 @@
         "path": "compiler/crates/react_compiler_validation/src/validate_no_derived_computations_in_effects.rs",
         "sizeBytes": 54254,
         "commits90d": 1,
-        "daysSinceLastEdit": 80
+        "daysSinceLastEdit": 80,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1631,7 +1726,8 @@
         "path": "compiler/crates/react_compiler_lowering/src/hir_builder.rs",
         "sizeBytes": 54253,
         "commits90d": 1,
-        "daysSinceLastEdit": 87
+        "daysSinceLastEdit": 87,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1648,7 +1744,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactAsyncActions-test.js",
         "sizeBytes": 52907,
         "commits90d": 0,
-        "daysSinceLastEdit": 246
+        "daysSinceLastEdit": 246,
+        "inboundRefs": 0
       },
       "score": 12,
       "type": "healthy",
@@ -1665,7 +1762,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/HIR.ts",
         "sizeBytes": 52694,
         "commits90d": 2,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 50
       },
       "score": 11,
       "type": "healthy",
@@ -1682,7 +1780,8 @@
         "path": "packages/react-dom/src/__tests__/ReactDOMServerSelectiveHydration-test.internal.js",
         "sizeBytes": 52495,
         "commits90d": 0,
-        "daysSinceLastEdit": 948
+        "daysSinceLastEdit": 948,
+        "inboundRefs": 0
       },
       "score": 44,
       "type": "tombstone",
@@ -1699,7 +1798,8 @@
         "path": "compiler/crates/react_compiler_reactive_scopes/src/prune_non_escaping_scopes.rs",
         "sizeBytes": 52037,
         "commits90d": 1,
-        "daysSinceLastEdit": 78
+        "daysSinceLastEdit": 78,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1716,7 +1816,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/many-scopes-no-stack-overflow.expect.md",
         "sizeBytes": 51938,
         "commits90d": 0,
-        "daysSinceLastEdit": 172
+        "daysSinceLastEdit": 172,
+        "inboundRefs": 0
       },
       "score": 8,
       "type": "healthy",
@@ -1733,7 +1834,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactNewContext-test.js",
         "sizeBytes": 50203,
         "commits90d": 1,
-        "daysSinceLastEdit": 47
+        "daysSinceLastEdit": 47,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1750,7 +1852,8 @@
         "path": "packages/react-reconciler/src/ReactFiberApplyGesture.js",
         "sizeBytes": 49125,
         "commits90d": 1,
-        "daysSinceLastEdit": 52
+        "daysSinceLastEdit": 52,
+        "inboundRefs": 1
       },
       "score": 6,
       "type": "healthy",
@@ -1767,7 +1870,8 @@
         "path": "compiler/crates/react_compiler_hir/src/lib.rs",
         "sizeBytes": 48617,
         "commits90d": 3,
-        "daysSinceLastEdit": 11
+        "daysSinceLastEdit": 11,
+        "inboundRefs": 0
       },
       "score": 16,
       "type": "healthy",
@@ -1784,7 +1888,8 @@
         "path": "compiler/crates/react_compiler_reactive_scopes/src/promote_used_temporaries.rs",
         "sizeBytes": 47360,
         "commits90d": 1,
-        "daysSinceLastEdit": 78
+        "daysSinceLastEdit": 78,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1801,7 +1906,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactLazy-test.internal.js",
         "sizeBytes": 47129,
         "commits90d": 2,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 11,
       "type": "healthy",
@@ -1818,7 +1924,8 @@
         "path": "packages/react-noop-renderer/src/createReactNoop.js",
         "sizeBytes": 46971,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1835,7 +1942,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/DebugPrintHIR.ts",
         "sizeBytes": 46539,
         "commits90d": 2,
-        "daysSinceLastEdit": 29
+        "daysSinceLastEdit": 29,
+        "inboundRefs": 2
       },
       "score": 11,
       "type": "healthy",
@@ -1852,7 +1960,8 @@
         "path": ".github/workflows/runtime_build_and_test.yml",
         "sizeBytes": 46000,
         "commits90d": 3,
-        "daysSinceLastEdit": 23
+        "daysSinceLastEdit": 23,
+        "inboundRefs": 0
       },
       "score": 16,
       "type": "healthy",
@@ -1869,7 +1978,8 @@
         "path": "compiler/crates/react_compiler_optimization/src/constant_propagation.rs",
         "sizeBytes": 45878,
         "commits90d": 4,
-        "daysSinceLastEdit": 33
+        "daysSinceLastEdit": 33,
+        "inboundRefs": 0
       },
       "score": 22,
       "type": "healthy",
@@ -1886,7 +1996,8 @@
         "path": "compiler/crates/react_compiler_hir/src/environment.rs",
         "sizeBytes": 45302,
         "commits90d": 0,
-        "daysSinceLastEdit": 159
+        "daysSinceLastEdit": 159,
+        "inboundRefs": 0
       },
       "score": 7,
       "type": "healthy",
@@ -1903,7 +2014,8 @@
         "path": "packages/react-debug-tools/src/ReactDebugHooks.js",
         "sizeBytes": 45098,
         "commits90d": 2,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 1
       },
       "score": 11,
       "type": "healthy",
@@ -1920,7 +2032,8 @@
         "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_ranges.rs",
         "sizeBytes": 44867,
         "commits90d": 1,
-        "daysSinceLastEdit": 36
+        "daysSinceLastEdit": 36,
+        "inboundRefs": 0
       },
       "score": 6,
       "type": "healthy",
@@ -1937,7 +2050,8 @@
         "path": "packages/react-reconciler/src/ReactFiberLane.js",
         "sizeBytes": 44803,
         "commits90d": 4,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 7
       },
       "score": 22,
       "type": "healthy",
@@ -1954,7 +2068,8 @@
         "path": "packages/react-reconciler/src/ReactFiberPerformanceTrack.js",
         "sizeBytes": 44712,
         "commits90d": 0,
-        "daysSinceLastEdit": 176
+        "daysSinceLastEdit": 176,
+        "inboundRefs": 2
       },
       "score": 8,
       "type": "healthy",
@@ -1971,7 +2086,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/BuildReactiveFunction.ts",
         "sizeBytes": 44709,
         "commits90d": 0,
-        "daysSinceLastEdit": 278
+        "daysSinceLastEdit": 278,
+        "inboundRefs": 2
       },
       "score": 13,
       "type": "healthy",
@@ -1988,7 +2104,8 @@
         "path": "packages/react-reconciler/src/__tests__/Activity-test.js",
         "sizeBytes": 44088,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -2005,7 +2122,8 @@
         "path": "packages/react-devtools-shared/src/__tests__/storeStressSync-test.js",
         "sizeBytes": 43938,
         "commits90d": 1,
-        "daysSinceLastEdit": 4
+        "daysSinceLastEdit": 4,
+        "inboundRefs": 0
       },
       "score": 5,
       "type": "healthy",
@@ -2022,7 +2140,8 @@
         "path": "packages/react-reconciler/src/__tests__/ReactDeferredValue-test.js",
         "sizeBytes": 43656,
         "commits90d": 7,
-        "daysSinceLastEdit": 12
+        "daysSinceLastEdit": 12,
+        "inboundRefs": 0
       },
       "score": 38,
       "type": "tombstone",
@@ -2039,7 +2158,8 @@
         "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/ObjectShape.ts",
         "sizeBytes": 42534,
         "commits90d": 1,
-        "daysSinceLastEdit": 74
+        "daysSinceLastEdit": 74,
+        "inboundRefs": 8
       },
       "score": 5,
       "type": "healthy",
@@ -2052,5 +2172,12 @@
   ],
   "hauntingGrade": "restless",
   "truncated": true,
-  "analyzedAt": 1795928146801
+  "analyzedAt": 1795939204522,
+  "ghostDetection": {
+    "status": "limited",
+    "reason": "too_many_files",
+    "scannedFiles": 400,
+    "sourceFiles": 4456,
+    "scanLimit": 400
+  }
 }

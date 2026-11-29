@@ -1,5 +1,7 @@
 import { writeFileSync, mkdirSync } from 'fs'
 import { normalize, scoreFile, classifyFile, computeHauntingGrade } from '../src/lib/scoring'
+import { scanReferences } from '../src/lib/refs/scan'
+import { fetchRawFile } from '../src/lib/raw-file'
 
 // Inline the same logic as the analyze route to avoid Next.js module deps
 
@@ -19,7 +21,7 @@ async function ghFetch(url: string, options: RequestInit = {}) {
 async function fetchFileTree(owner: string, repo: string) {
   const res = await ghFetch(`https://api.github.com/repos/${owner}/${repo}/git/trees/HEAD?recursive=1`)
   if (!res.ok) throw new Error(`GitHub ${res.status} for ${owner}/${repo}`)
-  const data = await res.json() as { tree: Array<{ path: string, type: string, size?: number }> }
+  const data = await res.json() as { tree: Array<{ path: string, type: string, size?: number }>, truncated?: boolean }
   const files = data.tree
     .filter(f => f.type === 'blob')
     .filter(f => !EXCLUDED_PATHS.some(p => f.path.includes(p)))
@@ -28,7 +30,8 @@ async function fetchFileTree(owner: string, repo: string) {
     .slice(0, MAX_FILES)
     .map(f => ({ path: f.path, sizeBytes: f.size ?? 0 }))
   const truncated = data.tree.filter(f => f.type === 'blob').length > MAX_FILES
-  return { files, truncated }
+  const allPaths = data.tree.filter(f => f.type === 'blob').map(f => f.path)
+  return { files, truncated, allPaths, treeTruncated: data.truncated === true }
 }
 
 async function fetchCommitHistory(owner: string, repo: string, paths: string[]) {
@@ -96,12 +99,15 @@ async function fetchCommitHistory(owner: string, repo: string, paths: string[]) 
 async function generateFixture(owner: string, repo: string) {
   console.log(`\nGenerating fixture for ${owner}/${repo}...`)
   
-  const { files, truncated } = await fetchFileTree(owner, repo)
+  const { files, truncated, allPaths, treeTruncated } = await fetchFileTree(owner, repo)
   console.log(`  Found ${files.length} files (truncated: ${truncated})`)
   
   const paths = files.map(f => f.path)
-  const history = await fetchCommitHistory(owner, repo, paths)
-  console.log(`  Fetched commit history`)
+  const [history, scan] = await Promise.all([
+    fetchCommitHistory(owner, repo, paths),
+    scanReferences({ allPaths, displayedPaths: paths, treeTruncated, fetchBody: (p, signal) => fetchRawFile(owner, repo, p, signal), deadlineMs: 120_000 }),
+  ])
+  console.log(`  Fetched commit history; reference scan: ${JSON.stringify(scan.ghostDetection)}`)
   
   const commits90dValues = files.map(f => history[f.path]?.commits90d ?? 0)
   const ageValues = files.map(f => history[f.path]?.daysSinceLastEdit ?? 365)
@@ -113,10 +119,13 @@ async function generateFixture(owner: string, repo: string) {
   
   const nodes = files.map((f, i) => {
     const score = scoreFile({ churnNorm: churnNorms[i], ageNorm: ageNorms[i], sizeNorm: sizeNorms[i], todoCount: 0 })
-    const type = classifyFile({ score, churnNorm: churnNorms[i], ageNorm: ageNorms[i], commits90d: commits90dValues[i], todoCount: 0, path: f.path })
+    const inboundRefs = scan.inboundRefs.get(f.path) ?? 0
+    const ghostEligible = scan.ghostEligible.get(f.path) ?? false
+    const type = classifyFile({ score, churnNorm: churnNorms[i], ageNorm: ageNorms[i], commits90d: commits90dValues[i], todoCount: 0, path: f.path, inboundRefs, ghostEligible })
     const directory = f.path.includes('/') ? f.path.split('/')[0] : '(root)'
     
     const reasons: string[] = []
+    if (type === 'ghost') reasons.push('No file imports this')
     if (commits90dValues[i] === 0) reasons.push('No commits in 90 days')
     else if (churnNorms[i] >= 0.6) reasons.push(`High churn: ${commits90dValues[i]} commits`)
     if (ageNorms[i] >= 0.7) reasons.push(`Last edited ${ageValues[i]} days ago`)
@@ -131,6 +140,7 @@ async function generateFixture(owner: string, repo: string) {
         sizeBytes: f.sizeBytes,
         commits90d: commits90dValues[i],
         daysSinceLastEdit: ageValues[i],
+        inboundRefs,
       },
       score,
       type,
@@ -153,6 +163,7 @@ async function generateFixture(owner: string, repo: string) {
     hauntingGrade,
     truncated,
     analyzedAt: Date.now(),
+    ghostDetection: scan.ghostDetection,
   }
   
   mkdirSync('fixtures', { recursive: true })
