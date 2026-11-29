@@ -3,14 +3,7 @@ import { SummonForm } from "@/components/summon-form";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DEMO_REPOS, getFixture } from "@/lib/fixtures";
-import type { HauntingGrade } from "@/types";
-
-const GRADES: Record<HauntingGrade, { label: string; className: string }> = {
-  sanctified: { label: "Sanctified", className: "text-violet-400" },
-  restless: { label: "Restless", className: "text-tomb" },
-  haunted: { label: "Haunted", className: "text-cursed" },
-  cursed: { label: "Cursed", className: "text-red-400" },
-};
+import { GRADES } from "@/lib/grades";
 
 function getSummaries() {
   return DEMO_REPOS.map(({ owner, repo, language }) => {
