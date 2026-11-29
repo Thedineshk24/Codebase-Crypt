@@ -636,6 +636,21 @@
         "executionId": "90625186-f4ab-4705-926e-4ad83c454d80",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795346557030
+      },
+      {
+        "executionId": "81136042-679e-4153-8d65-9a29beebb5de",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795346639563
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795927981926
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928209534
       }
     ],
     "3.2: Write src/lib/fixtures.ts loading pre-baked JSON from fixtures/ by owner/repo key": [
@@ -643,6 +658,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363035
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928210901
       }
     ],
     "3.3: Generate fixtures/expressjs-express.json from real analyzer run": [
@@ -650,6 +670,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363130
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928212039
       }
     ],
     "3.4: Generate fixtures/fastapi-fastapi.json from real analyzer run": [
@@ -657,6 +682,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363234
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928213005
       }
     ],
     "3.5: Generate fixtures/facebook-react.json from real analyzer run": [
@@ -664,6 +694,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363325
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928213411
       }
     ],
     "3.6: Commit all three fixture files and verify every CryptNode has a valid GitHub file URL": [
@@ -671,6 +706,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363439
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928214618
       }
     ],
     "4.1: Build gothic hero layout with obsidian bg (#0B0A10), bone-white text (#F4F1EA), JetBrains Mono for paths": [
@@ -699,6 +739,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363804
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928747755
       }
     ],
     "4.5: Ensure keyboard accessibility (Enter submits, cards focusable) and WCAG AA contrast": [
@@ -706,6 +751,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345363901
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928748821
       }
     ],
     "4.6: Verify responsive layout at mobile and 1080p": [
@@ -713,6 +763,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364013
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928749322
       }
     ],
     "5.1: Set up ReactFlow canvas with pan, zoom, and MiniMap imported from @xyflow/react": [
@@ -727,6 +782,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364191
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928940798
       }
     ],
     "5.3: Build Ghost file node with #00E5FF cyan glow and CSS float keyframe animation": [
@@ -734,6 +794,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364282
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928941657
       }
     ],
     "5.4: Build Cursed Relic file node with #FF6B2B orange pulse animation": [
@@ -741,6 +806,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364373
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928942763
       }
     ],
     "5.5: Build Tombstone file node with #F59E0B amber badge": [
@@ -755,6 +825,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364536
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928944636
       }
     ],
     "5.7: Implement deterministic grid layout with cols = max(2, ceil(sqrt(n))), chambers tiled left-to-right wrapping at 2400px": [
@@ -762,6 +837,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364634
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928945927
       }
     ],
     "5.8: Verify nodes never overlap within a chamber": [
@@ -769,6 +849,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364725
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928946334
       }
     ],
     "6.1: Add filter pills for All, Ghosts, Cursed Relics, Tombstones with live entity counts": [
@@ -783,6 +868,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345364911
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929101541
       }
     ],
     "6.3: Show overall Haunting Grade badge with gothic label and correct color": [
@@ -818,6 +908,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345365382
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929559869
       }
     ],
     "7.4: Add GitHub file link opening in new tab": [
@@ -825,6 +920,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345365475
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929560794
       }
     ],
     "7.5: Add Exorcise button sending POST /api/exorcise with file content and metrics": [
@@ -884,6 +984,11 @@
         "executionId": "eea3bb35-84af-4ee5-8ef4-684437c607fd",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795346309535
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929593591
       }
     ],
     "8.3: Define Zod schema with requirements, design, and tasks string fields": [
@@ -960,6 +1065,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345366983
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929747233
       }
     ],
     "10.2: Show SummonLoader while GET /api/analyze runs for live repos": [
@@ -1065,6 +1175,157 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345368452
+      }
+    ],
+    "4.1: Install shadcn components: `npx shadcn@latest add button card badge input --yes`. Build gothic hero layout with obsidian bg (#0B0A10), bone-white text (#F4F1EA), JetBrains Mono for paths via globals.css @theme": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928232791
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928744552
+      }
+    ],
+    "4.2: Add GitHub URL input (shadcn Input) with format validation enabling Summon button only on valid URL": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928745398
+      }
+    ],
+    "4.3: Add three demo crypt cards (shadcn Card) loaded from fixtures.ts showing repo name, language badge (shadcn Badge), Haunting Grade, node count": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928746260
+      }
+    ],
+    "5.1: Set up ReactFlow canvas with pan, zoom, and MiniMap imported from @xyflow/react; add @xyflow/react/dist/style.css import": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928759035
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928939723
+      }
+    ],
+    "5.5: Build Tombstone file node with #F59E0B amber badge (shadcn Badge)": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928943644
+      }
+    ],
+    "6.1: Add filter pills using shadcn Button (variant=outline when inactive, variant=default when active) for All, Ghosts, Cursed Relics, Tombstones with live entity counts": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795928971860
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929100662
+      }
+    ],
+    "6.3: Show overall Haunting Grade as shadcn Badge with gothic label and correct color": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929102692
+      }
+    ],
+    "6.4: Show truncation badge (shadcn Badge variant=secondary) when CryptData.truncated is true": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929103181
+      }
+    ],
+    "7.1: Install shadcn components: `npx shadcn@latest add sheet tabs separator --yes`. Build InspectorDrawer using shadcn Sheet (slide-in from right), opens on node click, closes on outside click or Escape": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929136556
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929559195
+      }
+    ],
+    "7.2: Trigger GET /api/file on drawer open and display LOC, TODO lines, inbound refs in shadcn Card rows": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929559397
+      }
+    ],
+    "7.5: Add Exorcise button (shadcn Button) sending POST /api/exorcise with file content and metrics": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929561794
+      }
+    ],
+    "7.6: Build ExorciseModal using shadcn Artifact AI element (install: `npx shadcn@latest add artifact --yes`) with ArtifactHeader, ArtifactActions for copy/download, ArtifactContent for spec; use shadcn Tabs inside ArtifactContent for requirements/design/tasks tabs": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929563342
+      }
+    ],
+    "7.7: Wire copy action in ArtifactActions to clipboard API (ArtifactAction with CopyIcon)": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929564807
+      }
+    ],
+    "7.8: Wire download action in ArtifactActions to JSZip bundle producing exorcise-slug.zip": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929565761
+      }
+    ],
+    "7.9: Show shimmer text (\"Summoning spec...\") using className=\"shimmer\" while LLM call is in-flight; render deterministic fallback spec if LLM call fails": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929566470
+      }
+    ],
+    "9.1: Build SummonLoader using shimmer CSS utility (className=\"shimmer\") cycling through: \"Unearthing file tree...\", \"Reading commit spirits...\", \"Calculating curses...\", \"Mapping the crypt...\"": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929593793
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929725318
+      }
+    ],
+    "9.2: Build ErrorCard using shadcn Card with gothic-themed CardHeader and CardContent per error type (not found, private, rate limited)": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929726249
+      }
+    ],
+    "9.3: Show all three demo crypt cards (shadcn Card) on error screen with one-click navigation": [
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929727045
       }
     ]
   }

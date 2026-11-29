@@ -34,12 +34,12 @@ Implement the lazy file fetch route and generate pre-baked fixture JSON for thre
 
 **Depends on:** Task 2
 
-- [ ] 3.1: Implement GET /api/file?owner=&repo=&path= fetching raw.githubusercontent.com, returning loc/todoCount/todoLines/imports
-- [ ] 3.2: Write src/lib/fixtures.ts loading pre-baked JSON from fixtures/ by owner/repo key
-- [ ] 3.3: Generate fixtures/expressjs-express.json from real analyzer run
-- [ ] 3.4: Generate fixtures/fastapi-fastapi.json from real analyzer run
-- [ ] 3.5: Generate fixtures/facebook-react.json from real analyzer run
-- [ ] 3.6: Commit all three fixture files and verify every CryptNode has a valid GitHub file URL
+- [x] 3.1: Implement GET /api/file?owner=&repo=&path= fetching raw.githubusercontent.com, returning loc/todoCount/todoLines/imports
+- [x] 3.2: Write src/lib/fixtures.ts loading pre-baked JSON from fixtures/ by owner/repo key
+- [x] 3.3: Generate fixtures/expressjs-express.json from real analyzer run
+- [x] 3.4: Generate fixtures/fastapi-fastapi.json from real analyzer run
+- [x] 3.5: Generate fixtures/facebook-react.json from real analyzer run
+- [x] 3.6: Commit all three fixture files and verify every CryptNode has a valid GitHub file URL
 
 ## Task 4: Landing page
 
@@ -47,12 +47,12 @@ Build src/app/page.tsx. Install shadcn Button, Card, Badge components. Use shadc
 
 **Depends on:** Task 3
 
-- [ ] 4.1: Install shadcn components: `npx shadcn@latest add button card badge input --yes`. Build gothic hero layout with obsidian bg (#0B0A10), bone-white text (#F4F1EA), JetBrains Mono for paths via globals.css @theme
-- [ ] 4.2: Add GitHub URL input (shadcn Input) with format validation enabling Summon button only on valid URL
-- [ ] 4.3: Add three demo crypt cards (shadcn Card) loaded from fixtures.ts showing repo name, language badge (shadcn Badge), Haunting Grade, node count
-- [ ] 4.4: Wire navigation to /crypt/[owner]/[repo] on submit and card click
-- [ ] 4.5: Ensure keyboard accessibility (Enter submits, cards focusable) and WCAG AA contrast
-- [ ] 4.6: Verify responsive layout at mobile and 1080p
+- [x] 4.1: Install shadcn components: `npx shadcn@latest add button card badge input --yes`. Build gothic hero layout with obsidian bg (#0B0A10), bone-white text (#F4F1EA), JetBrains Mono for paths via globals.css @theme
+- [x] 4.2: Add GitHub URL input (shadcn Input) with format validation enabling Summon button only on valid URL
+- [x] 4.3: Add three demo crypt cards (shadcn Card) loaded from fixtures.ts showing repo name, language badge (shadcn Badge), Haunting Grade, node count
+- [x] 4.4: Wire navigation to /crypt/[owner]/[repo] on submit and card click
+- [x] 4.5: Ensure keyboard accessibility (Enter submits, cards focusable) and WCAG AA contrast
+- [x] 4.6: Verify responsive layout at mobile and 1080p
 
 ## Task 5: Crypt Map — React Flow canvas and Chamber nodes
 
@@ -60,14 +60,14 @@ Build src/components/CryptMap.tsx using @xyflow/react v13+.
 
 **Depends on:** Task 3
 
-- [ ] 5.1: Set up ReactFlow canvas with pan, zoom, and MiniMap imported from @xyflow/react; add @xyflow/react/dist/style.css import
-- [ ] 5.2: Build Chamber parent node component as gothic stone container with #151320 bg and directory label
-- [ ] 5.3: Build Ghost file node with #00E5FF cyan glow and CSS float keyframe animation
-- [ ] 5.4: Build Cursed Relic file node with #FF6B2B orange pulse animation
-- [ ] 5.5: Build Tombstone file node with #F59E0B amber badge (shadcn Badge)
-- [ ] 5.6: Build Healthy file node with #8B5CF6 violet border
-- [ ] 5.7: Implement deterministic grid layout with cols = max(2, ceil(sqrt(n))), chambers tiled left-to-right wrapping at 2400px
-- [ ] 5.8: Verify nodes never overlap within a chamber
+- [x] 5.1: Set up ReactFlow canvas with pan, zoom, and MiniMap imported from @xyflow/react; add @xyflow/react/dist/style.css import
+- [x] 5.2: Build Chamber parent node component as gothic stone container with #151320 bg and directory label
+- [x] 5.3: Build Ghost file node with #00E5FF cyan glow and CSS float keyframe animation
+- [x] 5.4: Build Cursed Relic file node with #FF6B2B orange pulse animation
+- [x] 5.5: Build Tombstone file node with #F59E0B amber badge (shadcn Badge)
+- [x] 5.6: Build Healthy file node with #8B5CF6 violet border
+- [x] 5.7: Implement deterministic grid layout with cols = max(2, ceil(sqrt(n))), chambers tiled left-to-right wrapping at 2400px
+- [x] 5.8: Verify nodes never overlap within a chamber
 
 ## Task 6: HUD, search, and filter
 
@@ -75,10 +75,10 @@ Build src/components/HUD.tsx using shadcn Button for filter pills and Badge for 
 
 **Depends on:** Task 5
 
-- [ ] 6.1: Add filter pills using shadcn Button (variant=outline when inactive, variant=default when active) for All, Ghosts, Cursed Relics, Tombstones with live entity counts
-- [ ] 6.2: Implement real-time filename search dimming non-matching nodes under 16ms per keystroke
-- [ ] 6.3: Show overall Haunting Grade as shadcn Badge with gothic label and correct color
-- [ ] 6.4: Show truncation badge (shadcn Badge variant=secondary) when CryptData.truncated is true
+- [x] 6.1: Add filter pills using shadcn Button (variant=outline when inactive, variant=default when active) for All, Ghosts, Cursed Relics, Tombstones with live entity counts
+- [x] 6.2: Implement real-time filename search dimming non-matching nodes under 16ms per keystroke
+- [x] 6.3: Show overall Haunting Grade as shadcn Badge with gothic label and correct color
+- [x] 6.4: Show truncation badge (shadcn Badge variant=secondary) when CryptData.truncated is true
 
 ## Task 7: Inspector Drawer and Exorcise modal
 
@@ -86,15 +86,15 @@ Build InspectorDrawer.tsx using shadcn Sheet. Build ExorciseModal.tsx using shad
 
 **Depends on:** Task 6
 
-- [ ] 7.1: Install shadcn components: `npx shadcn@latest add sheet tabs separator --yes`. Build InspectorDrawer using shadcn Sheet (slide-in from right), opens on node click, closes on outside click or Escape
-- [ ] 7.2: Trigger GET /api/file on drawer open and display LOC, TODO lines, inbound refs in shadcn Card rows
-- [ ] 7.3: Add todo_bonus to displayed score after lazy fetch
-- [ ] 7.4: Add GitHub file link opening in new tab
-- [ ] 7.5: Add Exorcise button (shadcn Button) sending POST /api/exorcise with file content and metrics
-- [ ] 7.6: Build ExorciseModal using shadcn Artifact AI element (install: `npx shadcn@latest add artifact --yes`) with ArtifactHeader, ArtifactActions for copy/download, ArtifactContent for spec; use shadcn Tabs inside ArtifactContent for requirements/design/tasks tabs
-- [ ] 7.7: Wire copy action in ArtifactActions to clipboard API (ArtifactAction with CopyIcon)
-- [ ] 7.8: Wire download action in ArtifactActions to JSZip bundle producing exorcise-slug.zip
-- [ ] 7.9: Show shimmer text ("Summoning spec...") using className="shimmer" while LLM call is in-flight; render deterministic fallback spec if LLM call fails
+- [x] 7.1: Install shadcn components: `npx shadcn@latest add sheet tabs separator --yes`. Build InspectorDrawer using shadcn Sheet (slide-in from right), opens on node click, closes on outside click or Escape
+- [x] 7.2: Trigger GET /api/file on drawer open and display LOC, TODO lines, inbound refs in shadcn Card rows
+- [x] 7.3: Add todo_bonus to displayed score after lazy fetch
+- [x] 7.4: Add GitHub file link opening in new tab
+- [x] 7.5: Add Exorcise button (shadcn Button) sending POST /api/exorcise with file content and metrics
+- [x] 7.6: Build ExorciseModal using shadcn Artifact AI element (install: `npx shadcn@latest add artifact --yes`) with ArtifactHeader, ArtifactActions for copy/download, ArtifactContent for spec; use shadcn Tabs inside ArtifactContent for requirements/design/tasks tabs
+- [x] 7.7: Wire copy action in ArtifactActions to clipboard API (ArtifactAction with CopyIcon)
+- [x] 7.8: Wire download action in ArtifactActions to JSZip bundle producing exorcise-slug.zip
+- [x] 7.9: Show shimmer text ("Summoning spec...") using className="shimmer" while LLM call is in-flight; render deterministic fallback spec if LLM call fails
 
 ## Task 8: Exorcise API route with Gemini 2.5 Flash
 
@@ -103,7 +103,7 @@ Implement src/app/api/exorcise/route.ts.
 **Depends on:** Task 1
 
 - [x] 8.1: Implement POST /api/exorcise accepting owner, repo, path, fileContent, metrics
-- [ ] 8.2: Call generateObject from ai with google('gemini-2.5-flash') from @ai-sdk/google
+- [x] 8.2: Call generateObject from ai with google('gemini-2.5-flash') from @ai-sdk/google
 - [x] 8.3: Define Zod schema with requirements, design, and tasks string fields
 - [x] 8.4: Truncate fileContent to 4000 chars in prompt if needed
 - [x] 8.5: Enforce 8s timeout via AbortSignal.timeout(8000)
@@ -115,9 +115,9 @@ Build SummonLoader.tsx and ErrorCard.tsx using shadcn primitives and shimmer.
 
 **Depends on:** Task 4
 
-- [ ] 9.1: Build SummonLoader using shimmer CSS utility (className="shimmer") cycling through: "Unearthing file tree...", "Reading commit spirits...", "Calculating curses...", "Mapping the crypt..."
-- [ ] 9.2: Build ErrorCard using shadcn Card with gothic-themed CardHeader and CardContent per error type (not found, private, rate limited)
-- [ ] 9.3: Show all three demo crypt cards (shadcn Card) on error screen with one-click navigation
+- [x] 9.1: Build SummonLoader using shimmer CSS utility (className="shimmer") cycling through: "Unearthing file tree...", "Reading commit spirits...", "Calculating curses...", "Mapping the crypt..."
+- [x] 9.2: Build ErrorCard using shadcn Card with gothic-themed CardHeader and CardContent per error type (not found, private, rate limited)
+- [x] 9.3: Show all three demo crypt cards (shadcn Card) on error screen with one-click navigation
 
 ## Task 10: Crypt Explorer page and end-to-end wiring
 
@@ -125,7 +125,7 @@ Build src/app/crypt/[owner]/[repo]/page.tsx wiring all components together.
 
 **Depends on:** Task 5, Task 6, Task 7, Task 9
 
-- [ ] 10.1: Check fixtures by owner/repo and render CryptMap immediately with zero API calls for demo repos
+- [-] 10.1: Check fixtures by owner/repo and render CryptMap immediately with zero API calls for demo repos
 - [ ] 10.2: Show SummonLoader while GET /api/analyze runs for live repos
 - [ ] 10.3: Pass CryptData to CryptMap and HUD
 - [ ] 10.4: Wire node click to open InspectorDrawer with correct node data
