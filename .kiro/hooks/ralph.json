@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Ralph loop",
+      "description": "Ralph loop for Kiro. Disabled: in Kiro IDE a Stop hook's continue decision works once, but the Stop hook does not run again after the turn it started, so a loop gets one automatic continuation per user message. The IDE Stop event also carries only cwd, hook_event_name, and session_id, so the hook cannot read the agent's reply. See issue #12.",
+      "enabled": false,
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "bash .kiro/hooks/stop-hook.sh"
+      },
+      "timeout": 30
+    }
+  ]
+}
