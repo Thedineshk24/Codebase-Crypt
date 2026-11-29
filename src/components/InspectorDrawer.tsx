@@ -28,7 +28,7 @@ const TYPE_BADGE: Record<HauntingType, string> = {
   ghost: 'text-ghost shadow-[0_0_10px_rgba(0,229,255,0.45)]',
   'cursed-relic': 'text-cursed shadow-[0_0_10px_rgba(255,107,43,0.45)]',
   tombstone: 'text-tomb shadow-[0_0_10px_rgba(245,158,11,0.4)]',
-  healthy: 'text-healthy shadow-[0_0_10px_rgba(139,92,246,0.4)]',
+  healthy: 'text-violet-400 shadow-[0_0_10px_rgba(139,92,246,0.4)]',
 }
 const MAX_TODOS = 10
 

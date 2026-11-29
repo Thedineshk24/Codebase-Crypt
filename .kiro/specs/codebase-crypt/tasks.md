@@ -125,13 +125,13 @@ Build src/app/crypt/[owner]/[repo]/page.tsx wiring all components together.
 
 **Depends on:** Task 5, Task 6, Task 7, Task 9
 
-- [-] 10.1: Check fixtures by owner/repo and render CryptMap immediately with zero API calls for demo repos
-- [ ] 10.2: Show SummonLoader while GET /api/analyze runs for live repos
-- [ ] 10.3: Pass CryptData to CryptMap and HUD
-- [ ] 10.4: Wire node click to open InspectorDrawer with correct node data
-- [ ] 10.5: Render ErrorCard on API error (404, 403, timeout)
-- [ ] 10.6: Set page title to owner/repo — Codebase Crypt
-- [ ] 10.7: Add canonical link for shareable URL
+- [x] 10.1: Check fixtures by owner/repo and render CryptMap immediately with zero API calls for demo repos
+- [x] 10.2: Show SummonLoader while GET /api/analyze runs for live repos
+- [x] 10.3: Pass CryptData to CryptMap and HUD
+- [x] 10.4: Wire node click to open InspectorDrawer with correct node data
+- [x] 10.5: Render ErrorCard on API error (404, 403, timeout)
+- [x] 10.6: Set page title to owner/repo — Codebase Crypt
+- [x] 10.7: Add canonical link for shareable URL
 
 ## Task 11: End-to-end verification and pre-submission checklist
 
@@ -139,7 +139,7 @@ Verify all P0 acceptance criteria on the live Vercel deployment.
 
 **Depends on:** Task 10
 
-- [ ] 11.1: Run npm test and confirm 100% pass for unit and property-based tests
+- [-] 11.1: Run npm test and confirm 100% pass for unit and property-based tests
 - [ ] 11.2: Verify all three demo crypts load in under 500ms
 - [ ] 11.3: Verify live repo analysis of expressjs/express completes in under 10s
 - [ ] 11.4: Verify Exorcise spec generates in under 8s with file-specific content

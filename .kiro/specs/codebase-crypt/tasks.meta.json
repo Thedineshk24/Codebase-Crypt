@@ -1070,6 +1070,11 @@
         "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795929747233
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929956904
       }
     ],
     "10.2: Show SummonLoader while GET /api/analyze runs for live repos": [
@@ -1077,6 +1082,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367082
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929957302
       }
     ],
     "10.3: Pass CryptData to CryptMap and HUD": [
@@ -1084,6 +1094,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367183
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929957553
       }
     ],
     "10.4: Wire node click to open InspectorDrawer with correct node data": [
@@ -1091,6 +1106,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367284
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929957804
       }
     ],
     "10.5: Render ErrorCard on API error (404, 403, timeout)": [
@@ -1098,6 +1118,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367375
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929958404
       }
     ],
     "10.6: Set page title to owner/repo — Codebase Crypt": [
@@ -1105,6 +1130,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367493
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929959394
       }
     ],
     "10.7: Add canonical link for shareable URL": [
@@ -1112,6 +1142,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367583
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929960008
       }
     ],
     "11.1: Run npm test and confirm 100% pass for unit and property-based tests": [
@@ -1119,6 +1154,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367672
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795929990953
       }
     ],
     "11.2: Verify all three demo crypts load in under 500ms": [

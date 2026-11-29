@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import fc from 'fast-check'
-import { normalize, scoreFile, classifyFile, computeHauntingGrade, ENTRYPOINT_REGEX } from './scoring'
+import { normalize, scoreFile, classifyFile, computeHauntingGrade } from './scoring'
 import type { CryptNode } from '@/types'
 
 // ---------------------------------------------------------------------------

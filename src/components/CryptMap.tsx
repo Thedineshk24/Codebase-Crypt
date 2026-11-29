@@ -1,6 +1,6 @@
 'use client'
 
-import { memo, useEffect, useMemo, useRef, type MutableRefObject } from 'react'
+import { memo, useMemo } from 'react'
 import {
   ReactFlow,
   MiniMap,
@@ -19,7 +19,7 @@ type ChamberData = { name: string }
 type FileData = {
   node: CryptNode
   dimmed: boolean
-  clickRef: MutableRefObject<((node: CryptNode) => void) | undefined>
+  onActivate?: (node: CryptNode) => void
 }
 type ChamberFlowNode = Node<ChamberData, 'chamber'>
 type FileFlowNode = Node<FileData, 'file'>
@@ -49,9 +49,9 @@ const ChamberNode = memo(function ChamberNode({ data }: NodeProps<ChamberFlowNod
 })
 
 const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
-  const { node, dimmed, clickRef } = data
+  const { node, dimmed, onActivate } = data
   const base = node.path.split('/').pop() ?? node.path
-  const activate = () => clickRef.current?.(node)
+  const activate = () => onActivate?.(node)
   return (
     <div
       role="button"
@@ -93,11 +93,6 @@ export function CryptMap({
   highlightedIds?: Set<string> | null
   onNodeClick?: (node: CryptNode) => void
 }) {
-  const clickRef = useRef(onNodeClick)
-  useEffect(() => {
-    clickRef.current = onNodeClick
-  }, [onNodeClick])
-
   const nodes = useMemo(() => {
     const { chambers, files } = layoutCrypt(data.nodes)
     const out: (ChamberFlowNode | FileFlowNode)[] = chambers.map((c) => ({
@@ -122,7 +117,7 @@ export function CryptMap({
         data: {
           node: f.node,
           dimmed: !!highlightedIds && !highlightedIds.has(f.node.id),
-          clickRef,
+          onActivate: onNodeClick,
         },
         style: { width: f.width, height: f.height },
         draggable: false,
@@ -131,7 +126,7 @@ export function CryptMap({
       })
     }
     return out
-  }, [data, highlightedIds])
+  }, [data, highlightedIds, onNodeClick])
 
   return (
     <div className="h-full w-full">
