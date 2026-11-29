@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { fetchFileTree, fetchCommitHistory } from '@/lib/github'
-import { scoreFile, classifyFile, computeHauntingGrade } from '@/lib/scoring'
+import { normalize, scoreFile, classifyFile, computeHauntingGrade } from '@/lib/scoring'
 import type { CryptNode, CryptData } from '@/types'
 
 export async function GET(request: NextRequest) {
@@ -45,19 +45,22 @@ export async function GET(request: NextRequest) {
   // Fetch commit history
   const commitMap = await fetchCommitHistory(owner, repo, paths)
 
-  // Compute max values for normalization
-  const maxCommits = Math.max(...files.map(f => commitMap.get(f.path)?.commits90d ?? 0), 0)
-  const maxAge = Math.max(...files.map(f => commitMap.get(f.path)?.daysSinceLastEdit ?? 0), 0)
-  const maxSize = Math.max(...files.map(f => f.sizeBytes), 0)
+  const infos = files.map(f => commitMap.get(f.path) ?? { commits90d: 0, daysSinceLastEdit: 0 })
+  const historyAvailable = infos.every(i => i.historyAvailable !== false)
+
+  // Without per-file history, churn/age are unknown: use 0 so size alone drives the score
+  // and no file is classified as ghost (requires ageNorm >= 0.7).
+  const churnNorms = historyAvailable ? normalize(infos.map(i => i.commits90d)) : infos.map(() => 0)
+  const ageNorms = historyAvailable ? normalize(infos.map(i => i.daysSinceLastEdit)) : infos.map(() => 0)
+  const sizeNorms = normalize(files.map(f => f.sizeBytes))
 
   // Build nodes
   const nodes: CryptNode[] = files.map((file, idx) => {
-    const commitInfo = commitMap.get(file.path) ?? { commits90d: 0, daysSinceLastEdit: 0 }
-    const { commits90d, daysSinceLastEdit } = commitInfo
+    const { commits90d, daysSinceLastEdit } = infos[idx]
 
-    const churnNorm = maxCommits > 0 ? commits90d / maxCommits : 0
-    const ageNorm = maxAge > 0 ? daysSinceLastEdit / maxAge : 0
-    const sizeNorm = maxSize > 0 ? file.sizeBytes / maxSize : 0
+    const churnNorm = churnNorms[idx]
+    const ageNorm = ageNorms[idx]
+    const sizeNorm = sizeNorms[idx]
 
     // todoCount is not available from static analysis here — default 0
     const todoCount: number = 0
@@ -67,9 +70,13 @@ export async function GET(request: NextRequest) {
 
     // Build reasons
     const reasons: string[] = []
-    if (commits90d === 0) reasons.push('0 commits in 90 days')
-    else if (churnNorm >= 0.6) reasons.push(`High churn: ${commits90d} commits`)
-    if (daysSinceLastEdit > 180) reasons.push(`Last edited ${daysSinceLastEdit} days ago`)
+    if (!historyAvailable) {
+      reasons.push('Commit history unavailable (no GITHUB_TOKEN)')
+    } else {
+      if (commits90d === 0) reasons.push('0 commits in 90 days')
+      else if (churnNorm >= 0.6) reasons.push(`High churn: ${commits90d} commits`)
+      if (daysSinceLastEdit > 180) reasons.push(`Last edited ${daysSinceLastEdit} days ago`)
+    }
     if (sizeNorm >= 0.8) reasons.push(`Large file: ${file.sizeBytes} bytes`)
     if (todoCount > 0) reasons.push(`${todoCount} TODO comment${todoCount === 1 ? '' : 's'}`)
 

@@ -1,0 +1,2054 @@
+{
+  "owner": "fastapi",
+  "repo": "fastapi",
+  "nodes": [
+    {
+      "id": "docs/en/docs/release-notes.md",
+      "path": "docs/en/docs/release-notes.md",
+      "metrics": {
+        "path": "docs/en/docs/release-notes.md",
+        "sizeBytes": 742261,
+        "commits90d": 20,
+        "daysSinceLastEdit": 10
+      },
+      "score": 100,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 20 commits",
+        "Large file: 742261 bytes"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/docs/release-notes.md"
+    },
+    {
+      "id": "tests/test_include_router_defaults_overrides.py",
+      "path": "tests/test_include_router_defaults_overrides.py",
+      "metrics": {
+        "path": "tests/test_include_router_defaults_overrides.py",
+        "sizeBytes": 394863,
+        "commits90d": 0,
+        "daysSinceLastEdit": 293
+      },
+      "score": 83,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 293 days ago"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_include_router_defaults_overrides.py"
+    },
+    {
+      "id": "fastapi/routing.py",
+      "path": "fastapi/routing.py",
+      "metrics": {
+        "path": "fastapi/routing.py",
+        "sizeBytes": 277959,
+        "commits90d": 10,
+        "daysSinceLastEdit": 10
+      },
+      "score": 45,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/routing.py"
+    },
+    {
+      "id": "fastapi/applications.py",
+      "path": "fastapi/applications.py",
+      "metrics": {
+        "path": "fastapi/applications.py",
+        "sizeBytes": 198556,
+        "commits90d": 6,
+        "daysSinceLastEdit": 10
+      },
+      "score": 28,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/applications.py"
+    },
+    {
+      "id": "tests/test_generate_unique_id_function.py",
+      "path": "tests/test_generate_unique_id_function.py",
+      "metrics": {
+        "path": "tests/test_generate_unique_id_function.py",
+        "sizeBytes": 76760,
+        "commits90d": 0,
+        "daysSinceLastEdit": 293
+      },
+      "score": 68,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 293 days ago"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_generate_unique_id_function.py"
+    },
+    {
+      "id": "fastapi/param_functions.py",
+      "path": "fastapi/param_functions.py",
+      "metrics": {
+        "path": "fastapi/param_functions.py",
+        "sizeBytes": 76369,
+        "commits90d": 4,
+        "daysSinceLastEdit": 14
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/param_functions.py"
+    },
+    {
+      "id": "docs/en/data/translation_reviewers.yml",
+      "path": "docs/en/data/translation_reviewers.yml",
+      "metrics": {
+        "path": "docs/en/data/translation_reviewers.yml",
+        "sizeBytes": 68035,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 34,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/data/translation_reviewers.yml"
+    },
+    {
+      "id": "tests/test_application.py",
+      "path": "tests/test_application.py",
+      "metrics": {
+        "path": "tests/test_application.py",
+        "sizeBytes": 58296,
+        "commits90d": 0,
+        "daysSinceLastEdit": 293
+      },
+      "score": 67,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 293 days ago"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_application.py"
+    },
+    {
+      "id": "fastapi/dependencies/utils.py",
+      "path": "fastapi/dependencies/utils.py",
+      "metrics": {
+        "path": "fastapi/dependencies/utils.py",
+        "sizeBytes": 57721,
+        "commits90d": 20,
+        "daysSinceLastEdit": 11
+      },
+      "score": 67,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 20 commits"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/dependencies/utils.py"
+    },
+    {
+      "id": "tests/test_response_model_as_return_annotation.py",
+      "path": "tests/test_response_model_as_return_annotation.py",
+      "metrics": {
+        "path": "tests/test_response_model_as_return_annotation.py",
+        "sizeBytes": 51969,
+        "commits90d": 0,
+        "daysSinceLastEdit": 166
+      },
+      "score": 37,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_response_model_as_return_annotation.py"
+    },
+    {
+      "id": "docs/hi/docs/deployment/docker.md",
+      "path": "docs/hi/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/hi/docs/deployment/docker.md",
+        "sizeBytes": 46716,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/uk/docs/deployment/docker.md",
+      "path": "docs/uk/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/uk/docs/deployment/docker.md",
+        "sizeBytes": 46013,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/ru/docs/deployment/docker.md",
+      "path": "docs/ru/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/ru/docs/deployment/docker.md",
+        "sizeBytes": 44603,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/deployment/docker.md"
+    },
+    {
+      "id": "tests/test_frontend.py",
+      "path": "tests/test_frontend.py",
+      "metrics": {
+        "path": "tests/test_frontend.py",
+        "sizeBytes": 42856,
+        "commits90d": 3,
+        "daysSinceLastEdit": 19
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_frontend.py"
+    },
+    {
+      "id": "docs/hi/docs/async.md",
+      "path": "docs/hi/docs/async.md",
+      "metrics": {
+        "path": "docs/hi/docs/async.md",
+        "sizeBytes": 42121,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/async.md"
+    },
+    {
+      "id": "docs/hi/docs/alternatives.md",
+      "path": "docs/hi/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/hi/docs/alternatives.md",
+        "sizeBytes": 41294,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/alternatives.md"
+    },
+    {
+      "id": "tests/test_request_params/test_form/test_nullable_and_defaults.py",
+      "path": "tests/test_request_params/test_form/test_nullable_and_defaults.py",
+      "metrics": {
+        "path": "tests/test_request_params/test_form/test_nullable_and_defaults.py",
+        "sizeBytes": 39766,
+        "commits90d": 6,
+        "daysSinceLastEdit": 36
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_request_params/test_form/test_nullable_and_defaults.py"
+    },
+    {
+      "id": "docs/hi/docs/index.md",
+      "path": "docs/hi/docs/index.md",
+      "metrics": {
+        "path": "docs/hi/docs/index.md",
+        "sizeBytes": 38895,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/index.md"
+    },
+    {
+      "id": "docs/ru/docs/async.md",
+      "path": "docs/ru/docs/async.md",
+      "metrics": {
+        "path": "docs/ru/docs/async.md",
+        "sizeBytes": 38867,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/async.md"
+    },
+    {
+      "id": "tests/test_openapi_separate_input_output_schemas.py",
+      "path": "tests/test_openapi_separate_input_output_schemas.py",
+      "metrics": {
+        "path": "tests/test_openapi_separate_input_output_schemas.py",
+        "sizeBytes": 38073,
+        "commits90d": 1,
+        "daysSinceLastEdit": 13
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_openapi_separate_input_output_schemas.py"
+    },
+    {
+      "id": "docs/ru/docs/alternatives.md",
+      "path": "docs/ru/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/ru/docs/alternatives.md",
+        "sizeBytes": 37940,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/alternatives.md"
+    },
+    {
+      "id": "docs/uk/docs/alternatives.md",
+      "path": "docs/uk/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/uk/docs/alternatives.md",
+        "sizeBytes": 37930,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/alternatives.md"
+    },
+    {
+      "id": "docs/ja/docs/deployment/docker.md",
+      "path": "docs/ja/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/ja/docs/deployment/docker.md",
+        "sizeBytes": 37662,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/uk/docs/async.md",
+      "path": "docs/uk/docs/async.md",
+      "metrics": {
+        "path": "docs/uk/docs/async.md",
+        "sizeBytes": 37535,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/async.md"
+    },
+    {
+      "id": "tests/test_schema_extra_examples.py",
+      "path": "tests/test_schema_extra_examples.py",
+      "metrics": {
+        "path": "tests/test_schema_extra_examples.py",
+        "sizeBytes": 35532,
+        "commits90d": 0,
+        "daysSinceLastEdit": 284
+      },
+      "score": 64,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 284 days ago"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_schema_extra_examples.py"
+    },
+    {
+      "id": "docs/hi/docs/deployment/concepts.md",
+      "path": "docs/hi/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/hi/docs/deployment/concepts.md",
+        "sizeBytes": 35240,
+        "commits90d": 0,
+        "daysSinceLastEdit": 137
+      },
+      "score": 30,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/deployment/concepts.md"
+    },
+    {
+      "id": "tests/test_router_include_context.py",
+      "path": "tests/test_router_include_context.py",
+      "metrics": {
+        "path": "tests/test_router_include_context.py",
+        "sizeBytes": 35008,
+        "commits90d": 1,
+        "daysSinceLastEdit": 45
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_router_include_context.py"
+    },
+    {
+      "id": "docs/ru/docs/index.md",
+      "path": "docs/ru/docs/index.md",
+      "metrics": {
+        "path": "docs/ru/docs/index.md",
+        "sizeBytes": 34910,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/index.md"
+    },
+    {
+      "id": "docs/uk/docs/index.md",
+      "path": "docs/uk/docs/index.md",
+      "metrics": {
+        "path": "docs/uk/docs/index.md",
+        "sizeBytes": 34771,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/index.md"
+    },
+    {
+      "id": "docs/ko/docs/deployment/docker.md",
+      "path": "docs/ko/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/ko/docs/deployment/docker.md",
+        "sizeBytes": 33507,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/en/data/people.yml",
+      "path": "docs/en/data/people.yml",
+      "metrics": {
+        "path": "docs/en/data/people.yml",
+        "sizeBytes": 33502,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 33,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/data/people.yml"
+    },
+    {
+      "id": "docs/de/docs/deployment/docker.md",
+      "path": "docs/de/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/de/docs/deployment/docker.md",
+        "sizeBytes": 33114,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/fr/docs/deployment/docker.md",
+      "path": "docs/fr/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/fr/docs/deployment/docker.md",
+        "sizeBytes": 33033,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/hi/docs/tutorial/bigger-applications.md",
+      "path": "docs/hi/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/hi/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 31799,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "tests/test_request_params/test_file/test_nullable_and_defaults.py",
+      "path": "tests/test_request_params/test_file/test_nullable_and_defaults.py",
+      "metrics": {
+        "path": "tests/test_request_params/test_file/test_nullable_and_defaults.py",
+        "sizeBytes": 31614,
+        "commits90d": 6,
+        "daysSinceLastEdit": 38
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_request_params/test_file/test_nullable_and_defaults.py"
+    },
+    {
+      "id": "docs/pt/docs/deployment/docker.md",
+      "path": "docs/pt/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/pt/docs/deployment/docker.md",
+        "sizeBytes": 31598,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/pt/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/ru/docs/tutorial/bigger-applications.md",
+      "path": "docs/ru/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/ru/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 31594,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/es/docs/deployment/docker.md",
+      "path": "docs/es/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/es/docs/deployment/docker.md",
+        "sizeBytes": 31426,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/es/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/ja/docs/alternatives.md",
+      "path": "docs/ja/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/ja/docs/alternatives.md",
+        "sizeBytes": 31324,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/alternatives.md"
+    },
+    {
+      "id": "docs/uk/docs/deployment/concepts.md",
+      "path": "docs/uk/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/uk/docs/deployment/concepts.md",
+        "sizeBytes": 30376,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 33,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/deployment/concepts.md"
+    },
+    {
+      "id": "docs/ru/docs/deployment/concepts.md",
+      "path": "docs/ru/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/ru/docs/deployment/concepts.md",
+        "sizeBytes": 30374,
+        "commits90d": 0,
+        "daysSinceLastEdit": 148
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/deployment/concepts.md"
+    },
+    {
+      "id": "tests/test_union_form_normalization.py",
+      "path": "tests/test_union_form_normalization.py",
+      "metrics": {
+        "path": "tests/test_union_form_normalization.py",
+        "sizeBytes": 30311,
+        "commits90d": 6,
+        "daysSinceLastEdit": 36
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_union_form_normalization.py"
+    },
+    {
+      "id": "docs/tr/docs/deployment/docker.md",
+      "path": "docs/tr/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/tr/docs/deployment/docker.md",
+        "sizeBytes": 30270,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/tr/docs/deployment/docker.md"
+    },
+    {
+      "id": "fastapi/params.py",
+      "path": "fastapi/params.py",
+      "metrics": {
+        "path": "fastapi/params.py",
+        "sizeBytes": 29896,
+        "commits90d": 4,
+        "daysSinceLastEdit": 14
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/params.py"
+    },
+    {
+      "id": "docs/ja/docs/index.md",
+      "path": "docs/ja/docs/index.md",
+      "metrics": {
+        "path": "docs/ja/docs/index.md",
+        "sizeBytes": 29882,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/index.md"
+    },
+    {
+      "id": "tests/test_dependency_concurrency.py",
+      "path": "tests/test_dependency_concurrency.py",
+      "metrics": {
+        "path": "tests/test_dependency_concurrency.py",
+        "sizeBytes": 29478,
+        "commits90d": 1,
+        "daysSinceLastEdit": 14
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_dependency_concurrency.py"
+    },
+    {
+      "id": "docs/uk/docs/tutorial/bigger-applications.md",
+      "path": "docs/uk/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/uk/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 29264,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "fastapi/openapi/utils.py",
+      "path": "fastapi/openapi/utils.py",
+      "metrics": {
+        "path": "fastapi/openapi/utils.py",
+        "sizeBytes": 29114,
+        "commits90d": 3,
+        "daysSinceLastEdit": 38
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/openapi/utils.py"
+    },
+    {
+      "id": "docs/en/docs/deployment/docker.md",
+      "path": "docs/en/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/en/docs/deployment/docker.md",
+        "sizeBytes": 28940,
+        "commits90d": 0,
+        "daysSinceLastEdit": 127
+      },
+      "score": 27,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/ja/docs/async.md",
+      "path": "docs/ja/docs/async.md",
+      "metrics": {
+        "path": "docs/ja/docs/async.md",
+        "sizeBytes": 28667,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/async.md"
+    },
+    {
+      "id": "docs/ko/docs/async.md",
+      "path": "docs/ko/docs/async.md",
+      "metrics": {
+        "path": "docs/ko/docs/async.md",
+        "sizeBytes": 28185,
+        "commits90d": 1,
+        "daysSinceLastEdit": 20
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/async.md"
+    },
+    {
+      "id": "docs/de/docs/async.md",
+      "path": "docs/de/docs/async.md",
+      "metrics": {
+        "path": "docs/de/docs/async.md",
+        "sizeBytes": 27966,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/async.md"
+    },
+    {
+      "id": "docs/fr/docs/async.md",
+      "path": "docs/fr/docs/async.md",
+      "metrics": {
+        "path": "docs/fr/docs/async.md",
+        "sizeBytes": 27664,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/async.md"
+    },
+    {
+      "id": "docs/fr/docs/index.md",
+      "path": "docs/fr/docs/index.md",
+      "metrics": {
+        "path": "docs/fr/docs/index.md",
+        "sizeBytes": 27633,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/index.md"
+    },
+    {
+      "id": "tests/test_request_params/test_nullable_and_defaults.py",
+      "path": "tests/test_request_params/test_nullable_and_defaults.py",
+      "metrics": {
+        "path": "tests/test_request_params/test_nullable_and_defaults.py",
+        "sizeBytes": 27552,
+        "commits90d": 2,
+        "daysSinceLastEdit": 40
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_request_params/test_nullable_and_defaults.py"
+    },
+    {
+      "id": "docs/hi/docs/tutorial/query-params-str-validations.md",
+      "path": "docs/hi/docs/tutorial/query-params-str-validations.md",
+      "metrics": {
+        "path": "docs/hi/docs/tutorial/query-params-str-validations.md",
+        "sizeBytes": 27507,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/tutorial/query-params-str-validations.md"
+    },
+    {
+      "id": "docs/de/docs/index.md",
+      "path": "docs/de/docs/index.md",
+      "metrics": {
+        "path": "docs/de/docs/index.md",
+        "sizeBytes": 27490,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/index.md"
+    },
+    {
+      "id": "docs/uk/docs/tutorial/query-params-str-validations.md",
+      "path": "docs/uk/docs/tutorial/query-params-str-validations.md",
+      "metrics": {
+        "path": "docs/uk/docs/tutorial/query-params-str-validations.md",
+        "sizeBytes": 27463,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/tutorial/query-params-str-validations.md"
+    },
+    {
+      "id": "docs/ko/docs/index.md",
+      "path": "docs/ko/docs/index.md",
+      "metrics": {
+        "path": "docs/ko/docs/index.md",
+        "sizeBytes": 27411,
+        "commits90d": 1,
+        "daysSinceLastEdit": 20
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/index.md"
+    },
+    {
+      "id": "docs/fr/docs/alternatives.md",
+      "path": "docs/fr/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/fr/docs/alternatives.md",
+        "sizeBytes": 27288,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/alternatives.md"
+    },
+    {
+      "id": "docs/tr/docs/index.md",
+      "path": "docs/tr/docs/index.md",
+      "metrics": {
+        "path": "docs/tr/docs/index.md",
+        "sizeBytes": 27037,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/tr/docs/index.md"
+    },
+    {
+      "id": "docs/ko/docs/alternatives.md",
+      "path": "docs/ko/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/ko/docs/alternatives.md",
+        "sizeBytes": 26897,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/alternatives.md"
+    },
+    {
+      "id": "docs/de/docs/alternatives.md",
+      "path": "docs/de/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/de/docs/alternatives.md",
+        "sizeBytes": 26663,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/alternatives.md"
+    },
+    {
+      "id": "docs/pt/docs/index.md",
+      "path": "docs/pt/docs/index.md",
+      "metrics": {
+        "path": "docs/pt/docs/index.md",
+        "sizeBytes": 26634,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/pt/docs/index.md"
+    },
+    {
+      "id": "docs/es/docs/index.md",
+      "path": "docs/es/docs/index.md",
+      "metrics": {
+        "path": "docs/es/docs/index.md",
+        "sizeBytes": 26535,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/es/docs/index.md"
+    },
+    {
+      "id": "docs/ru/docs/tutorial/query-params-str-validations.md",
+      "path": "docs/ru/docs/tutorial/query-params-str-validations.md",
+      "metrics": {
+        "path": "docs/ru/docs/tutorial/query-params-str-validations.md",
+        "sizeBytes": 26452,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/tutorial/query-params-str-validations.md"
+    },
+    {
+      "id": "docs/hi/docs/tutorial/response-model.md",
+      "path": "docs/hi/docs/tutorial/response-model.md",
+      "metrics": {
+        "path": "docs/hi/docs/tutorial/response-model.md",
+        "sizeBytes": 26403,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/tutorial/response-model.md"
+    },
+    {
+      "id": "docs/hi/docs/tutorial/sql-databases.md",
+      "path": "docs/hi/docs/tutorial/sql-databases.md",
+      "metrics": {
+        "path": "docs/hi/docs/tutorial/sql-databases.md",
+        "sizeBytes": 26403,
+        "commits90d": 1,
+        "daysSinceLastEdit": 19
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/tutorial/sql-databases.md"
+    },
+    {
+      "id": "docs/hi/docs/advanced/advanced-dependencies.md",
+      "path": "docs/hi/docs/advanced/advanced-dependencies.md",
+      "metrics": {
+        "path": "docs/hi/docs/advanced/advanced-dependencies.md",
+        "sizeBytes": 26285,
+        "commits90d": 2,
+        "daysSinceLastEdit": 12
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/advanced/advanced-dependencies.md"
+    },
+    {
+      "id": "docs/ru/docs/tutorial/response-model.md",
+      "path": "docs/ru/docs/tutorial/response-model.md",
+      "metrics": {
+        "path": "docs/ru/docs/tutorial/response-model.md",
+        "sizeBytes": 26033,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/tutorial/response-model.md"
+    },
+    {
+      "id": "docs/pt/docs/async.md",
+      "path": "docs/pt/docs/async.md",
+      "metrics": {
+        "path": "docs/pt/docs/async.md",
+        "sizeBytes": 25835,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/pt/docs/async.md"
+    },
+    {
+      "id": "scripts/docs.py",
+      "path": "scripts/docs.py",
+      "metrics": {
+        "path": "scripts/docs.py",
+        "sizeBytes": 25812,
+        "commits90d": 4,
+        "daysSinceLastEdit": 19
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/scripts/docs.py"
+    },
+    {
+      "id": "docs/uk/docs/tutorial/response-model.md",
+      "path": "docs/uk/docs/tutorial/response-model.md",
+      "metrics": {
+        "path": "docs/uk/docs/tutorial/response-model.md",
+        "sizeBytes": 25741,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/tutorial/response-model.md"
+    },
+    {
+      "id": "docs/zh-hant/docs/deployment/docker.md",
+      "path": "docs/zh-hant/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/zh-hant/docs/deployment/docker.md",
+        "sizeBytes": 25612,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh-hant/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/zh/docs/deployment/docker.md",
+      "path": "docs/zh/docs/deployment/docker.md",
+      "metrics": {
+        "path": "docs/zh/docs/deployment/docker.md",
+        "sizeBytes": 25458,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh/docs/deployment/docker.md"
+    },
+    {
+      "id": "docs/es/docs/async.md",
+      "path": "docs/es/docs/async.md",
+      "metrics": {
+        "path": "docs/es/docs/async.md",
+        "sizeBytes": 25353,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/es/docs/async.md"
+    },
+    {
+      "id": "tests/test_forms_optional_models.py",
+      "path": "tests/test_forms_optional_models.py",
+      "metrics": {
+        "path": "tests/test_forms_optional_models.py",
+        "sizeBytes": 25329,
+        "commits90d": 3,
+        "daysSinceLastEdit": 36
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_forms_optional_models.py"
+    },
+    {
+      "id": "docs/en/docs/index.md",
+      "path": "docs/en/docs/index.md",
+      "metrics": {
+        "path": "docs/en/docs/index.md",
+        "sizeBytes": 25208,
+        "commits90d": 2,
+        "daysSinceLastEdit": 21
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/docs/index.md"
+    },
+    {
+      "id": "docs/ja/docs/deployment/concepts.md",
+      "path": "docs/ja/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/ja/docs/deployment/concepts.md",
+        "sizeBytes": 25020,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/deployment/concepts.md"
+    },
+    {
+      "id": "docs/pt/docs/alternatives.md",
+      "path": "docs/pt/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/pt/docs/alternatives.md",
+        "sizeBytes": 24997,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/pt/docs/alternatives.md"
+    },
+    {
+      "id": "docs/es/docs/alternatives.md",
+      "path": "docs/es/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/es/docs/alternatives.md",
+        "sizeBytes": 24989,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/es/docs/alternatives.md"
+    },
+    {
+      "id": "docs/hi/docs/deployment/https.md",
+      "path": "docs/hi/docs/deployment/https.md",
+      "metrics": {
+        "path": "docs/hi/docs/deployment/https.md",
+        "sizeBytes": 24839,
+        "commits90d": 0,
+        "daysSinceLastEdit": 137
+      },
+      "score": 29,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/deployment/https.md"
+    },
+    {
+      "id": "docs/zh-hant/docs/index.md",
+      "path": "docs/zh-hant/docs/index.md",
+      "metrics": {
+        "path": "docs/zh-hant/docs/index.md",
+        "sizeBytes": 24546,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh-hant/docs/index.md"
+    },
+    {
+      "id": "docs/tr/docs/alternatives.md",
+      "path": "docs/tr/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/tr/docs/alternatives.md",
+        "sizeBytes": 24512,
+        "commits90d": 0,
+        "daysSinceLastEdit": 101
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/tr/docs/alternatives.md"
+    },
+    {
+      "id": "docs/zh/docs/index.md",
+      "path": "docs/zh/docs/index.md",
+      "metrics": {
+        "path": "docs/zh/docs/index.md",
+        "sizeBytes": 24449,
+        "commits90d": 2,
+        "daysSinceLastEdit": 20
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh/docs/index.md"
+    },
+    {
+      "id": "docs/ja/docs/tutorial/bigger-applications.md",
+      "path": "docs/ja/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/ja/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 24368,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ja/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "tests/test_forms_multiple_unions.py",
+      "path": "tests/test_forms_multiple_unions.py",
+      "metrics": {
+        "path": "tests/test_forms_multiple_unions.py",
+        "sizeBytes": 24366,
+        "commits90d": 2,
+        "daysSinceLastEdit": 36
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_forms_multiple_unions.py"
+    },
+    {
+      "id": "docs/tr/docs/async.md",
+      "path": "docs/tr/docs/async.md",
+      "metrics": {
+        "path": "docs/tr/docs/async.md",
+        "sizeBytes": 24285,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/tr/docs/async.md"
+    },
+    {
+      "id": "fastapi/security/oauth2.py",
+      "path": "fastapi/security/oauth2.py",
+      "metrics": {
+        "path": "fastapi/security/oauth2.py",
+        "sizeBytes": 24206,
+        "commits90d": 1,
+        "daysSinceLastEdit": 41
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fastapi",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/fastapi/security/oauth2.py"
+    },
+    {
+      "id": "docs/hi/docs/advanced/security/oauth2-scopes.md",
+      "path": "docs/hi/docs/advanced/security/oauth2-scopes.md",
+      "metrics": {
+        "path": "docs/hi/docs/advanced/security/oauth2-scopes.md",
+        "sizeBytes": 24148,
+        "commits90d": 1,
+        "daysSinceLastEdit": 19
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/advanced/security/oauth2-scopes.md"
+    },
+    {
+      "id": "scripts/doc_parsing_utils.py",
+      "path": "scripts/doc_parsing_utils.py",
+      "metrics": {
+        "path": "scripts/doc_parsing_utils.py",
+        "sizeBytes": 24121,
+        "commits90d": 0,
+        "daysSinceLastEdit": 166
+      },
+      "score": 36,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/scripts/doc_parsing_utils.py"
+    },
+    {
+      "id": "tests/test_telemetry/test_http.py",
+      "path": "tests/test_telemetry/test_http.py",
+      "metrics": {
+        "path": "tests/test_telemetry/test_http.py",
+        "sizeBytes": 24077,
+        "commits90d": 2,
+        "daysSinceLastEdit": 41
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_telemetry/test_http.py"
+    },
+    {
+      "id": "docs/en/docs/async.md",
+      "path": "docs/en/docs/async.md",
+      "metrics": {
+        "path": "docs/en/docs/async.md",
+        "sizeBytes": 23978,
+        "commits90d": 1,
+        "daysSinceLastEdit": 44
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/docs/async.md"
+    },
+    {
+      "id": "tests/test_telemetry/test_runtime.py",
+      "path": "tests/test_telemetry/test_runtime.py",
+      "metrics": {
+        "path": "tests/test_telemetry/test_runtime.py",
+        "sizeBytes": 23915,
+        "commits90d": 3,
+        "daysSinceLastEdit": 51
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_telemetry/test_runtime.py"
+    },
+    {
+      "id": "tests/test_header_cookie_alias_choices.py",
+      "path": "tests/test_header_cookie_alias_choices.py",
+      "metrics": {
+        "path": "tests/test_header_cookie_alias_choices.py",
+        "sizeBytes": 23716,
+        "commits90d": 3,
+        "daysSinceLastEdit": 38
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_header_cookie_alias_choices.py"
+    },
+    {
+      "id": "docs/ru/docs/tutorial/sql-databases.md",
+      "path": "docs/ru/docs/tutorial/sql-databases.md",
+      "metrics": {
+        "path": "docs/ru/docs/tutorial/sql-databases.md",
+        "sizeBytes": 23460,
+        "commits90d": 1,
+        "daysSinceLastEdit": 19
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/tutorial/sql-databases.md"
+    },
+    {
+      "id": "tests/test_tutorial/test_bigger_applications/test_main.py",
+      "path": "tests/test_tutorial/test_bigger_applications/test_main.py",
+      "metrics": {
+        "path": "tests/test_tutorial/test_bigger_applications/test_main.py",
+        "sizeBytes": 23320,
+        "commits90d": 1,
+        "daysSinceLastEdit": 19
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_tutorial/test_bigger_applications/test_main.py"
+    },
+    {
+      "id": "docs/ru/docs/advanced/advanced-dependencies.md",
+      "path": "docs/ru/docs/advanced/advanced-dependencies.md",
+      "metrics": {
+        "path": "docs/ru/docs/advanced/advanced-dependencies.md",
+        "sizeBytes": 23255,
+        "commits90d": 2,
+        "daysSinceLastEdit": 12
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/advanced/advanced-dependencies.md"
+    },
+    {
+      "id": "docs/ru/docs/deployment/https.md",
+      "path": "docs/ru/docs/deployment/https.md",
+      "metrics": {
+        "path": "docs/ru/docs/deployment/https.md",
+        "sizeBytes": 23207,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/deployment/https.md"
+    },
+    {
+      "id": "docs/de/docs/tutorial/bigger-applications.md",
+      "path": "docs/de/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/de/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 23192,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/hi/docs/advanced/behind-a-proxy.md",
+      "path": "docs/hi/docs/advanced/behind-a-proxy.md",
+      "metrics": {
+        "path": "docs/hi/docs/advanced/behind-a-proxy.md",
+        "sizeBytes": 23098,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/advanced/behind-a-proxy.md"
+    },
+    {
+      "id": "docs/ko/docs/tutorial/bigger-applications.md",
+      "path": "docs/ko/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/ko/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 22974,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/zh-hant/docs/async.md",
+      "path": "docs/zh-hant/docs/async.md",
+      "metrics": {
+        "path": "docs/zh-hant/docs/async.md",
+        "sizeBytes": 22911,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh-hant/docs/async.md"
+    },
+    {
+      "id": "README.md",
+      "path": "README.md",
+      "metrics": {
+        "path": "README.md",
+        "sizeBytes": 22830,
+        "commits90d": 6,
+        "daysSinceLastEdit": 24
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/README.md"
+    },
+    {
+      "id": "docs/fr/docs/tutorial/bigger-applications.md",
+      "path": "docs/fr/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/fr/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 22721,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/en/docs/alternatives.md",
+      "path": "docs/en/docs/alternatives.md",
+      "metrics": {
+        "path": "docs/en/docs/alternatives.md",
+        "sizeBytes": 22663,
+        "commits90d": 0,
+        "daysSinceLastEdit": 127
+      },
+      "score": 27,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/docs/alternatives.md"
+    },
+    {
+      "id": "docs/uk/docs/advanced/advanced-dependencies.md",
+      "path": "docs/uk/docs/advanced/advanced-dependencies.md",
+      "metrics": {
+        "path": "docs/uk/docs/advanced/advanced-dependencies.md",
+        "sizeBytes": 22592,
+        "commits90d": 2,
+        "daysSinceLastEdit": 12
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/advanced/advanced-dependencies.md"
+    },
+    {
+      "id": "docs/uk/docs/tutorial/sql-databases.md",
+      "path": "docs/uk/docs/tutorial/sql-databases.md",
+      "metrics": {
+        "path": "docs/uk/docs/tutorial/sql-databases.md",
+        "sizeBytes": 22490,
+        "commits90d": 1,
+        "daysSinceLastEdit": 19
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/tutorial/sql-databases.md"
+    },
+    {
+      "id": "docs/zh/docs/async.md",
+      "path": "docs/zh/docs/async.md",
+      "metrics": {
+        "path": "docs/zh/docs/async.md",
+        "sizeBytes": 22395,
+        "commits90d": 1,
+        "daysSinceLastEdit": 26
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/zh/docs/async.md"
+    },
+    {
+      "id": "tests/test_forms_multiple_models.py",
+      "path": "tests/test_forms_multiple_models.py",
+      "metrics": {
+        "path": "tests/test_forms_multiple_models.py",
+        "sizeBytes": 22372,
+        "commits90d": 3,
+        "daysSinceLastEdit": 36
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "tests",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/tests/test_forms_multiple_models.py"
+    },
+    {
+      "id": "docs/uk/docs/deployment/https.md",
+      "path": "docs/uk/docs/deployment/https.md",
+      "metrics": {
+        "path": "docs/uk/docs/deployment/https.md",
+        "sizeBytes": 22297,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/deployment/https.md"
+    },
+    {
+      "id": "docs/uk/docs/advanced/behind-a-proxy.md",
+      "path": "docs/uk/docs/advanced/behind-a-proxy.md",
+      "metrics": {
+        "path": "docs/uk/docs/advanced/behind-a-proxy.md",
+        "sizeBytes": 21968,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/uk/docs/advanced/behind-a-proxy.md"
+    },
+    {
+      "id": "docs/de/docs/deployment/concepts.md",
+      "path": "docs/de/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/de/docs/deployment/concepts.md",
+        "sizeBytes": 21888,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/de/docs/deployment/concepts.md"
+    },
+    {
+      "id": "docs/fr/docs/deployment/concepts.md",
+      "path": "docs/fr/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/fr/docs/deployment/concepts.md",
+        "sizeBytes": 21887,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/fr/docs/deployment/concepts.md"
+    },
+    {
+      "id": "docs/tr/docs/tutorial/bigger-applications.md",
+      "path": "docs/tr/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/tr/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 21858,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/tr/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/ko/docs/deployment/concepts.md",
+      "path": "docs/ko/docs/deployment/concepts.md",
+      "metrics": {
+        "path": "docs/ko/docs/deployment/concepts.md",
+        "sizeBytes": 21748,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ko/docs/deployment/concepts.md"
+    },
+    {
+      "id": "docs/ru/docs/advanced/behind-a-proxy.md",
+      "path": "docs/ru/docs/advanced/behind-a-proxy.md",
+      "metrics": {
+        "path": "docs/ru/docs/advanced/behind-a-proxy.md",
+        "sizeBytes": 21674,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/ru/docs/advanced/behind-a-proxy.md"
+    },
+    {
+      "id": "docs/hi/docs/_llm-test.md",
+      "path": "docs/hi/docs/_llm-test.md",
+      "metrics": {
+        "path": "docs/hi/docs/_llm-test.md",
+        "sizeBytes": 21621,
+        "commits90d": 0,
+        "daysSinceLastEdit": 162
+      },
+      "score": 35,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/hi/docs/_llm-test.md"
+    },
+    {
+      "id": "docs/pt/docs/tutorial/bigger-applications.md",
+      "path": "docs/pt/docs/tutorial/bigger-applications.md",
+      "metrics": {
+        "path": "docs/pt/docs/tutorial/bigger-applications.md",
+        "sizeBytes": 21394,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/pt/docs/tutorial/bigger-applications.md"
+    },
+    {
+      "id": "docs/en/data/contributors.yml",
+      "path": "docs/en/data/contributors.yml",
+      "metrics": {
+        "path": "docs/en/data/contributors.yml",
+        "sizeBytes": 21392,
+        "commits90d": 0,
+        "daysSinceLastEdit": 150
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/fastapi/fastapi/blob/main/docs/en/data/contributors.yml"
+    }
+  ],
+  "hauntingGrade": "sanctified",
+  "truncated": true,
+  "analyzedAt": 1795928132206
+}

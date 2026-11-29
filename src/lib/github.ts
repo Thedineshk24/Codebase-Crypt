@@ -83,6 +83,8 @@ export async function fetchFileTree(owner: string, repo: string): Promise<FileTr
 export interface CommitInfo {
   commits90d: number
   daysSinceLastEdit: number
+  /** false when per-file history could not be fetched (REST fallback); metrics are placeholders */
+  historyAvailable?: boolean
 }
 
 export async function fetchCommitHistory(
@@ -177,7 +179,8 @@ export async function fetchCommitHistory(
 
   for (const path of paths) {
     if (!result.has(path)) {
-      result.set(path, { commits90d: 1, daysSinceLastEdit: daysSinceMostRecent })
+      // Per-file history is unknown here; callers must check historyAvailable
+      result.set(path, { commits90d: 0, daysSinceLastEdit: daysSinceMostRecent, historyAvailable: false })
     }
   }
 

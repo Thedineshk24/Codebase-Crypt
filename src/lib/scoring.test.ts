@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import fc from 'fast-check'
-import { scoreFile, classifyFile, computeHauntingGrade, ENTRYPOINT_REGEX } from './scoring'
+import { normalize, scoreFile, classifyFile, computeHauntingGrade, ENTRYPOINT_REGEX } from './scoring'
 import type { CryptNode } from '@/types'
 
 // ---------------------------------------------------------------------------
@@ -168,5 +168,33 @@ describe('classifyFile — property: exhaustiveness', () => {
         return ['ghost', 'cursed-relic', 'tombstone', 'healthy'].includes(type)
       }
     ))
+  })
+})
+
+describe('normalize', () => {
+  it('returns zeros for uniform input', () => {
+    expect(normalize([1, 1, 1])).toEqual([0, 0, 0])
+    expect(normalize([7])).toEqual([0])
+  })
+  it('min-max scales [0, 5, 10] to [0, 0.5, 1]', () => {
+    expect(normalize([0, 5, 10])).toEqual([0, 0.5, 1])
+  })
+  it('returns empty for empty input', () => {
+    expect(normalize([])).toEqual([])
+  })
+})
+
+describe('regression: identical metrics', () => {
+  it('does not classify every file as cursed-relic', () => {
+    const files = Array.from({ length: 10 }, (_, i) => `src/f${i}.ts`)
+    const churn = normalize(files.map(() => 1))
+    const age = normalize(files.map(() => 30))
+    const size = normalize(files.map(() => 500))
+    const types = files.map((path, i) => {
+      const score = scoreFile({ churnNorm: churn[i], ageNorm: age[i], sizeNorm: size[i], todoCount: 0 })
+      return classifyFile({ score, churnNorm: churn[i], ageNorm: age[i], commits90d: 1, todoCount: 0, path })
+    })
+    expect(types.every(t => t === 'cursed-relic')).toBe(false)
+    expect(types).not.toContain('cursed-relic')
   })
 })

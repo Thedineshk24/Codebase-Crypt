@@ -1,0 +1,2059 @@
+{
+  "owner": "expressjs",
+  "repo": "express",
+  "nodes": [
+    {
+      "id": "History.md",
+      "path": "History.md",
+      "metrics": {
+        "path": "History.md",
+        "sizeBytes": 121595,
+        "commits90d": 1,
+        "daysSinceLastEdit": 50
+      },
+      "score": 41,
+      "type": "tombstone",
+      "reasons": [
+        "Large file: 121595 bytes"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/History.md"
+    },
+    {
+      "id": "test/app.router.js",
+      "path": "test/app.router.js",
+      "metrics": {
+        "path": "test/app.router.js",
+        "sizeBytes": 29833,
+        "commits90d": 1,
+        "daysSinceLastEdit": 53
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.router.js"
+    },
+    {
+      "id": "test/res.sendFile.js",
+      "path": "test/res.sendFile.js",
+      "metrics": {
+        "path": "test/res.sendFile.js",
+        "sizeBytes": 27108,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.sendFile.js"
+    },
+    {
+      "id": "test/express.urlencoded.js",
+      "path": "test/express.urlencoded.js",
+      "metrics": {
+        "path": "test/express.urlencoded.js",
+        "sizeBytes": 26741,
+        "commits90d": 0,
+        "daysSinceLastEdit": 519
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/express.urlencoded.js"
+    },
+    {
+      "id": "lib/response.js",
+      "path": "lib/response.js",
+      "metrics": {
+        "path": "lib/response.js",
+        "sizeBytes": 25089,
+        "commits90d": 4,
+        "daysSinceLastEdit": 50
+      },
+      "score": 31,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/response.js"
+    },
+    {
+      "id": "test/express.json.js",
+      "path": "test/express.json.js",
+      "metrics": {
+        "path": "test/express.json.js",
+        "sizeBytes": 23675,
+        "commits90d": 0,
+        "daysSinceLastEdit": 519
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/express.json.js"
+    },
+    {
+      "id": "test/express.static.js",
+      "path": "test/express.static.js",
+      "metrics": {
+        "path": "test/express.static.js",
+        "sizeBytes": 23498,
+        "commits90d": 2,
+        "daysSinceLastEdit": 50
+      },
+      "score": 18,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/express.static.js"
+    },
+    {
+      "id": "test/Router.js",
+      "path": "test/Router.js",
+      "metrics": {
+        "path": "test/Router.js",
+        "sizeBytes": 17372,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/Router.js"
+    },
+    {
+      "id": "test/express.text.js",
+      "path": "test/express.text.js",
+      "metrics": {
+        "path": "test/express.text.js",
+        "sizeBytes": 17277,
+        "commits90d": 0,
+        "daysSinceLastEdit": 519
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/express.text.js"
+    },
+    {
+      "id": "test/app.render.js",
+      "path": "test/app.render.js",
+      "metrics": {
+        "path": "test/app.render.js",
+        "sizeBytes": 16932,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.render.js"
+    },
+    {
+      "id": "test/express.raw.js",
+      "path": "test/express.raw.js",
+      "metrics": {
+        "path": "test/express.raw.js",
+        "sizeBytes": 16296,
+        "commits90d": 0,
+        "daysSinceLastEdit": 519
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/express.raw.js"
+    },
+    {
+      "id": "test/res.send.js",
+      "path": "test/res.send.js",
+      "metrics": {
+        "path": "test/res.send.js",
+        "sizeBytes": 15572,
+        "commits90d": 1,
+        "daysSinceLastEdit": 74
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.send.js"
+    },
+    {
+      "id": "lib/application.js",
+      "path": "lib/application.js",
+      "metrics": {
+        "path": "lib/application.js",
+        "sizeBytes": 13953,
+        "commits90d": 0,
+        "daysSinceLastEdit": 166
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/application.js"
+    },
+    {
+      "id": "test/res.download.js",
+      "path": "test/res.download.js",
+      "metrics": {
+        "path": "test/res.download.js",
+        "sizeBytes": 13112,
+        "commits90d": 0,
+        "daysSinceLastEdit": 166
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.download.js"
+    },
+    {
+      "id": "test/app.use.js",
+      "path": "test/app.use.js",
+      "metrics": {
+        "path": "test/app.use.js",
+        "sizeBytes": 12605,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.use.js"
+    },
+    {
+      "id": "lib/request.js",
+      "path": "lib/request.js",
+      "metrics": {
+        "path": "lib/request.js",
+        "sizeBytes": 12283,
+        "commits90d": 1,
+        "daysSinceLastEdit": 50
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/request.js"
+    },
+    {
+      "id": "test/res.jsonp.js",
+      "path": "test/res.jsonp.js",
+      "metrics": {
+        "path": "test/res.jsonp.js",
+        "sizeBytes": 10853,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.jsonp.js"
+    },
+    {
+      "id": "Readme.md",
+      "path": "Readme.md",
+      "metrics": {
+        "path": "Readme.md",
+        "sizeBytes": 10375,
+        "commits90d": 2,
+        "daysSinceLastEdit": 42
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/Readme.md"
+    },
+    {
+      "id": "test/res.render.js",
+      "path": "test/res.render.js",
+      "metrics": {
+        "path": "test/res.render.js",
+        "sizeBytes": 9738,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.render.js"
+    },
+    {
+      "id": "test/res.location.js",
+      "path": "test/res.location.js",
+      "metrics": {
+        "path": "test/res.location.js",
+        "sizeBytes": 8421,
+        "commits90d": 0,
+        "daysSinceLastEdit": 287
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.location.js"
+    },
+    {
+      "id": "test/app.param.js",
+      "path": "test/app.param.js",
+      "metrics": {
+        "path": "test/app.param.js",
+        "sizeBytes": 7560,
+        "commits90d": 0,
+        "daysSinceLastEdit": 983
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.param.js"
+    },
+    {
+      "id": "test/res.cookie.js",
+      "path": "test/res.cookie.js",
+      "metrics": {
+        "path": "test/res.cookie.js",
+        "sizeBytes": 7428,
+        "commits90d": 0,
+        "daysSinceLastEdit": 689
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.cookie.js"
+    },
+    {
+      "id": "test/req.is.js",
+      "path": "test/req.is.js",
+      "metrics": {
+        "path": "test/req.is.js",
+        "sizeBytes": 7020,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.is.js"
+    },
+    {
+      "id": "test/Route.js",
+      "path": "test/Route.js",
+      "metrics": {
+        "path": "test/Route.js",
+        "sizeBytes": 6480,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/Route.js"
+    },
+    {
+      "id": "test/res.redirect.js",
+      "path": "test/res.redirect.js",
+      "metrics": {
+        "path": "test/res.redirect.js",
+        "sizeBytes": 6121,
+        "commits90d": 0,
+        "daysSinceLastEdit": 316
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.redirect.js"
+    },
+    {
+      "id": "test/res.format.js",
+      "path": "test/res.format.js",
+      "metrics": {
+        "path": "test/res.format.js",
+        "sizeBytes": 5901,
+        "commits90d": 0,
+        "daysSinceLastEdit": 591
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.format.js"
+    },
+    {
+      "id": "test/config.js",
+      "path": "test/config.js",
+      "metrics": {
+        "path": "test/config.js",
+        "sizeBytes": 5823,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/config.js"
+    },
+    {
+      "id": "lib/utils.js",
+      "path": "lib/utils.js",
+      "metrics": {
+        "path": "lib/utils.js",
+        "sizeBytes": 5293,
+        "commits90d": 0,
+        "daysSinceLastEdit": 362
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/utils.js"
+    },
+    {
+      "id": "test/res.json.js",
+      "path": "test/res.json.js",
+      "metrics": {
+        "path": "test/res.json.js",
+        "sizeBytes": 4812,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.json.js"
+    },
+    {
+      "id": "test/res.status.js",
+      "path": "test/res.status.js",
+      "metrics": {
+        "path": "test/res.status.js",
+        "sizeBytes": 4807,
+        "commits90d": 0,
+        "daysSinceLastEdit": 851
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.status.js"
+    },
+    {
+      "id": "test/app.route.js",
+      "path": "test/app.route.js",
+      "metrics": {
+        "path": "test/app.route.js",
+        "sizeBytes": 4762,
+        "commits90d": 0,
+        "daysSinceLastEdit": 746
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.route.js"
+    },
+    {
+      "id": "test/req.hostname.js",
+      "path": "test/req.hostname.js",
+      "metrics": {
+        "path": "test/req.hostname.js",
+        "sizeBytes": 4420,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 26,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.hostname.js"
+    },
+    {
+      "id": "test/req.subdomains.js",
+      "path": "test/req.subdomains.js",
+      "metrics": {
+        "path": "test/req.subdomains.js",
+        "sizeBytes": 4328,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 26,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.subdomains.js"
+    },
+    {
+      "id": "lib/view.js",
+      "path": "lib/view.js",
+      "metrics": {
+        "path": "lib/view.js",
+        "sizeBytes": 3809,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/view.js"
+    },
+    {
+      "id": "test/utils.js",
+      "path": "test/utils.js",
+      "metrics": {
+        "path": "test/utils.js",
+        "sizeBytes": 3768,
+        "commits90d": 0,
+        "daysSinceLastEdit": 301
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/utils.js"
+    },
+    {
+      "id": "examples/auth/index.js",
+      "path": "examples/auth/index.js",
+      "metrics": {
+        "path": "examples/auth/index.js",
+        "sizeBytes": 3570,
+        "commits90d": 0,
+        "daysSinceLastEdit": 272
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/auth/index.js"
+    },
+    {
+      "id": "test/req.host.js",
+      "path": "test/req.host.js",
+      "metrics": {
+        "path": "test/req.host.js",
+        "sizeBytes": 3536,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1745
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.host.js"
+    },
+    {
+      "id": "test/res.append.js",
+      "path": "test/res.append.js",
+      "metrics": {
+        "path": "test/res.append.js",
+        "sizeBytes": 3373,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.append.js"
+    },
+    {
+      "id": "test/acceptance/mvc.js",
+      "path": "test/acceptance/mvc.js",
+      "metrics": {
+        "path": "test/acceptance/mvc.js",
+        "sizeBytes": 3292,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4213
+      },
+      "score": 61,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4213 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/mvc.js"
+    },
+    {
+      "id": ".github/workflows/ci.yml",
+      "path": ".github/workflows/ci.yml",
+      "metrics": {
+        "path": ".github/workflows/ci.yml",
+        "sizeBytes": 3230,
+        "commits90d": 2,
+        "daysSinceLastEdit": 26
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/.github/workflows/ci.yml"
+    },
+    {
+      "id": "test/acceptance/web-service.js",
+      "path": "test/acceptance/web-service.js",
+      "metrics": {
+        "path": "test/acceptance/web-service.js",
+        "sizeBytes": 3129,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1808
+      },
+      "score": 26,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/web-service.js"
+    },
+    {
+      "id": "examples/view-locals/index.js",
+      "path": "examples/view-locals/index.js",
+      "metrics": {
+        "path": "examples/view-locals/index.js",
+        "sizeBytes": 3127,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/view-locals/index.js"
+    },
+    {
+      "id": "test/acceptance/auth.js",
+      "path": "test/acceptance/auth.js",
+      "metrics": {
+        "path": "test/acceptance/auth.js",
+        "sizeBytes": 3064,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/auth.js"
+    },
+    {
+      "id": "examples/web-service/index.js",
+      "path": "examples/web-service/index.js",
+      "metrics": {
+        "path": "examples/web-service/index.js",
+        "sizeBytes": 3044,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1375
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/web-service/index.js"
+    },
+    {
+      "id": "test/res.attachment.js",
+      "path": "test/res.attachment.js",
+      "metrics": {
+        "path": "test/res.attachment.js",
+        "sizeBytes": 3020,
+        "commits90d": 0,
+        "daysSinceLastEdit": 166
+      },
+      "score": 3,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.attachment.js"
+    },
+    {
+      "id": "test/app.request.js",
+      "path": "test/app.request.js",
+      "metrics": {
+        "path": "test/app.request.js",
+        "sizeBytes": 2983,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.request.js"
+    },
+    {
+      "id": ".github/workflows/scorecard.yml",
+      "path": ".github/workflows/scorecard.yml",
+      "metrics": {
+        "path": ".github/workflows/scorecard.yml",
+        "sizeBytes": 2981,
+        "commits90d": 3,
+        "daysSinceLastEdit": 26
+      },
+      "score": 18,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/.github/workflows/scorecard.yml"
+    },
+    {
+      "id": "test/req.ip.js",
+      "path": "test/req.ip.js",
+      "metrics": {
+        "path": "test/req.ip.js",
+        "sizeBytes": 2979,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.ip.js"
+    },
+    {
+      "id": "test/app.response.js",
+      "path": "test/app.response.js",
+      "metrics": {
+        "path": "test/app.response.js",
+        "sizeBytes": 2973,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.response.js"
+    },
+    {
+      "id": "test/req.accepts.js",
+      "path": "test/req.accepts.js",
+      "metrics": {
+        "path": "test/req.accepts.js",
+        "sizeBytes": 2964,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.accepts.js"
+    },
+    {
+      "id": "test/res.set.js",
+      "path": "test/res.set.js",
+      "metrics": {
+        "path": "test/res.set.js",
+        "sizeBytes": 2960,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.set.js"
+    },
+    {
+      "id": "test/app.options.js",
+      "path": "test/app.options.js",
+      "metrics": {
+        "path": "test/app.options.js",
+        "sizeBytes": 2845,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1745
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.options.js"
+    },
+    {
+      "id": ".github/workflows/npm-publish.yml",
+      "path": ".github/workflows/npm-publish.yml",
+      "metrics": {
+        "path": ".github/workflows/npm-publish.yml",
+        "sizeBytes": 2826,
+        "commits90d": 2,
+        "daysSinceLastEdit": 26
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/.github/workflows/npm-publish.yml"
+    },
+    {
+      "id": "test/res.type.js",
+      "path": "test/res.type.js",
+      "metrics": {
+        "path": "test/res.type.js",
+        "sizeBytes": 2812,
+        "commits90d": 0,
+        "daysSinceLastEdit": 278
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.type.js"
+    },
+    {
+      "id": ".github/workflows/legacy.yml",
+      "path": ".github/workflows/legacy.yml",
+      "metrics": {
+        "path": ".github/workflows/legacy.yml",
+        "sizeBytes": 2748,
+        "commits90d": 2,
+        "daysSinceLastEdit": 26
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/.github/workflows/legacy.yml"
+    },
+    {
+      "id": "test/app.js",
+      "path": "test/app.js",
+      "metrics": {
+        "path": "test/app.js",
+        "sizeBytes": 2738,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.js"
+    },
+    {
+      "id": "package.json",
+      "path": "package.json",
+      "metrics": {
+        "path": "package.json",
+        "sizeBytes": 2731,
+        "commits90d": 11,
+        "daysSinceLastEdit": 26
+      },
+      "score": 66,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 11 commits"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/package.json"
+    },
+    {
+      "id": "test/req.query.js",
+      "path": "test/req.query.js",
+      "metrics": {
+        "path": "test/req.query.js",
+        "sizeBytes": 2703,
+        "commits90d": 0,
+        "daysSinceLastEdit": 362
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.query.js"
+    },
+    {
+      "id": "test/req.fresh.js",
+      "path": "test/req.fresh.js",
+      "metrics": {
+        "path": "test/req.fresh.js",
+        "sizeBytes": 2695,
+        "commits90d": 0,
+        "daysSinceLastEdit": 139
+      },
+      "score": 2,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.fresh.js"
+    },
+    {
+      "id": "examples/error-pages/index.js",
+      "path": "examples/error-pages/index.js",
+      "metrics": {
+        "path": "examples/error-pages/index.js",
+        "sizeBytes": 2665,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/error-pages/index.js"
+    },
+    {
+      "id": ".github/workflows/codeql.yml",
+      "path": ".github/workflows/codeql.yml",
+      "metrics": {
+        "path": ".github/workflows/codeql.yml",
+        "sizeBytes": 2654,
+        "commits90d": 3,
+        "daysSinceLastEdit": 26
+      },
+      "score": 18,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/.github/workflows/codeql.yml"
+    },
+    {
+      "id": "test/req.protocol.js",
+      "path": "test/req.protocol.js",
+      "metrics": {
+        "path": "test/req.protocol.js",
+        "sizeBytes": 2579,
+        "commits90d": 0,
+        "daysSinceLastEdit": 464
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.protocol.js"
+    },
+    {
+      "id": "test/acceptance/route-separation.js",
+      "path": "test/acceptance/route-separation.js",
+      "metrics": {
+        "path": "test/acceptance/route-separation.js",
+        "sizeBytes": 2541,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4464
+      },
+      "score": 64,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4464 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/route-separation.js"
+    },
+    {
+      "id": "test/req.secure.js",
+      "path": "test/req.secure.js",
+      "metrics": {
+        "path": "test/req.secure.js",
+        "sizeBytes": 2457,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.secure.js"
+    },
+    {
+      "id": "examples/route-middleware/index.js",
+      "path": "examples/route-middleware/index.js",
+      "metrics": {
+        "path": "examples/route-middleware/index.js",
+        "sizeBytes": 2399,
+        "commits90d": 0,
+        "daysSinceLastEdit": 272
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/route-middleware/index.js"
+    },
+    {
+      "id": "test/req.range.js",
+      "path": "test/req.range.js",
+      "metrics": {
+        "path": "test/req.range.js",
+        "sizeBytes": 2351,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.range.js"
+    },
+    {
+      "id": "test/exports.js",
+      "path": "test/exports.js",
+      "metrics": {
+        "path": "test/exports.js",
+        "sizeBytes": 2344,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/exports.js"
+    },
+    {
+      "id": "examples/mvc/index.js",
+      "path": "examples/mvc/index.js",
+      "metrics": {
+        "path": "examples/mvc/index.js",
+        "sizeBytes": 2320,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/mvc/index.js"
+    },
+    {
+      "id": "test/acceptance/error-pages.js",
+      "path": "test/acceptance/error-pages.js",
+      "metrics": {
+        "path": "test/acceptance/error-pages.js",
+        "sizeBytes": 2315,
+        "commits90d": 0,
+        "daysSinceLastEdit": 3237
+      },
+      "score": 46,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 3237 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/error-pages.js"
+    },
+    {
+      "id": "examples/resource/index.js",
+      "path": "examples/resource/index.js",
+      "metrics": {
+        "path": "examples/resource/index.js",
+        "sizeBytes": 2295,
+        "commits90d": 0,
+        "daysSinceLastEdit": 810
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/resource/index.js"
+    },
+    {
+      "id": "examples/mvc/lib/boot.js",
+      "path": "examples/mvc/lib/boot.js",
+      "metrics": {
+        "path": "examples/mvc/lib/boot.js",
+        "sizeBytes": 2263,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/mvc/lib/boot.js"
+    },
+    {
+      "id": "test/app.engine.js",
+      "path": "test/app.engine.js",
+      "metrics": {
+        "path": "test/app.engine.js",
+        "sizeBytes": 2246,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.engine.js"
+    },
+    {
+      "id": "test/req.baseUrl.js",
+      "path": "test/req.baseUrl.js",
+      "metrics": {
+        "path": "test/req.baseUrl.js",
+        "sizeBytes": 2120,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.baseUrl.js"
+    },
+    {
+      "id": "test/app.listen.js",
+      "path": "test/app.listen.js",
+      "metrics": {
+        "path": "test/app.listen.js",
+        "sizeBytes": 2118,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.listen.js"
+    },
+    {
+      "id": "test/support/utils.js",
+      "path": "test/support/utils.js",
+      "metrics": {
+        "path": "test/support/utils.js",
+        "sizeBytes": 2089,
+        "commits90d": 2,
+        "daysSinceLastEdit": 50
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/support/utils.js"
+    },
+    {
+      "id": "test/res.vary.js",
+      "path": "test/res.vary.js",
+      "metrics": {
+        "path": "test/res.vary.js",
+        "sizeBytes": 1984,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1745
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.vary.js"
+    },
+    {
+      "id": "test/res.links.js",
+      "path": "test/res.links.js",
+      "metrics": {
+        "path": "test/res.links.js",
+        "sizeBytes": 1877,
+        "commits90d": 0,
+        "daysSinceLastEdit": 652
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.links.js"
+    },
+    {
+      "id": "test/acceptance/resource.js",
+      "path": "test/acceptance/resource.js",
+      "metrics": {
+        "path": "test/acceptance/resource.js",
+        "sizeBytes": 1844,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4419
+      },
+      "score": 63,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4419 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/resource.js"
+    },
+    {
+      "id": "test/acceptance/cookies.js",
+      "path": "test/acceptance/cookies.js",
+      "metrics": {
+        "path": "test/acceptance/cookies.js",
+        "sizeBytes": 1746,
+        "commits90d": 0,
+        "daysSinceLastEdit": 3853
+      },
+      "score": 55,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 3853 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/cookies.js"
+    },
+    {
+      "id": "test/req.ips.js",
+      "path": "test/req.ips.js",
+      "metrics": {
+        "path": "test/req.ips.js",
+        "sizeBytes": 1743,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.ips.js"
+    },
+    {
+      "id": "lib/express.js",
+      "path": "lib/express.js",
+      "metrics": {
+        "path": "lib/express.js",
+        "sizeBytes": 1636,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/lib/express.js"
+    },
+    {
+      "id": "test/req.acceptsCharsets.js",
+      "path": "test/req.acceptsCharsets.js",
+      "metrics": {
+        "path": "test/req.acceptsCharsets.js",
+        "sizeBytes": 1609,
+        "commits90d": 0,
+        "daysSinceLastEdit": 325
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.acceptsCharsets.js"
+    },
+    {
+      "id": "test/res.clearCookie.js",
+      "path": "test/res.clearCookie.js",
+      "metrics": {
+        "path": "test/res.clearCookie.js",
+        "sizeBytes": 1606,
+        "commits90d": 0,
+        "daysSinceLastEdit": 848
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.clearCookie.js"
+    },
+    {
+      "id": "examples/README.md",
+      "path": "examples/README.md",
+      "metrics": {
+        "path": "examples/README.md",
+        "sizeBytes": 1592,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1013
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/README.md"
+    },
+    {
+      "id": "examples/search/index.js",
+      "path": "examples/search/index.js",
+      "metrics": {
+        "path": "examples/search/index.js",
+        "sizeBytes": 1577,
+        "commits90d": 0,
+        "daysSinceLastEdit": 301
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/search/index.js"
+    },
+    {
+      "id": "test/app.routes.error.js",
+      "path": "test/app.routes.error.js",
+      "metrics": {
+        "path": "test/app.routes.error.js",
+        "sizeBytes": 1504,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.routes.error.js"
+    },
+    {
+      "id": "test/req.acceptsLanguages.js",
+      "path": "test/req.acceptsLanguages.js",
+      "metrics": {
+        "path": "test/req.acceptsLanguages.js",
+        "sizeBytes": 1425,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.acceptsLanguages.js"
+    },
+    {
+      "id": "examples/route-map/index.js",
+      "path": "examples/route-map/index.js",
+      "metrics": {
+        "path": "examples/route-map/index.js",
+        "sizeBytes": 1419,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/route-map/index.js"
+    },
+    {
+      "id": "test/req.get.js",
+      "path": "test/req.get.js",
+      "metrics": {
+        "path": "test/req.get.js",
+        "sizeBytes": 1415,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.get.js"
+    },
+    {
+      "id": "test/app.head.js",
+      "path": "test/app.head.js",
+      "metrics": {
+        "path": "test/app.head.js",
+        "sizeBytes": 1412,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/app.head.js"
+    },
+    {
+      "id": "test/acceptance/content-negotiation.js",
+      "path": "test/acceptance/content-negotiation.js",
+      "metrics": {
+        "path": "test/acceptance/content-negotiation.js",
+        "sizeBytes": 1402,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4575
+      },
+      "score": 65,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4575 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/content-negotiation.js"
+    },
+    {
+      "id": "examples/static-files/index.js",
+      "path": "examples/static-files/index.js",
+      "metrics": {
+        "path": "examples/static-files/index.js",
+        "sizeBytes": 1363,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/static-files/index.js"
+    },
+    {
+      "id": "examples/params/index.js",
+      "path": "examples/params/index.js",
+      "metrics": {
+        "path": "examples/params/index.js",
+        "sizeBytes": 1353,
+        "commits90d": 0,
+        "daysSinceLastEdit": 731
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/params/index.js"
+    },
+    {
+      "id": "examples/error/index.js",
+      "path": "examples/error/index.js",
+      "metrics": {
+        "path": "examples/error/index.js",
+        "sizeBytes": 1333,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1375
+      },
+      "score": 19,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/error/index.js"
+    },
+    {
+      "id": "examples/ejs/index.js",
+      "path": "examples/ejs/index.js",
+      "metrics": {
+        "path": "examples/ejs/index.js",
+        "sizeBytes": 1331,
+        "commits90d": 0,
+        "daysSinceLastEdit": 272
+      },
+      "score": 4,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/ejs/index.js"
+    },
+    {
+      "id": "examples/cookies/index.js",
+      "path": "examples/cookies/index.js",
+      "metrics": {
+        "path": "examples/cookies/index.js",
+        "sizeBytes": 1311,
+        "commits90d": 0,
+        "daysSinceLastEdit": 810
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/cookies/index.js"
+    },
+    {
+      "id": "test/acceptance/downloads.js",
+      "path": "test/acceptance/downloads.js",
+      "metrics": {
+        "path": "test/acceptance/downloads.js",
+        "sizeBytes": 1261,
+        "commits90d": 2,
+        "daysSinceLastEdit": 50
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/downloads.js"
+    },
+    {
+      "id": "LICENSE",
+      "path": "LICENSE",
+      "metrics": {
+        "path": "LICENSE",
+        "sizeBytes": 1249,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4301
+      },
+      "score": 61,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4301 days ago"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/LICENSE"
+    },
+    {
+      "id": "examples/downloads/index.js",
+      "path": "examples/downloads/index.js",
+      "metrics": {
+        "path": "examples/downloads/index.js",
+        "sizeBytes": 1193,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/downloads/index.js"
+    },
+    {
+      "id": "test/acceptance/vhost.js",
+      "path": "test/acceptance/vhost.js",
+      "metrics": {
+        "path": "test/acceptance/vhost.js",
+        "sizeBytes": 1190,
+        "commits90d": 0,
+        "daysSinceLastEdit": 4555
+      },
+      "score": 65,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 4555 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/vhost.js"
+    },
+    {
+      "id": "test/acceptance/multi-router.js",
+      "path": "test/acceptance/multi-router.js",
+      "metrics": {
+        "path": "test/acceptance/multi-router.js",
+        "sizeBytes": 1173,
+        "commits90d": 0,
+        "daysSinceLastEdit": 2998
+      },
+      "score": 43,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/multi-router.js"
+    },
+    {
+      "id": "examples/view-constructor/index.js",
+      "path": "examples/view-constructor/index.js",
+      "metrics": {
+        "path": "examples/view-constructor/index.js",
+        "sizeBytes": 1167,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/view-constructor/index.js"
+    },
+    {
+      "id": "examples/route-separation/index.js",
+      "path": "examples/route-separation/index.js",
+      "metrics": {
+        "path": "examples/route-separation/index.js",
+        "sizeBytes": 1136,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/route-separation/index.js"
+    },
+    {
+      "id": "test/req.stale.js",
+      "path": "test/req.stale.js",
+      "metrics": {
+        "path": "test/req.stale.js",
+        "sizeBytes": 1102,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.stale.js"
+    },
+    {
+      "id": "examples/view-constructor/github-view.js",
+      "path": "examples/view-constructor/github-view.js",
+      "metrics": {
+        "path": "examples/view-constructor/github-view.js",
+        "sizeBytes": 1069,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/view-constructor/github-view.js"
+    },
+    {
+      "id": "test/acceptance/params.js",
+      "path": "test/acceptance/params.js",
+      "metrics": {
+        "path": "test/acceptance/params.js",
+        "sizeBytes": 1064,
+        "commits90d": 0,
+        "daysSinceLastEdit": 3482
+      },
+      "score": 49,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 3482 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/params.js"
+    },
+    {
+      "id": "test/middleware.basic.js",
+      "path": "test/middleware.basic.js",
+      "metrics": {
+        "path": "test/middleware.basic.js",
+        "sizeBytes": 1051,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/middleware.basic.js"
+    },
+    {
+      "id": "test/acceptance/route-map.js",
+      "path": "test/acceptance/route-map.js",
+      "metrics": {
+        "path": "test/acceptance/route-map.js",
+        "sizeBytes": 1048,
+        "commits90d": 0,
+        "daysSinceLastEdit": 3402
+      },
+      "score": 48,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 3402 days ago"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/route-map.js"
+    },
+    {
+      "id": "examples/vhost/index.js",
+      "path": "examples/vhost/index.js",
+      "metrics": {
+        "path": "examples/vhost/index.js",
+        "sizeBytes": 1037,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/vhost/index.js"
+    },
+    {
+      "id": "test/req.xhr.js",
+      "path": "test/req.xhr.js",
+      "metrics": {
+        "path": "test/req.xhr.js",
+        "sizeBytes": 1030,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.xhr.js"
+    },
+    {
+      "id": "examples/markdown/index.js",
+      "path": "examples/markdown/index.js",
+      "metrics": {
+        "path": "examples/markdown/index.js",
+        "sizeBytes": 1025,
+        "commits90d": 0,
+        "daysSinceLastEdit": 687
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/markdown/index.js"
+    },
+    {
+      "id": "examples/online/index.js",
+      "path": "examples/online/index.js",
+      "metrics": {
+        "path": "examples/online/index.js",
+        "sizeBytes": 1024,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/online/index.js"
+    },
+    {
+      "id": "examples/route-separation/user.js",
+      "path": "examples/route-separation/user.js",
+      "metrics": {
+        "path": "examples/route-separation/user.js",
+        "sizeBytes": 1006,
+        "commits90d": 0,
+        "daysSinceLastEdit": 810
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/route-separation/user.js"
+    },
+    {
+      "id": "examples/content-negotiation/index.js",
+      "path": "examples/content-negotiation/index.js",
+      "metrics": {
+        "path": "examples/content-negotiation/index.js",
+        "sizeBytes": 1003,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/content-negotiation/index.js"
+    },
+    {
+      "id": "examples/session/redis.js",
+      "path": "examples/session/redis.js",
+      "metrics": {
+        "path": "examples/session/redis.js",
+        "sizeBytes": 957,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1760
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/session/redis.js"
+    },
+    {
+      "id": "test/req.acceptsEncodings.js",
+      "path": "test/req.acceptsEncodings.js",
+      "metrics": {
+        "path": "test/req.acceptsEncodings.js",
+        "sizeBytes": 953,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1745
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.acceptsEncodings.js"
+    },
+    {
+      "id": "test/res.sendStatus.js",
+      "path": "test/res.sendStatus.js",
+      "metrics": {
+        "path": "test/res.sendStatus.js",
+        "sizeBytes": 951,
+        "commits90d": 0,
+        "daysSinceLastEdit": 851
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/res.sendStatus.js"
+    },
+    {
+      "id": "test/acceptance/cookie-sessions.js",
+      "path": "test/acceptance/cookie-sessions.js",
+      "metrics": {
+        "path": "test/acceptance/cookie-sessions.js",
+        "sizeBytes": 942,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1808
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/acceptance/cookie-sessions.js"
+    },
+    {
+      "id": "examples/mvc/controllers/user/index.js",
+      "path": "examples/mvc/controllers/user/index.js",
+      "metrics": {
+        "path": "examples/mvc/controllers/user/index.js",
+        "sizeBytes": 873,
+        "commits90d": 1,
+        "daysSinceLastEdit": 53
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "examples",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/examples/mvc/controllers/user/index.js"
+    },
+    {
+      "id": "test/req.signedCookies.js",
+      "path": "test/req.signedCookies.js",
+      "metrics": {
+        "path": "test/req.signedCookies.js",
+        "sizeBytes": 851,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1753
+      },
+      "score": 25,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/expressjs/express/blob/main/test/req.signedCookies.js"
+    }
+  ],
+  "hauntingGrade": "restless",
+  "truncated": true,
+  "analyzedAt": 1795928119603
+}

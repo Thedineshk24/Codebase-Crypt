@@ -1,0 +1,2056 @@
+{
+  "owner": "facebook",
+  "repo": "react",
+  "nodes": [
+    {
+      "id": "compiler/apps/playground/public/graphvizlib.wasm",
+      "path": "compiler/apps/playground/public/graphvizlib.wasm",
+      "metrics": {
+        "path": "compiler/apps/playground/public/graphvizlib.wasm",
+        "sizeBytes": 928097,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1194
+      },
+      "score": 91,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 1194 days ago",
+        "Large file: 928097 bytes"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/apps/playground/public/graphvizlib.wasm"
+    },
+    {
+      "id": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
+      "path": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
+      "metrics": {
+        "path": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
+        "sizeBytes": 713923,
+        "commits90d": 0,
+        "daysSinceLastEdit": 922
+      },
+      "score": 69,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Large file: 713923 bytes"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/facebook/react/blob/main/fixtures/attribute-behavior/AttributeTableSnapshot.md"
+    },
+    {
+      "id": "fixtures/ssr2/package-lock.json",
+      "path": "fixtures/ssr2/package-lock.json",
+      "metrics": {
+        "path": "fixtures/ssr2/package-lock.json",
+        "sizeBytes": 329195,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1108
+      },
+      "score": 63,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 1108 days ago"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/facebook/react/blob/main/fixtures/ssr2/package-lock.json"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMFloat-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMFloat-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMFloat-test.js",
+        "sizeBytes": 329072,
+        "commits90d": 2,
+        "daysSinceLastEdit": 47
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMFloat-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_lowering/src/build_hir.rs",
+      "path": "compiler/crates/react_compiler_lowering/src/build_hir.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_lowering/src/build_hir.rs",
+        "sizeBytes": 322427,
+        "commits90d": 4,
+        "daysSinceLastEdit": 29
+      },
+      "score": 33,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_lowering/src/build_hir.rs"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js",
+        "sizeBytes": 302950,
+        "commits90d": 5,
+        "daysSinceLastEdit": 28
+      },
+      "score": 37,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js"
+    },
+    {
+      "id": "CHANGELOG.md",
+      "path": "CHANGELOG.md",
+      "metrics": {
+        "path": "CHANGELOG.md",
+        "sizeBytes": 293193,
+        "commits90d": 2,
+        "daysSinceLastEdit": 47
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/facebook/react/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/backend/fiber/renderer.js",
+      "path": "packages/react-devtools-shared/src/backend/fiber/renderer.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/backend/fiber/renderer.js",
+        "sizeBytes": 290563,
+        "commits90d": 2,
+        "daysSinceLastEdit": 47
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/backend/fiber/renderer.js"
+    },
+    {
+      "id": "packages/react-server/src/ReactFlightServer.js",
+      "path": "packages/react-server/src/ReactFlightServer.js",
+      "metrics": {
+        "path": "packages/react-server/src/ReactFlightServer.js",
+        "sizeBytes": 272123,
+        "commits90d": 11,
+        "daysSinceLastEdit": 3
+      },
+      "score": 69,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 11 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server/src/ReactFlightServer.js"
+    },
+    {
+      "id": "packages/eslint-plugin-react-hooks/__tests__/ESLintRuleExhaustiveDeps-test.js",
+      "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRuleExhaustiveDeps-test.js",
+      "metrics": {
+        "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRuleExhaustiveDeps-test.js",
+        "sizeBytes": 265793,
+        "commits90d": 0,
+        "daysSinceLastEdit": 297
+      },
+      "score": 23,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/eslint-plugin-react-hooks/__tests__/ESLintRuleExhaustiveDeps-test.js"
+    },
+    {
+      "id": "packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js",
+      "path": "packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js",
+      "metrics": {
+        "path": "packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js",
+        "sizeBytes": 244327,
+        "commits90d": 3,
+        "daysSinceLastEdit": 28
+      },
+      "score": 24,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js"
+    },
+    {
+      "id": "packages/react-dom-bindings/src/client/ReactFiberConfigDOM.js",
+      "path": "packages/react-dom-bindings/src/client/ReactFiberConfigDOM.js",
+      "metrics": {
+        "path": "packages/react-dom-bindings/src/client/ReactFiberConfigDOM.js",
+        "sizeBytes": 239852,
+        "commits90d": 12,
+        "daysSinceLastEdit": 4
+      },
+      "score": 73,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 12 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom-bindings/src/client/ReactFiberConfigDOM.js"
+    },
+    {
+      "id": "packages/react-server/src/ReactFizzServer.js",
+      "path": "packages/react-server/src/ReactFizzServer.js",
+      "metrics": {
+        "path": "packages/react-server/src/ReactFizzServer.js",
+        "sizeBytes": 234497,
+        "commits90d": 8,
+        "daysSinceLastEdit": 40
+      },
+      "score": 51,
+      "type": "tombstone",
+      "reasons": [
+        "High churn: 8 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server/src/ReactFizzServer.js"
+    },
+    {
+      "id": "packages/react-client/src/ReactFlightClient.js",
+      "path": "packages/react-client/src/ReactFlightClient.js",
+      "metrics": {
+        "path": "packages/react-client/src/ReactFlightClient.js",
+        "sizeBytes": 205375,
+        "commits90d": 11,
+        "daysSinceLastEdit": 3
+      },
+      "score": 66,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 11 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-client/src/ReactFlightClient.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberWorkLoop.js",
+      "path": "packages/react-reconciler/src/ReactFiberWorkLoop.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberWorkLoop.js",
+        "sizeBytes": 201110,
+        "commits90d": 8,
+        "daysSinceLastEdit": 4
+      },
+      "score": 50,
+      "type": "tombstone",
+      "reasons": [
+        "High churn: 8 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberWorkLoop.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_reactive_scopes/src/codegen_reactive_function.rs",
+      "path": "compiler/crates/react_compiler_reactive_scopes/src/codegen_reactive_function.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_reactive_scopes/src/codegen_reactive_function.rs",
+        "sizeBytes": 192312,
+        "commits90d": 4,
+        "daysSinceLastEdit": 29
+      },
+      "score": 28,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_reactive_scopes/src/codegen_reactive_function.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberCommitWork.js",
+      "path": "packages/react-reconciler/src/ReactFiberCommitWork.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberCommitWork.js",
+        "sizeBytes": 184438,
+        "commits90d": 6,
+        "daysSinceLastEdit": 4
+      },
+      "score": 38,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberCommitWork.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberHooks.js",
+      "path": "packages/react-reconciler/src/ReactFiberHooks.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberHooks.js",
+        "sizeBytes": 176741,
+        "commits90d": 3,
+        "daysSinceLastEdit": 4
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberHooks.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler/src/entrypoint/program.rs",
+      "path": "compiler/crates/react_compiler/src/entrypoint/program.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler/src/entrypoint/program.rs",
+        "sizeBytes": 165412,
+        "commits90d": 5,
+        "daysSinceLastEdit": 11
+      },
+      "score": 32,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler/src/entrypoint/program.rs"
+    },
+    {
+      "id": "scripts/bench/benchmarks/pe-class-components/benchmark.js",
+      "path": "scripts/bench/benchmarks/pe-class-components/benchmark.js",
+      "metrics": {
+        "path": "scripts/bench/benchmarks/pe-class-components/benchmark.js",
+        "sizeBytes": 157015,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1397
+      },
+      "score": 70,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 1397 days ago"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/facebook/react/blob/main/scripts/bench/benchmarks/pe-class-components/benchmark.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_effects.rs",
+      "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_effects.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_effects.rs",
+        "sizeBytes": 155512,
+        "commits90d": 4,
+        "daysSinceLastEdit": 36
+      },
+      "score": 26,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_effects.rs"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/HIR/BuildHIR.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/BuildHIR.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/BuildHIR.ts",
+        "sizeBytes": 149554,
+        "commits90d": 3,
+        "daysSinceLastEdit": 29
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/HIR/BuildHIR.ts"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberBeginWork.js",
+      "path": "packages/react-reconciler/src/ReactFiberBeginWork.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberBeginWork.js",
+        "sizeBytes": 146910,
+        "commits90d": 4,
+        "daysSinceLastEdit": 4
+      },
+      "score": 26,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberBeginWork.js"
+    },
+    {
+      "id": "packages/react-client/src/__tests__/ReactFlight-test.js",
+      "path": "packages/react-client/src/__tests__/ReactFlight-test.js",
+      "metrics": {
+        "path": "packages/react-client/src/__tests__/ReactFlight-test.js",
+        "sizeBytes": 141251,
+        "commits90d": 3,
+        "daysSinceLastEdit": 52
+      },
+      "score": 20,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-client/src/__tests__/ReactFlight-test.js"
+    },
+    {
+      "id": "packages/react-refresh/src/__tests__/ReactFresh-test.js",
+      "path": "packages/react-refresh/src/__tests__/ReactFresh-test.js",
+      "metrics": {
+        "path": "packages/react-refresh/src/__tests__/ReactFresh-test.js",
+        "sizeBytes": 139857,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-refresh/src/__tests__/ReactFresh-test.js"
+    },
+    {
+      "id": "scripts/bench/benchmarks/pe-functional-components/benchmark.js",
+      "path": "scripts/bench/benchmarks/pe-functional-components/benchmark.js",
+      "metrics": {
+        "path": "scripts/bench/benchmarks/pe-functional-components/benchmark.js",
+        "sizeBytes": 139770,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1397
+      },
+      "score": 69,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 1397 days ago"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/facebook/react/blob/main/scripts/bench/benchmarks/pe-functional-components/benchmark.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactHooksWithNoopRenderer-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactHooksWithNoopRenderer-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactHooksWithNoopRenderer-test.js",
+        "sizeBytes": 136203,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactHooksWithNoopRenderer-test.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMComponent-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMComponent-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMComponent-test.js",
+        "sizeBytes": 129257,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMComponent-test.js"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/__tests__/store-test.js",
+      "path": "packages/react-devtools-shared/src/__tests__/store-test.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/__tests__/store-test.js",
+        "sizeBytes": 128837,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/__tests__/store-test.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydration-test.internal.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydration-test.internal.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydration-test.internal.js",
+        "sizeBytes": 125565,
+        "commits90d": 2,
+        "daysSinceLastEdit": 29
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMServerPartialHydration-test.internal.js"
+    },
+    {
+      "id": "flow-typed/environments/node.js",
+      "path": "flow-typed/environments/node.js",
+      "metrics": {
+        "path": "flow-typed/environments/node.js",
+        "sizeBytes": 123461,
+        "commits90d": 0,
+        "daysSinceLastEdit": 176
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "flow-typed",
+      "githubUrl": "https://github.com/facebook/react/blob/main/flow-typed/environments/node.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMFragmentRefs-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMFragmentRefs-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMFragmentRefs-test.js",
+        "sizeBytes": 122379,
+        "commits90d": 8,
+        "daysSinceLastEdit": 47
+      },
+      "score": 46,
+      "type": "tombstone",
+      "reasons": [
+        "High churn: 8 commits"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMFragmentRefs-test.js"
+    },
+    {
+      "id": "scripts/bench/benchmarks/pe-no-components/benchmark.js",
+      "path": "scripts/bench/benchmarks/pe-no-components/benchmark.js",
+      "metrics": {
+        "path": "scripts/bench/benchmarks/pe-no-components/benchmark.js",
+        "sizeBytes": 119464,
+        "commits90d": 0,
+        "daysSinceLastEdit": 1397
+      },
+      "score": 68,
+      "type": "ghost",
+      "reasons": [
+        "No commits in 90 days",
+        "Last edited 1397 days ago"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/facebook/react/blob/main/scripts/bench/benchmarks/pe-no-components/benchmark.js"
+    },
+    {
+      "id": "packages/react-dom/src/events/__tests__/DOMPluginEventSystem-test.internal.js",
+      "path": "packages/react-dom/src/events/__tests__/DOMPluginEventSystem-test.internal.js",
+      "metrics": {
+        "path": "packages/react-dom/src/events/__tests__/DOMPluginEventSystem-test.internal.js",
+        "sizeBytes": 118899,
+        "commits90d": 0,
+        "daysSinceLastEdit": 92
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/events/__tests__/DOMPluginEventSystem-test.internal.js"
+    },
+    {
+      "id": "packages/react-server/src/__tests__/ReactFlightAsyncDebugInfo-test.js",
+      "path": "packages/react-server/src/__tests__/ReactFlightAsyncDebugInfo-test.js",
+      "metrics": {
+        "path": "packages/react-server/src/__tests__/ReactFlightAsyncDebugInfo-test.js",
+        "sizeBytes": 113182,
+        "commits90d": 4,
+        "daysSinceLastEdit": 40
+      },
+      "score": 24,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server/src/__tests__/ReactFlightAsyncDebugInfo-test.js"
+    },
+    {
+      "id": "flow-typed/environments/dom.js",
+      "path": "flow-typed/environments/dom.js",
+      "metrics": {
+        "path": "flow-typed/environments/dom.js",
+        "sizeBytes": 112333,
+        "commits90d": 0,
+        "daysSinceLastEdit": 176
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "flow-typed",
+      "githubUrl": "https://github.com/facebook/react/blob/main/flow-typed/environments/dom.js"
+    },
+    {
+      "id": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMBrowser-test.js",
+      "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMBrowser-test.js",
+      "metrics": {
+        "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMBrowser-test.js",
+        "sizeBytes": 109566,
+        "commits90d": 4,
+        "daysSinceLastEdit": 9
+      },
+      "score": 24,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMBrowser-test.js"
+    },
+    {
+      "id": "packages/react-devtools/CHANGELOG.md",
+      "path": "packages/react-devtools/CHANGELOG.md",
+      "metrics": {
+        "path": "packages/react-devtools/CHANGELOG.md",
+        "sizeBytes": 107827,
+        "commits90d": 2,
+        "daysSinceLastEdit": 47
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools/CHANGELOG.md"
+    },
+    {
+      "id": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMEdge-test.js",
+      "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMEdge-test.js",
+      "metrics": {
+        "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMEdge-test.js",
+        "sizeBytes": 107402,
+        "commits90d": 4,
+        "daysSinceLastEdit": 17
+      },
+      "score": 24,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMEdge-test.js"
+    },
+    {
+      "id": "packages/react-dom-bindings/src/client/ReactDOMComponent.js",
+      "path": "packages/react-dom-bindings/src/client/ReactDOMComponent.js",
+      "metrics": {
+        "path": "packages/react-dom-bindings/src/client/ReactDOMComponent.js",
+        "sizeBytes": 105003,
+        "commits90d": 2,
+        "daysSinceLastEdit": 47
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom-bindings/src/client/ReactDOMComponent.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMInput-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMInput-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMInput-test.js",
+        "sizeBytes": 102180,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMInput-test.js"
+    },
+    {
+      "id": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOM-test.js",
+      "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOM-test.js",
+      "metrics": {
+        "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOM-test.js",
+        "sizeBytes": 100934,
+        "commits90d": 1,
+        "daysSinceLastEdit": 22
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server-dom-webpack/src/__tests__/ReactFlightDOM-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactSuspenseEffectsSemantics-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactSuspenseEffectsSemantics-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactSuspenseEffectsSemantics-test.js",
+        "sizeBytes": 100338,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactSuspenseEffectsSemantics-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactSuspenseWithNoopRenderer-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactSuspenseWithNoopRenderer-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactSuspenseWithNoopRenderer-test.js",
+        "sizeBytes": 100097,
+        "commits90d": 3,
+        "daysSinceLastEdit": 4
+      },
+      "score": 19,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactSuspenseWithNoopRenderer-test.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/Inference/InferMutationAliasingEffects.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/Inference/InferMutationAliasingEffects.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/Inference/InferMutationAliasingEffects.ts",
+        "sizeBytes": 98568,
+        "commits90d": 4,
+        "daysSinceLastEdit": 29
+      },
+      "score": 24,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/Inference/InferMutationAliasingEffects.ts"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactErrorBoundaries-test.internal.js",
+      "path": "packages/react-dom/src/__tests__/ReactErrorBoundaries-test.internal.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactErrorBoundaries-test.internal.js",
+        "sizeBytes": 97000,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactErrorBoundaries-test.internal.js"
+    },
+    {
+      "id": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMNode-test.js",
+      "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMNode-test.js",
+      "metrics": {
+        "path": "packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMNode-test.js",
+        "sizeBytes": 93734,
+        "commits90d": 6,
+        "daysSinceLastEdit": 8
+      },
+      "score": 35,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server-dom-webpack/src/__tests__/ReactFlightDOMNode-test.js"
+    },
+    {
+      "id": "compiler/docs/rust-port/rust-port-research.md",
+      "path": "compiler/docs/rust-port/rust-port-research.md",
+      "metrics": {
+        "path": "compiler/docs/rust-port/rust-port-research.md",
+        "sizeBytes": 92132,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/docs/rust-port/rust-port-research.md"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydrationActivity-test.internal.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydrationActivity-test.internal.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMServerPartialHydrationActivity-test.internal.js",
+        "sizeBytes": 91022,
+        "commits90d": 2,
+        "daysSinceLastEdit": 29
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMServerPartialHydrationActivity-test.internal.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactSuspenseList-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactSuspenseList-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactSuspenseList-test.js",
+        "sizeBytes": 90242,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactSuspenseList-test.js"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/__tests__/inspectedElement-test.js",
+      "path": "packages/react-devtools-shared/src/__tests__/inspectedElement-test.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/__tests__/inspectedElement-test.js",
+        "sizeBytes": 90124,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/__tests__/inspectedElement-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler/src/entrypoint/pipeline.rs",
+      "path": "compiler/crates/react_compiler/src/entrypoint/pipeline.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler/src/entrypoint/pipeline.rs",
+        "sizeBytes": 87806,
+        "commits90d": 1,
+        "daysSinceLastEdit": 29
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler/src/entrypoint/pipeline.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_inference/src/propagate_scope_dependencies_hir.rs",
+      "path": "compiler/crates/react_compiler_inference/src/propagate_scope_dependencies_hir.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_inference/src/propagate_scope_dependencies_hir.rs",
+        "sizeBytes": 87056,
+        "commits90d": 0,
+        "daysSinceLastEdit": 96
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_inference/src/propagate_scope_dependencies_hir.rs"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/devtools/store.js",
+      "path": "packages/react-devtools-shared/src/devtools/store.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/devtools/store.js",
+        "sizeBytes": 84501,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/devtools/store.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMEventPropagation-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMEventPropagation-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMEventPropagation-test.js",
+        "sizeBytes": 83620,
+        "commits90d": 2,
+        "daysSinceLastEdit": 75
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMEventPropagation-test.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMFizzStaticBrowser-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMFizzStaticBrowser-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMFizzStaticBrowser-test.js",
+        "sizeBytes": 82766,
+        "commits90d": 7,
+        "daysSinceLastEdit": 29
+      },
+      "score": 40,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMFizzStaticBrowser-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_hir/src/globals.rs",
+      "path": "compiler/crates/react_compiler_hir/src/globals.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_hir/src/globals.rs",
+        "sizeBytes": 81768,
+        "commits90d": 4,
+        "daysSinceLastEdit": 33
+      },
+      "score": 23,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_hir/src/globals.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactIncremental-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactIncremental-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactIncremental-test.js",
+        "sizeBytes": 81386,
+        "commits90d": 0,
+        "daysSinceLastEdit": 634
+      },
+      "score": 31,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactIncremental-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactTransitionTracing-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactTransitionTracing-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactTransitionTracing-test.js",
+        "sizeBytes": 79844,
+        "commits90d": 0,
+        "daysSinceLastEdit": 442
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactTransitionTracing-test.js"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/__tests__/treeContext-test.js",
+      "path": "packages/react-devtools-shared/src/__tests__/treeContext-test.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/__tests__/treeContext-test.js",
+        "sizeBytes": 78480,
+        "commits90d": 0,
+        "daysSinceLastEdit": 145
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/__tests__/treeContext-test.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/CodegenReactiveFunction.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/CodegenReactiveFunction.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/CodegenReactiveFunction.ts",
+        "sizeBytes": 77824,
+        "commits90d": 4,
+        "daysSinceLastEdit": 29
+      },
+      "score": 23,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/CodegenReactiveFunction.ts"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberCompleteWork.js",
+      "path": "packages/react-reconciler/src/ReactFiberCompleteWork.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberCompleteWork.js",
+        "sizeBytes": 76978,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberCompleteWork.js"
+    },
+    {
+      "id": "packages/react-debug-tools/src/__tests__/ReactHooksInspectionIntegration-test.js",
+      "path": "packages/react-debug-tools/src/__tests__/ReactHooksInspectionIntegration-test.js",
+      "metrics": {
+        "path": "packages/react-debug-tools/src/__tests__/ReactHooksInspectionIntegration-test.js",
+        "sizeBytes": 75853,
+        "commits90d": 1,
+        "daysSinceLastEdit": 12
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-debug-tools/src/__tests__/ReactHooksInspectionIntegration-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactUse-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactUse-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactUse-test.js",
+        "sizeBytes": 75704,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactUse-test.js"
+    },
+    {
+      "id": "packages/react-devtools-facade/src/__tests__/DevToolsFacade-test.js",
+      "path": "packages/react-devtools-facade/src/__tests__/DevToolsFacade-test.js",
+      "metrics": {
+        "path": "packages/react-devtools-facade/src/__tests__/DevToolsFacade-test.js",
+        "sizeBytes": 75356,
+        "commits90d": 3,
+        "daysSinceLastEdit": 11
+      },
+      "score": 18,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-facade/src/__tests__/DevToolsFacade-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_validation/src/validate_exhaustive_dependencies.rs",
+      "path": "compiler/crates/react_compiler_validation/src/validate_exhaustive_dependencies.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_validation/src/validate_exhaustive_dependencies.rs",
+        "sizeBytes": 75052,
+        "commits90d": 0,
+        "daysSinceLastEdit": 159
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_validation/src/validate_exhaustive_dependencies.rs"
+    },
+    {
+      "id": "packages/eslint-plugin-react-hooks/src/rules/ExhaustiveDeps.ts",
+      "path": "packages/eslint-plugin-react-hooks/src/rules/ExhaustiveDeps.ts",
+      "metrics": {
+        "path": "packages/eslint-plugin-react-hooks/src/rules/ExhaustiveDeps.ts",
+        "sizeBytes": 73839,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/eslint-plugin-react-hooks/src/rules/ExhaustiveDeps.ts"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMForm-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMForm-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMForm-test.js",
+        "sizeBytes": 73765,
+        "commits90d": 1,
+        "daysSinceLastEdit": 52
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMForm-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactChildFiber.js",
+      "path": "packages/react-reconciler/src/ReactChildFiber.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactChildFiber.js",
+        "sizeBytes": 72914,
+        "commits90d": 3,
+        "daysSinceLastEdit": 4
+      },
+      "score": 17,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactChildFiber.js"
+    },
+    {
+      "id": "fixtures/flight/src/LargeContent.js",
+      "path": "fixtures/flight/src/LargeContent.js",
+      "metrics": {
+        "path": "fixtures/flight/src/LargeContent.js",
+        "sizeBytes": 69583,
+        "commits90d": 0,
+        "daysSinceLastEdit": 298
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/facebook/react/blob/main/fixtures/flight/src/LargeContent.js"
+    },
+    {
+      "id": "scripts/error-codes/codes.json",
+      "path": "scripts/error-codes/codes.json",
+      "metrics": {
+        "path": "scripts/error-codes/codes.json",
+        "sizeBytes": 68875,
+        "commits90d": 4,
+        "daysSinceLastEdit": 3
+      },
+      "score": 23,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/facebook/react/blob/main/scripts/error-codes/codes.json"
+    },
+    {
+      "id": "packages/react/src/__tests__/ReactProfiler-test.internal.js",
+      "path": "packages/react/src/__tests__/ReactProfiler-test.internal.js",
+      "metrics": {
+        "path": "packages/react/src/__tests__/ReactProfiler-test.internal.js",
+        "sizeBytes": 68082,
+        "commits90d": 0,
+        "daysSinceLastEdit": 437
+      },
+      "score": 21,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react/src/__tests__/ReactProfiler-test.internal.js"
+    },
+    {
+      "id": "packages/internal-test-utils/__tests__/ReactInternalTestUtils-test.js",
+      "path": "packages/internal-test-utils/__tests__/ReactInternalTestUtils-test.js",
+      "metrics": {
+        "path": "packages/internal-test-utils/__tests__/ReactInternalTestUtils-test.js",
+        "sizeBytes": 67214,
+        "commits90d": 0,
+        "daysSinceLastEdit": 305
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/internal-test-utils/__tests__/ReactInternalTestUtils-test.js"
+    },
+    {
+      "id": "packages/react-refresh/src/__tests__/ReactFreshIntegration-test.js",
+      "path": "packages/react-refresh/src/__tests__/ReactFreshIntegration-test.js",
+      "metrics": {
+        "path": "packages/react-refresh/src/__tests__/ReactFreshIntegration-test.js",
+        "sizeBytes": 66549,
+        "commits90d": 0,
+        "daysSinceLastEdit": 298
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-refresh/src/__tests__/ReactFreshIntegration-test.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactUpdates-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactUpdates-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactUpdates-test.js",
+        "sizeBytes": 66233,
+        "commits90d": 3,
+        "daysSinceLastEdit": 4
+      },
+      "score": 17,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactUpdates-test.js"
+    },
+    {
+      "id": "flow-typed/environments/bom.js",
+      "path": "flow-typed/environments/bom.js",
+      "metrics": {
+        "path": "flow-typed/environments/bom.js",
+        "sizeBytes": 66133,
+        "commits90d": 1,
+        "daysSinceLastEdit": 67
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "flow-typed",
+      "githubUrl": "https://github.com/facebook/react/blob/main/flow-typed/environments/bom.js"
+    },
+    {
+      "id": "packages/eslint-plugin-react-hooks/__tests__/ESLintRulesOfHooks-test.js",
+      "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRulesOfHooks-test.js",
+      "metrics": {
+        "path": "packages/eslint-plugin-react-hooks/__tests__/ESLintRulesOfHooks-test.js",
+        "sizeBytes": 65193,
+        "commits90d": 0,
+        "daysSinceLastEdit": 389
+      },
+      "score": 19,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/eslint-plugin-react-hooks/__tests__/ESLintRulesOfHooks-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactHooks-test.internal.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactHooks-test.internal.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactHooks-test.internal.js",
+        "sizeBytes": 64905,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactHooks-test.internal.js"
+    },
+    {
+      "id": "packages/react-server/src/ReactFlightReplyServer.js",
+      "path": "packages/react-server/src/ReactFlightReplyServer.js",
+      "metrics": {
+        "path": "packages/react-server/src/ReactFlightReplyServer.js",
+        "sizeBytes": 64689,
+        "commits90d": 2,
+        "daysSinceLastEdit": 45
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-server/src/ReactFlightReplyServer.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMHydrationDiff-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMHydrationDiff-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMHydrationDiff-test.js",
+        "sizeBytes": 64548,
+        "commits90d": 0,
+        "daysSinceLastEdit": 135
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMHydrationDiff-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_reactive_scopes/src/build_reactive_function.rs",
+      "path": "compiler/crates/react_compiler_reactive_scopes/src/build_reactive_function.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_reactive_scopes/src/build_reactive_function.rs",
+        "sizeBytes": 63145,
+        "commits90d": 0,
+        "daysSinceLastEdit": 159
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_reactive_scopes/src/build_reactive_function.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_hir/src/print.rs",
+      "path": "compiler/crates/react_compiler_hir/src/print.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_hir/src/print.rs",
+        "sizeBytes": 62430,
+        "commits90d": 2,
+        "daysSinceLastEdit": 36
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_hir/src/print.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_typeinference/src/infer_types.rs",
+      "path": "compiler/crates/react_compiler_typeinference/src/infer_types.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_typeinference/src/infer_types.rs",
+        "sizeBytes": 61769,
+        "commits90d": 2,
+        "daysSinceLastEdit": 31
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_typeinference/src/infer_types.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_hir/src/visitors.rs",
+      "path": "compiler/crates/react_compiler_hir/src/visitors.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_hir/src/visitors.rs",
+        "sizeBytes": 61200,
+        "commits90d": 1,
+        "daysSinceLastEdit": 78
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_hir/src/visitors.rs"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMSelect-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMSelect-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMSelect-test.js",
+        "sizeBytes": 61009,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMSelect-test.js"
+    },
+    {
+      "id": "compiler/packages/snap/src/minimize.ts",
+      "path": "compiler/packages/snap/src/minimize.ts",
+      "metrics": {
+        "path": "compiler/packages/snap/src/minimize.ts",
+        "sizeBytes": 59090,
+        "commits90d": 0,
+        "daysSinceLastEdit": 172
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/snap/src/minimize.ts"
+    },
+    {
+      "id": "fixtures/attribute-behavior/src/attributes.js",
+      "path": "fixtures/attribute-behavior/src/attributes.js",
+      "metrics": {
+        "path": "fixtures/attribute-behavior/src/attributes.js",
+        "sizeBytes": 59027,
+        "commits90d": 0,
+        "daysSinceLastEdit": 922
+      },
+      "score": 44,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/facebook/react/blob/main/fixtures/attribute-behavior/src/attributes.js"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/DOMPropertyOperations-test.js",
+      "path": "packages/react-dom/src/__tests__/DOMPropertyOperations-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/DOMPropertyOperations-test.js",
+        "sizeBytes": 58738,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/DOMPropertyOperations-test.js"
+    },
+    {
+      "id": "packages/react-client/src/ReactFlightReplyClient.js",
+      "path": "packages/react-client/src/ReactFlightReplyClient.js",
+      "metrics": {
+        "path": "packages/react-client/src/ReactFlightReplyClient.js",
+        "sizeBytes": 56980,
+        "commits90d": 2,
+        "daysSinceLastEdit": 45
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-client/src/ReactFlightReplyClient.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler/src/entrypoint/validate_source_locations.rs",
+      "path": "compiler/crates/react_compiler/src/entrypoint/validate_source_locations.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler/src/entrypoint/validate_source_locations.rs",
+        "sizeBytes": 56869,
+        "commits90d": 1,
+        "daysSinceLastEdit": 29
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler/src/entrypoint/validate_source_locations.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_ast/src/visitor.rs",
+      "path": "compiler/crates/react_compiler_ast/src/visitor.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_ast/src/visitor.rs",
+        "sizeBytes": 56836,
+        "commits90d": 0,
+        "daysSinceLastEdit": 170
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_ast/src/visitor.rs"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactComponentLifeCycle-test.js",
+      "path": "packages/react-dom/src/__tests__/ReactComponentLifeCycle-test.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactComponentLifeCycle-test.js",
+        "sizeBytes": 55251,
+        "commits90d": 0,
+        "daysSinceLastEdit": 305
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactComponentLifeCycle-test.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_validation/src/validate_no_ref_access_in_render.rs",
+      "path": "compiler/crates/react_compiler_validation/src/validate_no_ref_access_in_render.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_validation/src/validate_no_ref_access_in_render.rs",
+        "sizeBytes": 54993,
+        "commits90d": 3,
+        "daysSinceLastEdit": 45
+      },
+      "score": 17,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_validation/src/validate_no_ref_access_in_render.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactIncrementalErrorHandling-test.internal.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactIncrementalErrorHandling-test.internal.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactIncrementalErrorHandling-test.internal.js",
+        "sizeBytes": 54819,
+        "commits90d": 0,
+        "daysSinceLastEdit": 269
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactIncrementalErrorHandling-test.internal.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_validation/src/validate_no_derived_computations_in_effects.rs",
+      "path": "compiler/crates/react_compiler_validation/src/validate_no_derived_computations_in_effects.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_validation/src/validate_no_derived_computations_in_effects.rs",
+        "sizeBytes": 54254,
+        "commits90d": 1,
+        "daysSinceLastEdit": 80
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_validation/src/validate_no_derived_computations_in_effects.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_lowering/src/hir_builder.rs",
+      "path": "compiler/crates/react_compiler_lowering/src/hir_builder.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_lowering/src/hir_builder.rs",
+        "sizeBytes": 54253,
+        "commits90d": 1,
+        "daysSinceLastEdit": 87
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_lowering/src/hir_builder.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactAsyncActions-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactAsyncActions-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactAsyncActions-test.js",
+        "sizeBytes": 52907,
+        "commits90d": 0,
+        "daysSinceLastEdit": 246
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactAsyncActions-test.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/HIR/HIR.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/HIR.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/HIR.ts",
+        "sizeBytes": 52694,
+        "commits90d": 2,
+        "daysSinceLastEdit": 29
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/HIR/HIR.ts"
+    },
+    {
+      "id": "packages/react-dom/src/__tests__/ReactDOMServerSelectiveHydration-test.internal.js",
+      "path": "packages/react-dom/src/__tests__/ReactDOMServerSelectiveHydration-test.internal.js",
+      "metrics": {
+        "path": "packages/react-dom/src/__tests__/ReactDOMServerSelectiveHydration-test.internal.js",
+        "sizeBytes": 52495,
+        "commits90d": 0,
+        "daysSinceLastEdit": 948
+      },
+      "score": 44,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-dom/src/__tests__/ReactDOMServerSelectiveHydration-test.internal.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_reactive_scopes/src/prune_non_escaping_scopes.rs",
+      "path": "compiler/crates/react_compiler_reactive_scopes/src/prune_non_escaping_scopes.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_reactive_scopes/src/prune_non_escaping_scopes.rs",
+        "sizeBytes": 52037,
+        "commits90d": 1,
+        "daysSinceLastEdit": 78
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_reactive_scopes/src/prune_non_escaping_scopes.rs"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/many-scopes-no-stack-overflow.expect.md",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/many-scopes-no-stack-overflow.expect.md",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/many-scopes-no-stack-overflow.expect.md",
+        "sizeBytes": 51938,
+        "commits90d": 0,
+        "daysSinceLastEdit": 172
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/many-scopes-no-stack-overflow.expect.md"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactNewContext-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactNewContext-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactNewContext-test.js",
+        "sizeBytes": 50203,
+        "commits90d": 1,
+        "daysSinceLastEdit": 47
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactNewContext-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberApplyGesture.js",
+      "path": "packages/react-reconciler/src/ReactFiberApplyGesture.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberApplyGesture.js",
+        "sizeBytes": 49125,
+        "commits90d": 1,
+        "daysSinceLastEdit": 52
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberApplyGesture.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_hir/src/lib.rs",
+      "path": "compiler/crates/react_compiler_hir/src/lib.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_hir/src/lib.rs",
+        "sizeBytes": 48617,
+        "commits90d": 3,
+        "daysSinceLastEdit": 11
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_hir/src/lib.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_reactive_scopes/src/promote_used_temporaries.rs",
+      "path": "compiler/crates/react_compiler_reactive_scopes/src/promote_used_temporaries.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_reactive_scopes/src/promote_used_temporaries.rs",
+        "sizeBytes": 47360,
+        "commits90d": 1,
+        "daysSinceLastEdit": 78
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_reactive_scopes/src/promote_used_temporaries.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactLazy-test.internal.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactLazy-test.internal.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactLazy-test.internal.js",
+        "sizeBytes": 47129,
+        "commits90d": 2,
+        "daysSinceLastEdit": 4
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactLazy-test.internal.js"
+    },
+    {
+      "id": "packages/react-noop-renderer/src/createReactNoop.js",
+      "path": "packages/react-noop-renderer/src/createReactNoop.js",
+      "metrics": {
+        "path": "packages/react-noop-renderer/src/createReactNoop.js",
+        "sizeBytes": 46971,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-noop-renderer/src/createReactNoop.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/HIR/DebugPrintHIR.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/DebugPrintHIR.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/DebugPrintHIR.ts",
+        "sizeBytes": 46539,
+        "commits90d": 2,
+        "daysSinceLastEdit": 29
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/HIR/DebugPrintHIR.ts"
+    },
+    {
+      "id": ".github/workflows/runtime_build_and_test.yml",
+      "path": ".github/workflows/runtime_build_and_test.yml",
+      "metrics": {
+        "path": ".github/workflows/runtime_build_and_test.yml",
+        "sizeBytes": 46000,
+        "commits90d": 3,
+        "daysSinceLastEdit": 23
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": ".github",
+      "githubUrl": "https://github.com/facebook/react/blob/main/.github/workflows/runtime_build_and_test.yml"
+    },
+    {
+      "id": "compiler/crates/react_compiler_optimization/src/constant_propagation.rs",
+      "path": "compiler/crates/react_compiler_optimization/src/constant_propagation.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_optimization/src/constant_propagation.rs",
+        "sizeBytes": 45878,
+        "commits90d": 4,
+        "daysSinceLastEdit": 33
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_optimization/src/constant_propagation.rs"
+    },
+    {
+      "id": "compiler/crates/react_compiler_hir/src/environment.rs",
+      "path": "compiler/crates/react_compiler_hir/src/environment.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_hir/src/environment.rs",
+        "sizeBytes": 45302,
+        "commits90d": 0,
+        "daysSinceLastEdit": 159
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_hir/src/environment.rs"
+    },
+    {
+      "id": "packages/react-debug-tools/src/ReactDebugHooks.js",
+      "path": "packages/react-debug-tools/src/ReactDebugHooks.js",
+      "metrics": {
+        "path": "packages/react-debug-tools/src/ReactDebugHooks.js",
+        "sizeBytes": 45098,
+        "commits90d": 2,
+        "daysSinceLastEdit": 12
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-debug-tools/src/ReactDebugHooks.js"
+    },
+    {
+      "id": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_ranges.rs",
+      "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_ranges.rs",
+      "metrics": {
+        "path": "compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_ranges.rs",
+        "sizeBytes": 44867,
+        "commits90d": 1,
+        "daysSinceLastEdit": 36
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/crates/react_compiler_inference/src/infer_mutation_aliasing_ranges.rs"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberLane.js",
+      "path": "packages/react-reconciler/src/ReactFiberLane.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberLane.js",
+        "sizeBytes": 44803,
+        "commits90d": 4,
+        "daysSinceLastEdit": 4
+      },
+      "score": 22,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberLane.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/ReactFiberPerformanceTrack.js",
+      "path": "packages/react-reconciler/src/ReactFiberPerformanceTrack.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/ReactFiberPerformanceTrack.js",
+        "sizeBytes": 44712,
+        "commits90d": 0,
+        "daysSinceLastEdit": 176
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactFiberPerformanceTrack.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/BuildReactiveFunction.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/BuildReactiveFunction.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/BuildReactiveFunction.ts",
+        "sizeBytes": 44709,
+        "commits90d": 0,
+        "daysSinceLastEdit": 278
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "No commits in 90 days"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/BuildReactiveFunction.ts"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/Activity-test.js",
+      "path": "packages/react-reconciler/src/__tests__/Activity-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/Activity-test.js",
+        "sizeBytes": 44088,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/Activity-test.js"
+    },
+    {
+      "id": "packages/react-devtools-shared/src/__tests__/storeStressSync-test.js",
+      "path": "packages/react-devtools-shared/src/__tests__/storeStressSync-test.js",
+      "metrics": {
+        "path": "packages/react-devtools-shared/src/__tests__/storeStressSync-test.js",
+        "sizeBytes": 43938,
+        "commits90d": 1,
+        "daysSinceLastEdit": 4
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-devtools-shared/src/__tests__/storeStressSync-test.js"
+    },
+    {
+      "id": "packages/react-reconciler/src/__tests__/ReactDeferredValue-test.js",
+      "path": "packages/react-reconciler/src/__tests__/ReactDeferredValue-test.js",
+      "metrics": {
+        "path": "packages/react-reconciler/src/__tests__/ReactDeferredValue-test.js",
+        "sizeBytes": 43656,
+        "commits90d": 7,
+        "daysSinceLastEdit": 12
+      },
+      "score": 38,
+      "type": "tombstone",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "packages",
+      "githubUrl": "https://github.com/facebook/react/blob/main/packages/react-reconciler/src/__tests__/ReactDeferredValue-test.js"
+    },
+    {
+      "id": "compiler/packages/babel-plugin-react-compiler/src/HIR/ObjectShape.ts",
+      "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/ObjectShape.ts",
+      "metrics": {
+        "path": "compiler/packages/babel-plugin-react-compiler/src/HIR/ObjectShape.ts",
+        "sizeBytes": 42534,
+        "commits90d": 1,
+        "daysSinceLastEdit": 74
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "compiler",
+      "githubUrl": "https://github.com/facebook/react/blob/main/compiler/packages/babel-plugin-react-compiler/src/HIR/ObjectShape.ts"
+    }
+  ],
+  "hauntingGrade": "restless",
+  "truncated": true,
+  "analyzedAt": 1795928146801
+}

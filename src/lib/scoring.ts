@@ -2,6 +2,19 @@ import type { HauntingType, HauntingGrade, CryptNode } from '@/types'
 
 export const ENTRYPOINT_REGEX = /(?:^|\/)(?:index|page|layout|main|app)\.|\.(config|test|spec)\./
 
+/** Min-max normalization to [0, 1]. Zero variance (or empty) input yields zeros. */
+export function normalize(values: number[]): number[] {
+  if (values.length === 0) return []
+  let min = Infinity
+  let max = -Infinity
+  for (const v of values) {
+    if (v < min) min = v
+    if (v > max) max = v
+  }
+  if (max === min) return values.map(() => 0)
+  return values.map(v => (v - min) / (max - min))
+}
+
 export function scoreFile(params: {
   churnNorm: number   // 0–1
   ageNorm: number     // 0–1
