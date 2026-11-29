@@ -12,6 +12,21 @@
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
+@keyframes crypt-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes crypt-pulse {
+  0%, 100% { box-shadow: 0 0 8px 1px rgba(255, 107, 43, 0.45); }
+  50% { box-shadow: 0 0 20px 5px rgba(255, 107, 43, 0.8); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .crypt-ghost-anim { animation: crypt-float 4s ease-in-out infinite; }
+  .crypt-cursed-anim { animation: crypt-pulse 2s ease-in-out infinite; }
+}
+
 body {
   background: var(--color-obsidian);
   color: var(--color-bone);
