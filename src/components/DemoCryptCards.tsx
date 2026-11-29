@@ -33,32 +33,32 @@ export function DemoCryptCards() {
           <li key={`${s.owner}/${s.repo}`}>
             <Link
               href={`/crypt/${s.owner}/${s.repo}`}
-              className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ghost focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian"
+              className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle focus-visible:ring-offset-2 focus-visible:ring-offset-void"
             >
-              <Card className="h-full transition-colors hover:border-ghost/60">
+              <Card className="h-full transition-colors duration-150 ease-[ease] hover:border-bone/25 hover:bg-raised">
                 <CardHeader>
                   <CardTitle className="font-mono text-base break-all">
                     {s.owner}/{s.repo}
                   </CardTitle>
                   <div className="flex flex-wrap items-center gap-2 pt-1">
-                    <Badge className="text-bone/80">{s.language}</Badge>
+                    <Badge className="text-ash">{s.language}</Badge>
                     <Badge className={grade.className}>{grade.label}</Badge>
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-bone/80">{s.total} files mapped</p>
+                  <p className="text-sm text-ash">{s.total} files mapped</p>
                   <dl className="mt-3 grid grid-cols-3 gap-2 text-center text-sm">
                     <div>
-                      <dt className="text-bone/80">Ghosts</dt>
-                      <dd className="text-lg font-semibold text-ghost">{s.ghosts}</dd>
+                      <dt className="text-ash">Ghosts</dt>
+                      <dd className="font-mono text-lg font-medium text-spectral">{s.ghosts}</dd>
                     </div>
                     <div>
-                      <dt className="text-bone/80">Relics</dt>
-                      <dd className="text-lg font-semibold text-cursed">{s.relics}</dd>
+                      <dt className="text-ash">Relics</dt>
+                      <dd className="font-mono text-lg font-medium text-ember">{s.relics}</dd>
                     </div>
                     <div>
-                      <dt className="text-bone/80">Tombstones</dt>
-                      <dd className="text-lg font-semibold text-tomb">{s.tombstones}</dd>
+                      <dt className="text-ash">Tombstones</dt>
+                      <dd className="font-mono text-lg font-medium text-moss">{s.tombstones}</dd>
                     </div>
                   </dl>
                 </CardContent>

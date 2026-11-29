@@ -56,7 +56,7 @@ function Dialog({
         // Clicks on the backdrop target the dialog element itself.
         if (e.target === e.currentTarget) e.currentTarget.close()
       }}
-      className={cn('fixed bg-transparent p-0 text-bone backdrop:bg-black/70', className)}
+      className={cn('fixed bg-transparent p-0 text-bone backdrop:bg-void/80', className)}
     >
       {children}
     </dialog>

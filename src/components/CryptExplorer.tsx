@@ -19,12 +19,12 @@ export function CryptExplorer({ data }: { data: CryptData }) {
   )
 
   return (
-    <main className="relative h-screen w-full overflow-hidden bg-obsidian">
+    <main className="relative h-screen w-full overflow-hidden bg-void">
       <CryptMap data={data} highlightedIds={highlightedIds} onNodeClick={setSelected} />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col items-start gap-2 p-3">
         <Link
           href="/"
-          className="pointer-events-auto rounded-md px-2 py-1 text-sm text-bone hover:text-ghost focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ghost"
+          className="pointer-events-auto rounded-md bg-void px-2 py-1 text-sm text-ash transition-colors duration-150 ease-[ease] hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
         >
           ← Crypt gates
         </Link>

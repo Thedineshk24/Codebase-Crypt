@@ -25,23 +25,23 @@ type ChamberFlowNode = Node<ChamberData, 'chamber'>
 type FileFlowNode = Node<FileData, 'file'>
 
 const TYPE_COLOR: Record<HauntingType, string> = {
-  ghost: '#00E5FF',
-  'cursed-relic': '#FF6B2B',
-  tombstone: '#F59E0B',
-  healthy: '#8B5CF6',
+  ghost: 'var(--color-spectral)',
+  'cursed-relic': 'var(--color-ember)',
+  tombstone: 'var(--color-moss)',
+  healthy: 'var(--color-raised)',
 }
 
 const TYPE_STYLE: Record<HauntingType, string> = {
-  ghost: 'border-ghost shadow-[0_0_14px_2px_rgba(0,229,255,0.5)] crypt-ghost-anim',
-  'cursed-relic': 'border-cursed shadow-[0_0_12px_2px_rgba(255,107,43,0.5)] crypt-cursed-anim',
-  tombstone: 'border-tomb',
-  healthy: 'border-healthy',
+  ghost: 'border-spectral crypt-glow crypt-glow-spectral crypt-ghost-anim',
+  'cursed-relic': 'border-ember crypt-glow crypt-glow-ember crypt-cursed-anim',
+  tombstone: 'border-moss',
+  healthy: 'border-bone/10',
 }
 
 const ChamberNode = memo(function ChamberNode({ data }: NodeProps<ChamberFlowNode>) {
   return (
-    <div className="h-full w-full rounded-lg border border-white/10 bg-[#151320]">
-      <div className="flex h-9 items-center border-b border-white/10 px-4 font-mono text-xs text-[#F4F1EA]/80">
+    <div className="h-full w-full rounded-lg border border-bone/10 bg-stone">
+      <div className="flex h-9 items-center border-b border-bone/10 px-4 font-mono text-xs tracking-[0.12em] text-ash uppercase">
         {data.name}
       </div>
     </div>
@@ -66,7 +66,7 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
         }
       }}
       className={cn(
-        'flex h-full w-full cursor-pointer flex-col justify-center rounded-md border-2 bg-[#0B0A10] px-3 font-mono text-[#F4F1EA] outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-[#F4F1EA]',
+        'flex h-full w-full cursor-pointer flex-col justify-center relative rounded-md border-2 bg-raised px-3 font-mono text-bone outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-candle',
         TYPE_STYLE[node.type],
         dimmed ? 'opacity-20' : 'opacity-100',
       )}
@@ -74,10 +74,10 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
       <div className="flex items-center justify-between gap-2">
         <span className="truncate text-xs">{base}</span>
         {node.type === 'tombstone' && (
-          <Badge className="shrink-0 border-tomb px-1.5 py-0 text-[10px] text-tomb">stale</Badge>
+          <Badge className="shrink-0 border-moss px-1.5 py-0 text-[10px] text-moss">stale</Badge>
         )}
       </div>
-      <span className="text-[11px] text-[#F4F1EA]">{node.score}</span>
+      <span className="text-[11px] text-ash">{node.score}</span>
     </div>
   )
 })
@@ -147,13 +147,11 @@ export function CryptMap({
           nodeColor={(n) =>
             n.type === 'file'
               ? TYPE_COLOR[(n.data as FileData).node.type]
-              : '#151320'
+              : 'var(--color-stone)'
           }
-          maskColor="rgba(11,10,16,0.7)"
-          style={{ background: '#0B0A10' }}
         />
         <Controls showInteractive={false} />
-        <Background color="#2a2840" gap={24} />
+        <Background color="var(--color-raised)" bgColor="var(--color-void)" gap={24} />
       </ReactFlow>
     </div>
   )

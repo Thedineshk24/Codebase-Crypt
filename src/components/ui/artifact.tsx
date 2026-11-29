@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils'
 function Artifact({ className, ...props }: React.ComponentProps<'div'>) {
   return (
     <div
-      className={cn('flex max-h-[80vh] w-full flex-col overflow-hidden rounded-lg border border-white/10 bg-stone', className)}
+      className={cn('flex max-h-[80vh] w-full flex-col overflow-hidden rounded-lg border border-bone/10 bg-raised surface-highlight', className)}
       {...props}
     />
   )
@@ -13,16 +13,16 @@ function Artifact({ className, ...props }: React.ComponentProps<'div'>) {
 
 function ArtifactHeader({ className, ...props }: React.ComponentProps<'div'>) {
   return (
-    <div className={cn('flex items-center justify-between gap-3 border-b border-white/10 px-4 py-3', className)} {...props} />
+    <div className={cn('flex items-center justify-between gap-3 border-b border-bone/10 px-5 py-4', className)} {...props} />
   )
 }
 
 function ArtifactTitle({ className, ...props }: React.ComponentProps<'h2'>) {
-  return <h2 className={cn('truncate font-mono text-sm font-semibold text-bone', className)} {...props} />
+  return <h2 className={cn('type-display truncate text-2xl text-bone', className)} {...props} />
 }
 
 function ArtifactDescription({ className, ...props }: React.ComponentProps<'p'>) {
-  return <p className={cn('text-xs text-bone/70', className)} {...props} />
+  return <p className={cn('mt-1 text-xs text-ash', className)} {...props} />
 }
 
 function ArtifactActions({ className, ...props }: React.ComponentProps<'div'>) {
@@ -43,7 +43,7 @@ function ArtifactAction({
       aria-label={label}
       title={label}
       className={cn(
-        'inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-xs text-bone/80 transition-colors hover:bg-bone/10 hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ghost',
+        'inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-xs text-ash transition-transform duration-150 ease-out active:scale-[0.97] hover:bg-bone/10 hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle',
         className,
       )}
       {...props}

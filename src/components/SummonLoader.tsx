@@ -26,8 +26,8 @@ export function SummonLoader({ owner, repo }: { owner: string; repo: string }) {
   }, []);
 
   return (
-    <main className="flex min-h-screen flex-1 items-center justify-center bg-obsidian px-4">
-      <div className="flex w-full max-w-md flex-col items-center gap-4 rounded-xl border border-ghost/20 bg-obsidian px-6 py-10 text-center">
+    <main className="flex min-h-screen flex-1 items-center justify-center bg-void px-4">
+      <div className="flex w-full max-w-md flex-col items-center gap-4 rounded-xl border border-bone/10 bg-stone px-6 py-10 text-center">
         <p className="font-mono text-lg break-all text-bone sm:text-xl">
           {owner}/{repo}
         </p>

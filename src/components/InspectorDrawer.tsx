@@ -20,15 +20,15 @@ interface FileInfo {
 
 const TYPE_LABEL: Record<HauntingType, string> = {
   ghost: 'Ghost',
-  'cursed-relic': 'Cursed relic',
+  'cursed-relic': 'Cursed Relic',
   tombstone: 'Tombstone',
   healthy: 'Healthy',
 }
 const TYPE_BADGE: Record<HauntingType, string> = {
-  ghost: 'text-ghost shadow-[0_0_10px_rgba(0,229,255,0.45)]',
-  'cursed-relic': 'text-cursed shadow-[0_0_10px_rgba(255,107,43,0.45)]',
-  tombstone: 'text-tomb shadow-[0_0_10px_rgba(245,158,11,0.4)]',
-  healthy: 'text-violet-400 shadow-[0_0_10px_rgba(139,92,246,0.4)]',
+  ghost: 'text-spectral',
+  'cursed-relic': 'text-ember',
+  tombstone: 'text-moss',
+  healthy: 'text-ash',
 }
 const MAX_TODOS = 10
 
@@ -40,15 +40,15 @@ function formatBytes(n: number) {
 
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="flex items-center justify-between border-b border-white/10 py-2 text-sm">
-      <dt className="text-bone/70">{label}</dt>
+    <div className="flex items-center justify-between border-b border-bone/10 py-2 text-sm">
+      <dt className="text-ash">{label}</dt>
       <dd className="font-mono text-bone">{children}</dd>
     </div>
   )
 }
 
 function Skeleton() {
-  return <span aria-hidden className="skeleton inline-block h-4 w-12 rounded bg-bone/20" />
+  return <span aria-hidden className="skeleton inline-block h-4 w-12 rounded bg-bone/15" />
 }
 
 function Body({ owner, repo, node, onClose }: { owner: string; repo: string; node: CryptNode; onClose: () => void }) {
@@ -82,17 +82,17 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
 
   return (
     <div className="flex h-full flex-col overflow-y-auto">
-      <header className="flex items-start justify-between gap-3 border-b border-white/10 p-4">
+      <header className="flex items-start justify-between gap-3 border-b border-bone/10 p-4">
         <div className="min-w-0">
           <h2 className="truncate font-mono text-lg font-semibold text-bone">{basename}</h2>
-          <p className="break-all font-mono text-xs text-bone/70">{node.path}</p>
+          <p className="break-all font-mono text-xs text-ash">{node.path}</p>
           <Badge className={cn('mt-2', color)}>{TYPE_LABEL[node.type]}</Badge>
         </div>
         <div className="flex shrink-0 items-start gap-2">
           <div className="text-right" aria-label={`Haunting score ${score} out of 100`}>
-            <span className="text-4xl font-bold leading-none text-bone">{score}</span>
-            <span className="text-sm text-bone/70">/100</span>
-            {delta > 0 && <p className="text-xs text-tomb">+{delta} from TODOs</p>}
+            <span className="font-mono text-4xl font-medium leading-none text-bone">{score}</span>
+            <span className="font-mono text-sm text-ash">/100</span>
+            {delta > 0 && <p className="text-xs text-moss">+{delta} from TODOs</p>}
           </div>
           <ArtifactClose onClick={onClose} />
         </div>
@@ -101,8 +101,8 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
       <div className="flex-1 space-y-6 p-4">
         {node.reasons.length > 0 && (
           <section aria-labelledby="reasons-h">
-            <h3 id="reasons-h" className="mb-2 text-sm font-semibold text-bone">Why it haunts</h3>
-            <ul className="list-disc space-y-1 pl-5 text-sm text-bone/90">
+            <h3 id="reasons-h" className="mb-2 font-mono text-xs tracking-[0.12em] text-ash uppercase">Why it haunts</h3>
+            <ul className="list-disc space-y-1 pl-5 text-sm text-bone marker:text-ash">
               {node.reasons.map(r => (
                 <li key={r}>{r}</li>
               ))}
@@ -118,28 +118,33 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
             <Row label="Days since last edit">{node.metrics.daysSinceLastEdit}</Row>
             <Row label="LOC">{loading ? <Skeleton /> : info ? info.loc : '—'}</Row>
             <Row label="TODOs">{loading ? <Skeleton /> : info ? info.todoCount : '—'}</Row>
+            <Row label="Imported by">
+              {node.metrics.inboundRefs === undefined
+                ? '—'
+                : `${node.metrics.inboundRefs} ${node.metrics.inboundRefs === 1 ? 'file' : 'files'}`}
+            </Row>
             <Row label="Imports">{loading ? <Skeleton /> : info ? info.imports.length : '—'}</Row>
           </dl>
-          {failed && <p className="mt-2 text-xs text-bone/70">Couldn’t load file details.</p>}
+          {failed && <p className="mt-2 text-xs text-ash">Couldn’t load file details.</p>}
         </section>
 
         {info && info.todoLines.length > 0 && (
           <section aria-labelledby="todos-h">
-            <h3 id="todos-h" className="mb-2 text-sm font-semibold text-bone">TODO / FIXME</h3>
+            <h3 id="todos-h" className="mb-2 font-mono text-xs tracking-[0.12em] text-ash uppercase">TODO / FIXME</h3>
             <ul className="space-y-1 font-mono text-xs">
               {visibleTodos.map(t => (
                 <li key={t.line} className="flex gap-2">
-                  <span className="shrink-0 text-bone/60">L{t.line}</span>
-                  <span className="break-all text-bone/90">{t.text.trim()}</span>
+                  <span className="shrink-0 text-ash">L{t.line}</span>
+                  <span className="break-all text-bone">{t.text.trim()}</span>
                 </li>
               ))}
             </ul>
-            {hiddenTodos > 0 && <p className="mt-1 text-xs text-bone/70">+{hiddenTodos} more</p>}
+            {hiddenTodos > 0 && <p className="mt-1 text-xs text-ash">+{hiddenTodos} more</p>}
           </section>
         )}
       </div>
 
-      <footer className="flex flex-col gap-2 border-t border-white/10 p-4">
+      <footer className="flex flex-col gap-2 border-t border-bone/10 p-4">
         <Button onClick={() => setExorcising(true)}>
           <Skull className="size-4" />
           {node.type === 'healthy' ? 'Generate Kiro Spec' : 'Exorcise with Kiro Spec'}
@@ -148,7 +153,7 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
           href={`https://github.com/${owner}/${repo}/blob/HEAD/${node.path}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-bone/30 text-sm font-medium text-bone hover:bg-bone/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ghost"
+          className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-bone/20 text-sm font-medium text-bone transition-transform duration-150 ease-out active:scale-[0.97] hover:border-bone/35 hover:bg-bone/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
         >
           <ExternalLink className="size-4" />
           View on GitHub

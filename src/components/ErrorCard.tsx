@@ -37,10 +37,10 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col items-center gap-12 px-4 py-12 sm:py-20">
-      <Card className="w-full max-w-xl bg-stone text-bone">
+      <Card className="w-full max-w-xl text-bone">
         <CardHeader>
-          <CardTitle className="text-2xl font-bold text-bone sm:text-3xl">{headline}</CardTitle>
-          <p className="font-mono text-base break-all text-ghost">
+          <CardTitle className="type-display text-3xl text-bone sm:text-4xl">{headline}</CardTitle>
+          <p className="font-mono text-base break-all text-ash">
             {owner}/{repo}
           </p>
         </CardHeader>
@@ -48,7 +48,7 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
           <div className="flex flex-col gap-2 text-base text-bone">
             <p>{body}</p>
             {kind === "error" && message ? (
-              <p className="font-mono text-sm break-words text-bone/80">{message}</p>
+              <p className="font-mono text-sm break-words text-ash">{message}</p>
             ) : null}
           </div>
           <div className="flex flex-wrap items-center gap-3">
@@ -61,7 +61,7 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
       </Card>
 
       <section aria-labelledby="error-demo-heading" className="w-full">
-        <h2 id="error-demo-heading" className="mb-4 text-xl font-semibold text-bone">
+        <h2 id="error-demo-heading" className="type-display mb-5 text-3xl text-bone">
           Explore a demo crypt instead
         </h2>
         {demos}

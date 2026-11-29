@@ -49,7 +49,7 @@ async function Crypt({ params }: { params: Params }) {
 
 function CryptShell() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-obsidian">
+    <main className="flex min-h-screen items-center justify-center bg-void">
       <p role="status" className="shimmer font-mono text-sm">
         Opening the crypt…
       </p>

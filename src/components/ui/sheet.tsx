@@ -23,7 +23,7 @@ function Sheet({
       open={open}
       onClose={onClose}
       label={label}
-      className={cn('inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-full max-w-md border-l border-white/10 bg-stone', className)}
+      className={cn('inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-full max-w-md border-l border-bone/10 bg-raised surface-highlight', className)}
     >
       {children}
     </Dialog>

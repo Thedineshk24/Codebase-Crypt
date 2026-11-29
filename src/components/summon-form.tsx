@@ -20,7 +20,7 @@ export function SummonForm() {
 
   return (
     <form onSubmit={onSubmit} className="w-full max-w-xl" noValidate>
-      <label htmlFor="repo-url" className="mb-2 block text-sm font-medium text-bone">
+      <label htmlFor="repo-url" className="mb-2 block text-left text-sm font-medium text-ash">
         GitHub repository
       </label>
       <div className="flex flex-col gap-3 sm:flex-row">
@@ -40,7 +40,7 @@ export function SummonForm() {
           Summon Crypt
         </Button>
       </div>
-      <p id="repo-url-hint" role="status" className="mt-2 min-h-5 text-sm text-cursed">
+      <p id="repo-url-hint" role="status" className="mt-2 min-h-5 text-left text-sm text-ember">
         {showHint ? 'Enter a GitHub URL like https://github.com/owner/repo, or owner/repo.' : ''}
       </p>
     </form>

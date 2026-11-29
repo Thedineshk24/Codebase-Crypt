@@ -39,7 +39,7 @@ function TabsList({ className, onKeyDown, ...props }: React.ComponentProps<'div'
   return (
     <div
       role="tablist"
-      className={cn('flex gap-1 border-b border-white/10', className)}
+      className={cn('flex gap-1 border-b border-bone/10', className)}
       onKeyDown={e => {
         onKeyDown?.(e)
         const keys = ['ArrowLeft', 'ArrowRight', 'Home', 'End']
@@ -76,8 +76,8 @@ function TabsTrigger({ value, className, ...props }: React.ComponentProps<'butto
       data-value={value}
       onClick={() => ctx.setValue(value)}
       className={cn(
-        '-mb-px border-b-2 px-3 py-2 font-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ghost',
-        selected ? 'border-ghost text-bone' : 'border-transparent text-bone/60 hover:text-bone',
+        '-mb-px border-b-2 px-3 py-2 font-mono text-xs transition-colors duration-150 ease-[ease] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle',
+        selected ? 'border-candle text-bone' : 'border-transparent text-ash hover:text-bone',
         className,
       )}
       {...props}
