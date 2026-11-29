@@ -139,12 +139,12 @@ Verify all P0 acceptance criteria on the live Vercel deployment.
 
 **Depends on:** Task 10
 
-- [-] 11.1: Run npm test and confirm 100% pass for unit and property-based tests
-- [ ] 11.2: Verify all three demo crypts load in under 500ms
-- [ ] 11.3: Verify live repo analysis of expressjs/express completes in under 10s
+- [x] 11.1: Run npm test and confirm 100% pass for unit and property-based tests
+- [x] 11.2: Verify all three demo crypts load in under 500ms
+- [x] 11.3: Verify live repo analysis of expressjs/express completes in under 10s
 - [ ] 11.4: Verify Exorcise spec generates in under 8s with file-specific content
-- [ ] 11.5: Verify WCAG AA contrast on landing page and Inspector Drawer
+- [x] 11.5: Verify WCAG AA contrast on landing page and Inspector Drawer
 - [ ] 11.6: Verify shareable URL for /crypt/expressjs/express works for a cold visitor
-- [ ] 11.7: Confirm .kiro/ is tracked in Git and not in .gitignore
-- [ ] 11.8: Confirm .env.example documents GITHUB_TOKEN and GEMINI_API_KEY
+- [x] 11.7: Confirm .kiro/ is tracked in Git and not in .gitignore
+- [x] 11.8: Confirm .env.example documents GITHUB_TOKEN and GEMINI_API_KEY
 - [ ] 11.9: Confirm Vercel deployment URL is live and all three demo flows work end-to-end

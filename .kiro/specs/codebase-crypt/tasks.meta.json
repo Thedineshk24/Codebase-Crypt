@@ -1159,6 +1159,11 @@
         "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795929990953
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930643812
       }
     ],
     "11.2: Verify all three demo crypts load in under 500ms": [
@@ -1166,6 +1171,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367763
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930643965
       }
     ],
     "11.3: Verify live repo analysis of expressjs/express completes in under 10s": [
@@ -1173,6 +1183,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345367854
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930644113
       }
     ],
     "11.4: Verify Exorcise spec generates in under 8s with file-specific content": [
@@ -1187,6 +1202,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345368052
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930644750
       }
     ],
     "11.6: Verify shareable URL for /crypt/expressjs/express works for a cold visitor": [
@@ -1201,6 +1221,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345368252
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930645760
       }
     ],
     "11.8: Confirm .env.example documents GITHUB_TOKEN and GEMINI_API_KEY": [
@@ -1208,6 +1233,11 @@
         "executionId": "e8dafd50-4892-449d-8d1f-4766cd7b9d97",
         "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
         "timestamp": 1795345368353
+      },
+      {
+        "executionId": "0744991f-5ba8-41cc-873d-535efae119ed",
+        "chatSessionId": "sess_b775ec0d-d3b0-4611-9651-255a214ea07a",
+        "timestamp": 1795930646332
       }
     ],
     "11.9: Confirm Vercel deployment URL is live and all three demo flows work end-to-end": [
