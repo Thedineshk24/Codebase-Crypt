@@ -2,17 +2,17 @@
  * POST /api/exorcise
  *
  * Generates refactoring guidance (requirements, design, tasks) for a file
- * using Gemini 2.5 Flash via the AI SDK.
+ * using Gemini 2.5 Flash. Falls back to a deterministic template when no API
+ * key is configured or the model call fails or times out.
  *
- * Environment variable:
- *   GOOGLE_GENERATIVE_AI_API_KEY — required by @ai-sdk/google automatically.
- *   If you have GEMINI_API_KEY instead, alias it:
- *     GOOGLE_GENERATIVE_AI_API_KEY=$GEMINI_API_KEY
+ * Env: GEMINI_API_KEY (or GOOGLE_GENERATIVE_AI_API_KEY).
  */
 
 import { generateObject } from 'ai'
-import { google } from '@ai-sdk/google'
+import { createGoogleGenerativeAI } from '@ai-sdk/google'
 import { z } from 'zod'
+import { buildFallbackSpec, type ExorciseMetrics } from '@/lib/exorcise-fallback'
+import { fetchRawFile } from '@/lib/raw-file'
 
 const ExorciseSchema = z.object({
   requirements: z.string(),
@@ -20,55 +20,42 @@ const ExorciseSchema = z.object({
   tasks: z.string(),
 })
 
-interface ExorciseMetrics {
-  score: number
-  type: string
-  commits90d: number
-  loc?: number
-  todoCount?: number
-}
-
-interface ExorciseRequest {
-  owner: string
-  repo: string
-  path: string
-  fileContent: string
-  metrics: ExorciseMetrics
-}
-
-function buildFallback(path: string, metrics: ExorciseMetrics) {
-  return {
-    requirements: `# Refactor: ${path}\n\n## Problem\nThis file has a Haunting Score of ${metrics.score}/100 (${metrics.type}).\n\n## Requirements\n- [ ] WHEN the file is refactored THEN technical debt is reduced\n- [ ] WHEN tests are added THEN coverage improves`,
-    design: `# Design: ${path}\n\n## Current State\n- Lines of code: ${metrics.loc ?? 'unknown'}\n- Commits (90d): ${metrics.commits90d}\n- TODO count: ${metrics.todoCount ?? 0}\n\n## Proposed Changes\n- Extract pure functions\n- Add unit tests\n- Remove dead code`,
-    tasks: `# Tasks: ${path}\n\n- [ ] 1. Audit and document current behavior\n- [ ] 2. Write characterization tests\n- [ ] 3. Refactor in small safe steps\n- [ ] 4. Remove dead code\n- [ ] 5. Update documentation`,
-  }
-}
+const nonEmpty = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0
 
 export async function POST(request: Request) {
-  let body: ExorciseRequest
+  let body: Record<string, unknown>
   try {
-    body = await request.json()
+    const parsed = await request.json()
+    if (typeof parsed !== 'object' || parsed === null) throw new Error('not an object')
+    body = parsed as Record<string, unknown>
   } catch {
     return Response.json({ error: 'Invalid JSON body' }, { status: 400 })
   }
 
-  const { path, fileContent, metrics } = body
-
-  if (!path || !metrics) {
-    return Response.json({ error: 'Missing required fields: path, metrics' }, { status: 400 })
+  const { owner, repo, path, fileContent, metrics } = body
+  if (!nonEmpty(owner) || !nonEmpty(repo) || !nonEmpty(path)) {
+    return Response.json({ error: 'owner, repo and path must be non-empty strings' }, { status: 400 })
   }
+  if (typeof metrics !== 'object' || metrics === null) {
+    return Response.json({ error: 'metrics is required' }, { status: 400 })
+  }
+  const m = metrics as ExorciseMetrics
 
-  const truncatedContent = typeof fileContent === 'string'
-    ? fileContent.slice(0, 4000)
-    : ''
+  const fallback = () => Response.json({ ...buildFallbackSpec(path, m), source: 'fallback' as const })
+
+  const apiKey = process.env.GEMINI_API_KEY ?? process.env.GOOGLE_GENERATIVE_AI_API_KEY
+  if (!apiKey) return fallback()
+
+  const content = typeof fileContent === 'string' ? fileContent : (await fetchRawFile(owner, repo, path)) ?? ''
+  const truncatedContent = content.slice(0, 4000)
 
   const prompt = `You are a senior software engineer performing a code review and refactoring plan.
 
 File: ${path}
-Haunting Score: ${metrics.score}/100 (type: ${metrics.type})
-Commits in last 90 days: ${metrics.commits90d}
-Lines of code: ${metrics.loc ?? 'unknown'}
-TODO count: ${metrics.todoCount ?? 0}
+Haunting Score: ${m.score}/100 (type: ${m.type})
+Commits in last 90 days: ${m.commits90d}
+Lines of code: ${m.loc ?? 'unknown'}
+TODO count: ${m.todoCount ?? 0}
 
 File content (truncated to 4000 chars):
 \`\`\`
@@ -80,26 +67,20 @@ Generate a concise refactoring plan with three sections:
 2. design — Markdown with current state analysis and proposed changes
 3. tasks — Markdown checklist of concrete refactoring steps`
 
+  const google = createGoogleGenerativeAI({ apiKey })
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), 8000)
   try {
-    const result = await Promise.race([
-      generateObject({
-        model: google('gemini-2.5-flash'),
-        schema: ExorciseSchema,
-        prompt,
-      }),
-      new Promise<never>((_, reject) =>
-        setTimeout(() => reject(new Error('timeout')), 8000)
-      ),
-    ])
-
-    const { object } = result as Awaited<ReturnType<typeof generateObject<typeof ExorciseSchema>>>
-
-    return Response.json({
-      requirements: object.requirements,
-      design: object.design,
-      tasks: object.tasks,
+    const { object } = await generateObject({
+      model: google('gemini-2.5-flash'),
+      schema: ExorciseSchema,
+      prompt,
+      abortSignal: controller.signal,
     })
+    return Response.json({ ...object, source: 'gemini' as const })
   } catch {
-    return Response.json(buildFallback(path, metrics))
+    return fallback()
+  } finally {
+    clearTimeout(timer)
   }
 }

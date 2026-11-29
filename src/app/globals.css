@@ -31,3 +31,30 @@ body {
   background: var(--color-obsidian);
   color: var(--color-bone);
 }
+
+/* Loading shimmer: gradient text, static when reduced motion is requested */
+.shimmer {
+  color: rgba(244, 241, 234, 0.7);
+}
+
+@keyframes crypt-shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shimmer {
+    background: linear-gradient(90deg, rgba(244, 241, 234, 0.4) 0%, #00E5FF 50%, rgba(244, 241, 234, 0.4) 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: crypt-shimmer 2s linear infinite;
+  }
+  .skeleton { animation: crypt-skeleton 1.5s ease-in-out infinite; }
+}
+
+@keyframes crypt-skeleton {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}

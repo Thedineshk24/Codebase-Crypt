@@ -198,3 +198,17 @@ describe('regression: identical metrics', () => {
     expect(types).not.toContain('cursed-relic')
   })
 })
+
+import { rescoreWithTodos } from './scoring'
+describe('rescoreWithTodos', () => {
+  it('adds the TODO bonus on top of the base score', () => {
+    expect(rescoreWithTodos(40, 0, 3)).toBe(52)
+  })
+  it('caps the bonus at 20 and the total at 100', () => {
+    expect(rescoreWithTodos(40, 0, 10)).toBe(60)
+    expect(rescoreWithTodos(95, 0, 10)).toBe(100)
+  })
+  it('removes an already-included bonus', () => {
+    expect(rescoreWithTodos(52, 3, 3)).toBe(52)
+  })
+})

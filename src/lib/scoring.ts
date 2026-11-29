@@ -55,3 +55,13 @@ export function computeHauntingGrade(nodes: CryptNode[]): HauntingGrade {
   if (ratio > 0.1) return 'restless'
   return 'sanctified'
 }
+
+/**
+ * Recomputes a displayed score once the real TODO count is known.
+ * The stored score was computed with `baseTodoCount` (usually 0); strip that bonus
+ * to get the base, then re-add the bonus for `todoCount` via scoreFile.
+ */
+export function rescoreWithTodos(score: number, baseTodoCount: number, todoCount: number): number {
+  const base = Math.max(0, score - Math.min(baseTodoCount * 4, 20))
+  return scoreFile({ churnNorm: 0, ageNorm: 0, sizeNorm: base / 35, todoCount })
+}
