@@ -41,12 +41,14 @@ function Body({
   path,
   metrics,
   onClose,
+  onComplete,
 }: {
   owner: string
   repo: string
   path: string
   metrics: ExorciseMetrics
   onClose: () => void
+  onComplete?: () => void
 }) {
   const [result, setResult] = useState<Result | null>(null)
   const [tab, setTab] = useState<TabKey>('requirements')
@@ -54,12 +56,24 @@ function Body({
   const [downloadError, setDownloadError] = useState(false)
   const copyTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const metricsRef = useRef(metrics)
+  const completed = useRef(false)
+  const onCompleteRef = useRef(onComplete)
+  useEffect(() => {
+    onCompleteRef.current = onComplete
+  })
 
   useEffect(() => {
     let cancelled = false
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), CLIENT_TIMEOUT_MS)
-    const fallback = () => setResult({ spec: buildFallbackSpec(path, metricsRef.current), source: 'fallback' })
+    const finish = (r: Result) => {
+      setResult(r)
+      if (!completed.current) {
+        completed.current = true
+        onCompleteRef.current?.()
+      }
+    }
+    const fallback = () => finish({ spec: buildFallbackSpec(path, metricsRef.current), source: 'fallback' })
 
     fetch('/api/exorcise', {
       method: 'POST',
@@ -74,7 +88,7 @@ function Body({
         const source = (data as { source?: unknown }).source === 'gemini' ? 'gemini' : 'fallback'
         if (cancelled) return
         const note = (data as { note?: unknown }).note
-        setResult({
+        finish({
           spec: { requirements: data.requirements, design: data.design, tasks: data.tasks },
           source,
           note: typeof note === 'string' && note ? note : undefined,
@@ -130,8 +144,9 @@ function Body({
 
   if (!result) {
     return (
-      <div className="flex h-48 items-center justify-center rounded-lg border border-bone/10 bg-raised surface-highlight" role="status">
-        <p className="shimmer font-mono text-sm">Summoning spec…</p>
+      <div className="flex h-48 flex-col items-center justify-center gap-3 rounded-2xl border border-candle/25 bg-raised pumpkin-glow-sm surface-highlight" role="status">
+        <p className="type-display text-2xl text-candle">Ritual in progress</p>
+        <p className="shimmer font-mono text-sm">Summoning the spec bundle…</p>
       </div>
     )
   }
@@ -183,6 +198,7 @@ export function ExorciseModal({
   path,
   metrics,
   onClose,
+  onComplete,
 }: {
   open: boolean
   owner: string
@@ -190,16 +206,26 @@ export function ExorciseModal({
   path: string
   metrics: ExorciseMetrics
   onClose: () => void
+  onComplete?: () => void
 }) {
   return (
     <Dialog
       open={open}
       onClose={onClose}
       label="Exorcise with Kiro Spec"
-      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none"
+      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none"
     >
       {/* Mounted only while open so each opening starts in the loading state. */}
-      {open && <Body owner={owner} repo={repo} path={path} metrics={metrics} onClose={onClose} />}
+      {open && (
+        <Body
+          owner={owner}
+          repo={repo}
+          path={path}
+          metrics={metrics}
+          onClose={onClose}
+          onComplete={onComplete}
+        />
+      )}
     </Dialog>
   )
 }

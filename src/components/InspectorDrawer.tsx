@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { ExternalLink, Skull } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -50,7 +50,21 @@ function Skeleton() {
   return <span aria-hidden className="skeleton inline-block h-4 w-12 rounded bg-bone/15" />
 }
 
-function Body({ owner, repo, node, onClose }: { owner: string; repo: string; node: CryptNode; onClose: () => void }) {
+function Body({
+  owner,
+  repo,
+  node,
+  exorcised,
+  onClose,
+  onExorcised,
+}: {
+  owner: string
+  repo: string
+  node: CryptNode
+  exorcised: boolean
+  onClose: () => void
+  onExorcised: (nodeId: string) => void
+}) {
   const [info, setInfo] = useState<FileInfo | null>(null)
   const [failed, setFailed] = useState(false)
   const [exorcising, setExorcising] = useState(false)
@@ -70,6 +84,8 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
     return () => controller.abort()
   }, [owner, repo, node.path])
 
+  const markDone = useCallback(() => onExorcised(node.id), [node.id, onExorcised])
+
   const basename = node.path.split('/').pop() ?? node.path
   const loading = info === null && !failed
   const baseTodos = node.metrics.todoCount ?? 0
@@ -87,7 +103,10 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
           <p className="mb-1 font-mono text-[10px] tracking-[0.14em] text-candle uppercase">Inspector</p>
           <h2 className="truncate font-mono text-lg font-semibold text-bone">{basename}</h2>
           <p className="break-all font-mono text-xs text-ash">{node.path}</p>
-          <Badge className={cn('mt-2', color)}>{TYPE_LABEL[node.type]}</Badge>
+          <div className="mt-2 flex flex-wrap gap-2">
+            <Badge className={color}>{TYPE_LABEL[node.type]}</Badge>
+            {exorcised && <Badge className="text-candle">Exorcised</Badge>}
+          </div>
         </div>
         <div className="flex shrink-0 items-start gap-2">
           <div className="text-right" aria-label={`Haunting score ${score} out of 100`}>
@@ -145,10 +164,14 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
         )}
       </div>
 
-      <footer className="flex flex-col gap-2 border-t border-bone/10 p-4">
-        <Button onClick={() => setExorcising(true)}>
+      <footer className="flex flex-col gap-2 border-t border-bone/10 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <Button onClick={() => setExorcising(true)} disabled={exorcised}>
           <Skull className="size-4" />
-          {node.type === 'healthy' ? 'Generate Kiro Spec' : 'Exorcise with Kiro Spec'}
+          {exorcised
+            ? 'Already Exorcised'
+            : node.type === 'healthy'
+              ? 'Generate Kiro Spec'
+              : 'Exorcise with Kiro Spec'}
         </Button>
         <a
           href={`https://github.com/${owner}/${repo}/blob/HEAD/${node.path}`}
@@ -174,6 +197,7 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
           todoCount: info?.todoCount ?? node.metrics.todoCount,
         }}
         onClose={() => setExorcising(false)}
+        onComplete={markDone}
       />
     </div>
   )
@@ -181,18 +205,22 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
 
 /**
  * Floating non-modal inspector. Map stays interactive; Escape closes.
- * Scrim is reserved for ExorciseModal only (design-system.md).
+ * On small screens it becomes a bottom sheet (mobile pass).
  */
 export function InspectorDrawer({
   owner,
   repo,
   node,
+  exorcised = false,
   onClose,
+  onExorcised,
 }: {
   owner: string
   repo: string
   node: CryptNode | null
+  exorcised?: boolean
   onClose: () => void
+  onExorcised: (nodeId: string) => void
 }) {
   const open = node !== null
 
@@ -200,7 +228,6 @@ export function InspectorDrawer({
     if (!open) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return
-      // Native <dialog> owns Escape while the Exorcise ritual is open.
       if (document.querySelector('dialog[open]')) return
       e.preventDefault()
       onClose()
@@ -214,12 +241,31 @@ export function InspectorDrawer({
       aria-label={node ? `Inspector: ${node.path}` : 'Inspector'}
       aria-hidden={!open}
       className={cn(
-        'pumpkin-glow-lg fixed inset-y-3 right-3 z-20 flex w-[min(100%-1.5rem,26rem)] flex-col overflow-hidden rounded-2xl border border-candle/25 bg-raised text-bone surface-highlight transition-[transform,opacity] duration-[240ms] ease-[var(--ease-drawer)]',
-        open ? 'translate-x-0 opacity-100' : 'pointer-events-none translate-x-4 opacity-0',
+        'pumpkin-glow-lg fixed z-20 flex flex-col overflow-hidden border border-candle/25 bg-raised text-bone surface-highlight transition-[transform,opacity] duration-[240ms] ease-[var(--ease-drawer)]',
+        // Desktop: right rail
+        'md:inset-y-3 md:right-3 md:left-auto md:w-[min(100%-1.5rem,26rem)] md:rounded-2xl',
+        // Mobile: bottom sheet
+        'inset-x-0 bottom-0 max-md:h-[min(75dvh,36rem)] max-md:rounded-t-2xl max-md:border-x-0 max-md:border-b-0',
+        open
+          ? 'translate-y-0 opacity-100 md:translate-x-0'
+          : 'pointer-events-none translate-y-8 opacity-0 md:translate-x-4 md:translate-y-0',
       )}
     >
-      {/* key resets fetch state and aborts stale requests when another node is picked */}
-      {node && <Body key={node.id} owner={owner} repo={repo} node={node} onClose={onClose} />}
+      <div
+        aria-hidden
+        className="mx-auto mt-2 h-1 w-10 shrink-0 rounded-full bg-bone/20 md:hidden"
+      />
+      {node && (
+        <Body
+          key={node.id}
+          owner={owner}
+          repo={repo}
+          node={node}
+          exorcised={exorcised}
+          onClose={onClose}
+          onExorcised={onExorcised}
+        />
+      )}
     </aside>
   )
 }
