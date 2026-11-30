@@ -35,7 +35,7 @@ export function DemoCryptCards() {
               href={`/crypt/${s.owner}/${s.repo}`}
               className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle focus-visible:ring-offset-2 focus-visible:ring-offset-void"
             >
-              <Card className="h-full transition-colors duration-150 ease-[ease] hover:border-bone/25 hover:bg-raised">
+              <Card className="h-full transition-colors duration-150 ease-[ease] hover:border-candle/40 hover:bg-raised hover:pumpkin-glow-md">
                 <CardHeader>
                   <CardTitle className="font-mono text-base break-all">
                     {s.owner}/{s.repo}

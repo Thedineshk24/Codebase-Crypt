@@ -32,9 +32,9 @@ const TYPE_COLOR: Record<HauntingType, string> = {
 }
 
 const TYPE_STYLE: Record<HauntingType, string> = {
-  ghost: 'border-spectral crypt-glow crypt-glow-spectral crypt-ghost-anim',
-  'cursed-relic': 'border-ember crypt-glow crypt-glow-ember crypt-cursed-anim',
-  tombstone: 'border-moss',
+  ghost: 'border-spectral crypt-glow crypt-glow-spectral crypt-ghost-anim crypt-node-ghost',
+  'cursed-relic': 'border-ember crypt-glow crypt-glow-ember crypt-cursed-anim crypt-node-cursed',
+  tombstone: 'border-moss crypt-node-tombstone',
   healthy: 'border-bone/10',
 }
 
@@ -60,13 +60,13 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
       aria-label={`${node.type}: ${node.path}, score ${node.score}`}
       onClick={activate}
       onKeyDown={(e) => {
-        if (e.key === 'Enter') {
+        if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault()
           activate()
         }
       }}
       className={cn(
-        'flex h-full w-full cursor-pointer flex-col justify-center relative rounded-md border-2 bg-raised px-3 font-mono text-bone outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-candle',
+        'relative flex h-full w-full cursor-pointer flex-col justify-center rounded-md border-2 bg-raised px-3 font-mono text-bone outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-candle',
         TYPE_STYLE[node.type],
         dimmed ? 'opacity-20' : 'opacity-100',
       )}

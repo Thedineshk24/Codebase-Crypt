@@ -29,7 +29,8 @@ function siteUrl(): string {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: "Codebase Crypt",
-  description: "Explore a repository as a haunted crypt: ghosts, cursed relics and tombstones.",
+  description:
+    "A Halloween crypt for your GitHub repo: ghosts, cursed relics, and tombstones that map real maintenance debt.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

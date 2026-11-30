@@ -19,7 +19,11 @@ export function SummonForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="w-full max-w-xl" noValidate>
+    <form
+      onSubmit={onSubmit}
+      className="w-full max-w-xl rounded-xl border border-candle/20 bg-stone/70 p-4 surface-highlight sm:p-5"
+      noValidate
+    >
       <label htmlFor="repo-url" className="mb-2 block text-left text-sm font-medium text-ash">
         GitHub repository
       </label>
@@ -36,7 +40,7 @@ export function SummonForm() {
           aria-invalid={showHint}
           aria-describedby="repo-url-hint"
         />
-        <Button type="submit" size="lg" disabled={!parsed}>
+        <Button type="submit" size="lg" disabled={!parsed} className="pumpkin-glow-sm shrink-0">
           Summon Crypt
         </Button>
       </div>

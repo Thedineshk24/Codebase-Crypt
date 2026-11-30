@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { HalloweenPumpkin } from "@/components/HalloweenDecor";
 
 const MESSAGES = [
   "Unearthing file tree…",
   "Reading commit spirits…",
+  "Lighting the jack-o'-lanterns…",
   "Calculating curses…",
   "Mapping the crypt…",
 ];
@@ -26,8 +28,9 @@ export function SummonLoader({ owner, repo }: { owner: string; repo: string }) {
   }, []);
 
   return (
-    <main className="flex min-h-screen flex-1 items-center justify-center bg-void px-4">
-      <div className="flex w-full max-w-md flex-col items-center gap-4 rounded-xl border border-bone/10 bg-stone px-6 py-10 text-center">
+    <main className="halloween-sky flex min-h-screen flex-1 items-center justify-center px-4">
+      <div className="relative flex w-full max-w-md flex-col items-center gap-4 rounded-xl border border-candle/25 bg-stone px-6 py-10 text-center surface-highlight">
+        <HalloweenPumpkin className="crypt-candle-flicker size-14" />
         <p className="font-mono text-lg break-all text-bone sm:text-xl">
           {owner}/{repo}
         </p>

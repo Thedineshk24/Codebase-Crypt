@@ -3,9 +3,9 @@ inclusion: fileMatch
 fileMatchPattern: ["src/components/**/*.tsx", "src/app/**/*.tsx", "src/app/globals.css"]
 ---
 
-# Design system: cinematic gothic
+# Design system: Halloween crypt
 
-A candlelit stone crypt with Linear-grade craft. Restraint makes it cinematic: dark stone, a few sources of light, slow fog, precise type. Every light source is data (see `product.md`).
+A candlelit Halloween crypt with Linear-grade craft. Purple night, pumpkin light, ectoplasm, and tombstone moss. Restraint keeps it cinematic: dark stone, a few sources of light, slow fog, precise type. Every light source on the map is data (see `product.md`).
 
 ## Palette
 
@@ -13,15 +13,15 @@ Theme tokens in `src/app/globals.css` are the single source of truth. Components
 
 | Token | Hex | Role |
 | --- | --- | --- |
-| void | `#0C0B0A` | Page background |
-| stone | `#17150F` | Cards, chambers |
-| raised | `#211E18` | Inspector, modals |
-| bone | `#EDE6D6` | Primary text (13.4:1 on raised) |
-| ash | `#A8A090` | Secondary text, metadata (6.4:1) |
-| candle | `#F2B45C` | Primary actions, focus ring (9.1:1) |
-| ember | `#F0643A` | Cursed Relic (5.2:1) |
-| spectral | `#8FE3DA` | Ghost (11.2:1) |
-| moss | `#9DAE7A` | Tombstone (6.9:1) |
+| void | `#0B0712` | Page background (purple-black night) |
+| stone | `#17111F` | Cards, chambers |
+| raised | `#231A2E` | Inspector, modals |
+| bone | `#F4E8D4` | Primary text (parchment) |
+| ash | `#B8A89C` | Secondary text, metadata |
+| candle | `#FF9A1F` | Primary actions, focus ring, pumpkin glow |
+| ember | `#FF5533` | Cursed Relic, jack-o'-lantern fire |
+| spectral | `#9BFFB0` | Ghost ectoplasm |
+| moss | `#9CB86A` | Tombstone lichen |
 
 Healthy files use stone and bone only. Every text color meets WCAG AA (4.5:1) on all three surfaces; `scripts/contrast.mjs` checks it.
 
@@ -70,7 +70,7 @@ Fonts load through `next/font` with the Latin subset.
 
 ## Fog
 
-Raw WebGL2, one fragment shader on a full-screen triangle, rendered at 0.5× (dropping to 0.35×, then 30 fps, when frames exceed 20 ms). It pauses when hidden, thins toward the center so file names stay clear, follows the Haunting Grade in density, and parts around fine pointers. Without WebGL2 it falls back to a static image.
+Raw WebGL2, one fragment shader on a full-screen triangle, rendered at 0.5× (dropping to 0.35×, then 30 fps, when frames exceed 20 ms). It pauses when hidden, thins toward the center so file names stay clear, follows the Haunting Grade in density, and parts around fine pointers. Without WebGL2 it falls back to a static image. Landing uses a CSS Halloween fog layer until WebGL ships.
 
 ## Copy
 

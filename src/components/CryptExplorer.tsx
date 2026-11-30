@@ -24,7 +24,7 @@ export function CryptExplorer({ data }: { data: CryptData }) {
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col items-start gap-2 p-3">
         <Link
           href="/"
-          className="pointer-events-auto rounded-md bg-void px-2 py-1 text-sm text-ash transition-colors duration-150 ease-[ease] hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
+          className="pointer-events-auto rounded-md border border-candle/20 bg-stone/90 px-2 py-1 text-sm text-ash transition-colors duration-150 ease-[ease] hover:border-candle/40 hover:text-candle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
         >
           ← Crypt gates
         </Link>

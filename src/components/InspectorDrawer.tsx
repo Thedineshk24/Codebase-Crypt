@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from 'react'
 import { ExternalLink, Skull } from 'lucide-react'
-import { Sheet } from '@/components/ui/sheet'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { ArtifactClose } from '@/components/ui/artifact'
@@ -92,7 +91,7 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
           <div className="text-right" aria-label={`Haunting score ${score} out of 100`}>
             <span className="font-mono text-4xl font-medium leading-none text-bone">{score}</span>
             <span className="font-mono text-sm text-ash">/100</span>
-            {delta > 0 && <p className="text-xs text-moss">+{delta} from TODOs</p>}
+            {delta > 0 && <p className="text-xs text-ember">+{delta} from TODOs</p>}
           </div>
           <ArtifactClose onClick={onClose} />
         </div>
@@ -178,6 +177,10 @@ function Body({ owner, repo, node, onClose }: { owner: string; repo: string; nod
   )
 }
 
+/**
+ * Floating non-modal inspector. Map stays interactive; Escape closes.
+ * Scrim is reserved for ExorciseModal only (design-system.md).
+ */
 export function InspectorDrawer({
   owner,
   repo,
@@ -189,10 +192,32 @@ export function InspectorDrawer({
   node: CryptNode | null
   onClose: () => void
 }) {
+  const open = node !== null
+
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      // Native <dialog> owns Escape while the Exorcise ritual is open.
+      if (document.querySelector('dialog[open]')) return
+      e.preventDefault()
+      onClose()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [open, onClose])
+
   return (
-    <Sheet open={node !== null} onClose={onClose} label={node ? `Inspector: ${node.path}` : 'Inspector'}>
+    <aside
+      aria-label={node ? `Inspector: ${node.path}` : 'Inspector'}
+      aria-hidden={!open}
+      className={cn(
+        'pumpkin-glow-lg fixed inset-y-3 right-3 z-20 flex w-[min(100%-1.5rem,24rem)] flex-col overflow-hidden rounded-xl border border-bone/10 bg-raised text-bone surface-highlight transition-[transform,opacity] duration-[240ms] ease-[var(--ease-drawer)]',
+        open ? 'translate-x-0 opacity-100' : 'pointer-events-none translate-x-4 opacity-0',
+      )}
+    >
       {/* key resets fetch state and aborts stale requests when another node is picked */}
       {node && <Body key={node.id} owner={owner} repo={repo} node={node} onClose={onClose} />}
-    </Sheet>
+    </aside>
   )
 }

@@ -53,7 +53,7 @@ export function HUD({ data, filter, onFilterChange, query, onQueryChange }: HUDP
 
   const ghostNotice = ghostDetectionNotice(data.ghostDetection)
   return (
-    <div className="flex flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border border-bone/10 bg-stone px-4 py-3 text-bone surface-highlight">
+    <div className="pumpkin-glow-sm flex flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border border-candle/20 bg-stone px-4 py-3 text-bone surface-highlight">
       <div className="flex min-w-0 flex-wrap items-center gap-2">
         <span className="font-mono text-sm break-all">
           {data.owner}/{data.repo}

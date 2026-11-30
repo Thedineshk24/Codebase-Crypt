@@ -36,8 +36,8 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
   const { headline, body } = COPY[kind];
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col items-center gap-12 px-4 py-12 sm:py-20">
-      <Card className="w-full max-w-xl text-bone">
+    <main className="halloween-sky mx-auto flex w-full max-w-5xl flex-1 flex-col items-center gap-12 px-4 py-12 sm:py-20">
+      <Card className="w-full max-w-xl border-ember/25 text-bone surface-highlight">
         <CardHeader>
           <CardTitle className="type-display text-3xl text-bone sm:text-4xl">{headline}</CardTitle>
           <p className="font-mono text-base break-all text-ash">
