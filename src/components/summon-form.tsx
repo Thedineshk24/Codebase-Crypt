@@ -21,7 +21,7 @@ export function SummonForm() {
   return (
     <form
       onSubmit={onSubmit}
-      className="w-full max-w-xl rounded-xl border border-candle/20 bg-stone/70 p-4 surface-highlight sm:p-5"
+      className="w-full max-w-2xl rounded-2xl border border-candle/25 bg-stone/80 p-5 pumpkin-glow-md surface-highlight sm:p-7"
       noValidate
     >
       <label htmlFor="repo-url" className="mb-2 block text-left text-sm font-medium text-ash">
@@ -44,8 +44,11 @@ export function SummonForm() {
           Summon Crypt
         </Button>
       </div>
-      <p id="repo-url-hint" role="status" className="mt-2 min-h-5 text-left text-sm text-ember">
-        {showHint ? 'Enter a GitHub URL like https://github.com/owner/repo, or owner/repo.' : ''}
+      <p id="repo-url-hint" role="status" className="mt-3 min-h-5 text-left text-sm text-ember">
+        {showHint ? 'Enter a GitHub URL like https://github.com/owner/repo, or owner/repo.' : '\u00a0'}
+      </p>
+      <p className="mt-1 text-left text-xs text-ash">
+        Public repositories only. Private crypts stay sealed in v1.
       </p>
     </form>
   )

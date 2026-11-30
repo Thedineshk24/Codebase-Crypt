@@ -2,7 +2,12 @@ import * as React from 'react'
 import { cn } from '@/lib/utils'
 
 function Card({ className, ...props }: React.ComponentProps<'div'>) {
-  return <div className={cn('rounded-xl border border-bone/10 bg-stone text-bone', className)} {...props} />
+  return (
+    <div
+      className={cn('rounded-2xl border border-bone/10 bg-stone text-bone surface-highlight', className)}
+      {...props}
+    />
+  )
 }
 function CardHeader({ className, ...props }: React.ComponentProps<'div'>) {
   return <div className={cn('flex flex-col gap-1.5 p-5', className)} {...props} />

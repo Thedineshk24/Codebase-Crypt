@@ -40,8 +40,9 @@ const TYPE_STYLE: Record<HauntingType, string> = {
 
 const ChamberNode = memo(function ChamberNode({ data }: NodeProps<ChamberFlowNode>) {
   return (
-    <div className="h-full w-full rounded-lg border border-bone/10 bg-stone">
-      <div className="flex h-9 items-center border-b border-bone/10 px-4 font-mono text-xs tracking-[0.12em] text-ash uppercase">
+    <div className="h-full w-full rounded-xl border border-candle/15 bg-stone/95">
+      <div className="flex h-9 items-center border-b border-candle/10 bg-raised/60 px-4 font-mono text-xs tracking-[0.12em] text-ash uppercase">
+        <span className="mr-2 inline-block size-1.5 rounded-full bg-candle/70" aria-hidden />
         {data.name}
       </div>
     </div>

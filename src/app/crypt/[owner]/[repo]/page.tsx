@@ -49,10 +49,12 @@ async function Crypt({ params }: { params: Params }) {
 
 function CryptShell() {
   return (
-    <main className="halloween-sky flex min-h-screen items-center justify-center">
-      <p role="status" className="shimmer font-mono text-sm">
-        Opening the crypt…
-      </p>
+    <main className="halloween-sky flex min-h-screen items-center justify-center px-4">
+      <div className="rounded-2xl border border-candle/25 bg-stone px-8 py-10 text-center pumpkin-glow-sm surface-highlight">
+        <p role="status" className="shimmer font-mono text-sm">
+          Opening the crypt…
+        </p>
+      </div>
     </main>
   )
 }

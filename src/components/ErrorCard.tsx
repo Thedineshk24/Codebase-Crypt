@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { HalloweenPumpkin } from "@/components/HalloweenDecor";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
@@ -36,9 +37,11 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
   const { headline, body } = COPY[kind];
 
   return (
-    <main className="halloween-sky mx-auto flex w-full max-w-5xl flex-1 flex-col items-center gap-12 px-4 py-12 sm:py-20">
-      <Card className="w-full max-w-xl border-ember/25 text-bone surface-highlight">
-        <CardHeader>
+    <main className="halloween-sky mx-auto flex w-full max-w-6xl flex-1 flex-col items-center gap-14 px-4 py-14 sm:py-20">
+      <Card className="w-full max-w-xl overflow-hidden border-ember/30 text-bone pumpkin-glow-sm">
+        <div aria-hidden className="haunt-stripe h-1.5 w-full opacity-80" />
+        <CardHeader className="gap-3">
+          <HalloweenPumpkin className="size-10" />
           <CardTitle className="type-display text-3xl text-bone sm:text-4xl">{headline}</CardTitle>
           <p className="font-mono text-base break-all text-ash">
             {owner}/{repo}
@@ -61,7 +64,7 @@ export function ErrorCard({ kind, owner, repo, message, demos, onRetry }: ErrorC
       </Card>
 
       <section aria-labelledby="error-demo-heading" className="w-full">
-        <h2 id="error-demo-heading" className="type-display mb-5 text-3xl text-bone">
+        <h2 id="error-demo-heading" className="type-display mb-6 text-3xl text-bone sm:text-4xl">
           Explore a demo crypt instead
         </h2>
         {demos}
