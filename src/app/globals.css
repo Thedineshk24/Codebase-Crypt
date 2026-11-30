@@ -145,6 +145,26 @@ body {
   }
 }
 
+/* Exorcise ritual wisp while waiting on the spec bundle. */
+@keyframes exorcise-wisp-rise {
+  0% { transform: translateY(18px) scale(0.7); opacity: 0.2; filter: blur(2px); }
+  50% { transform: translateY(-4px) scale(1); opacity: 0.95; filter: blur(0); }
+  100% { transform: translateY(-22px) scale(1.05); opacity: 0.35; filter: blur(3px); }
+}
+.exorcise-wisp {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: radial-gradient(circle, var(--color-candle) 0%, transparent 70%);
+  box-shadow: 0 0 24px 8px color-mix(in srgb, var(--color-candle) 45%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .exorcise-wisp { animation: exorcise-wisp-rise 1.4s var(--ease-out) infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .exorcise-ritual { transition: opacity 200ms ease; }
+}
+
 /* Tombstone: arched top. Ghost: soft translucent edge. Cursed: ember crack. */
 .crypt-node-tombstone {
   border-top-left-radius: 999px;

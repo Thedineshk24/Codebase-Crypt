@@ -2,19 +2,34 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
+import { usePathname, useRouter } from 'next/navigation'
 import { HalloweenPumpkin } from '@/components/HalloweenDecor'
 import { CryptMap } from '@/components/CryptMap'
 import { HUD } from '@/components/HUD'
 import { InspectorDrawer } from '@/components/InspectorDrawer'
+import { cryptDeepLink } from '@/lib/crypt-url'
 import { matchNodes, type EntityFilter } from '@/lib/filter'
 import type { CryptData, CryptNode } from '@/types'
 
 const REVEAL_MS = 1200
 
-export function CryptExplorer({ data }: { data: CryptData }) {
-  const [filter, setFilter] = useState<EntityFilter>('all')
+export function CryptExplorer({
+  data,
+  initialFile = null,
+  initialFilter = 'all',
+}: {
+  data: CryptData
+  initialFile?: string | null
+  initialFilter?: EntityFilter
+}) {
+  const router = useRouter()
+  const pathname = usePathname()
+  const [filter, setFilter] = useState<EntityFilter>(initialFilter)
   const [query, setQuery] = useState('')
-  const [selected, setSelected] = useState<CryptNode | null>(null)
+  const [selected, setSelected] = useState<CryptNode | null>(() => {
+    if (!initialFile) return null
+    return data.nodes.find((n) => n.path === initialFile || n.id === initialFile) ?? null
+  })
   const [exorcisedIds, setExorcisedIds] = useState<Set<string>>(() => new Set())
   const [revealing, setRevealing] = useState(() => {
     if (typeof window === 'undefined') return true
@@ -22,11 +37,24 @@ export function CryptExplorer({ data }: { data: CryptData }) {
   })
 
   useEffect(() => {
-    // Parent remounts this explorer per repo (`key=owner/repo`); only schedule the end of reveal.
     if (!revealing) return
     const t = window.setTimeout(() => setRevealing(false), REVEAL_MS)
     return () => window.clearTimeout(t)
   }, [revealing])
+
+  // Keep the address bar shareable without scrolling the map.
+  useEffect(() => {
+    const next = cryptDeepLink(data.owner, data.repo, {
+      file: selected?.path ?? null,
+      filter,
+    })
+    const current = `${pathname}${typeof window !== 'undefined' ? window.location.search : ''}`
+    if (next !== current && next !== pathname) {
+      router.replace(next, { scroll: false })
+    } else if (!selected && filter === 'all' && typeof window !== 'undefined' && window.location.search) {
+      router.replace(pathname, { scroll: false })
+    }
+  }, [selected, filter, data.owner, data.repo, pathname, router])
 
   const highlightedIds = useMemo(
     () => matchNodes(data.nodes, filter, query),
@@ -81,6 +109,7 @@ export function CryptExplorer({ data }: { data: CryptData }) {
         owner={data.owner}
         repo={data.repo}
         node={selected}
+        filter={filter}
         exorcised={selected ? exorcisedIds.has(selected.id) : false}
         onClose={() => setSelected(null)}
         onExorcised={onExorcised}

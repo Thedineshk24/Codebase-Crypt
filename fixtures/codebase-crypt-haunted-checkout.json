@@ -1,0 +1,1294 @@
+{
+  "owner": "codebase-crypt",
+  "repo": "haunted-checkout",
+  "nodes": [
+    {
+      "id": "src/checkout.ts",
+      "path": "src/checkout.ts",
+      "metrics": {
+        "path": "src/checkout.ts",
+        "sizeBytes": 18400,
+        "commits90d": 28,
+        "daysSinceLastEdit": 2,
+        "loc": 420,
+        "todoCount": 14,
+        "inboundRefs": 6
+      },
+      "score": 92,
+      "type": "cursed-relic",
+      "reasons": [
+        "High churn: 28 commits in 90 days",
+        "Haunting Score 92",
+        "14 TODO comments"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/checkout.ts"
+    },
+    {
+      "id": "legacy/legacy_sync.js",
+      "path": "legacy/legacy_sync.js",
+      "metrics": {
+        "path": "legacy/legacy_sync.js",
+        "sizeBytes": 6200,
+        "commits90d": 0,
+        "daysSinceLastEdit": 410,
+        "loc": 180,
+        "todoCount": 0,
+        "inboundRefs": 0
+      },
+      "score": 78,
+      "type": "ghost",
+      "reasons": [
+        "0 files import this",
+        "No commits in 90 days",
+        "Untouched for 410 days"
+      ],
+      "directory": "legacy",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/legacy/legacy_sync.js"
+    },
+    {
+      "id": "legacy/old_paypal.js",
+      "path": "legacy/old_paypal.js",
+      "metrics": {
+        "path": "legacy/old_paypal.js",
+        "sizeBytes": 3000,
+        "commits90d": 0,
+        "daysSinceLastEdit": 200,
+        "loc": 90,
+        "todoCount": 0,
+        "inboundRefs": 0
+      },
+      "score": 70,
+      "type": "ghost",
+      "reasons": [
+        "0 files import this",
+        "No commits in 90 days"
+      ],
+      "directory": "legacy",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/legacy/old_paypal.js"
+    },
+    {
+      "id": "legacy/xml_bridge.js",
+      "path": "legacy/xml_bridge.js",
+      "metrics": {
+        "path": "legacy/xml_bridge.js",
+        "sizeBytes": 3400,
+        "commits90d": 0,
+        "daysSinceLastEdit": 240,
+        "loc": 110,
+        "todoCount": 0,
+        "inboundRefs": 0
+      },
+      "score": 66,
+      "type": "ghost",
+      "reasons": [
+        "0 files import this",
+        "No commits in 90 days"
+      ],
+      "directory": "legacy",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/legacy/xml_bridge.js"
+    },
+    {
+      "id": "scripts/one_off_migrate.js",
+      "path": "scripts/one_off_migrate.js",
+      "metrics": {
+        "path": "scripts/one_off_migrate.js",
+        "sizeBytes": 3800,
+        "commits90d": 0,
+        "daysSinceLastEdit": 280,
+        "loc": 130,
+        "todoCount": 0,
+        "inboundRefs": 0
+      },
+      "score": 62,
+      "type": "ghost",
+      "reasons": [
+        "0 files import this",
+        "No commits in 90 days"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/scripts/one_off_migrate.js"
+    },
+    {
+      "id": "src/cart.ts",
+      "path": "src/cart.ts",
+      "metrics": {
+        "path": "src/cart.ts",
+        "sizeBytes": 2500,
+        "commits90d": 0,
+        "daysSinceLastEdit": 60,
+        "loc": 80,
+        "todoCount": 2,
+        "inboundRefs": 1
+      },
+      "score": 45,
+      "type": "tombstone",
+      "reasons": [
+        "2 TODO comments",
+        "Going stale"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/cart.ts"
+    },
+    {
+      "id": "src/inventory.ts",
+      "path": "src/inventory.ts",
+      "metrics": {
+        "path": "src/inventory.ts",
+        "sizeBytes": 2800,
+        "commits90d": 1,
+        "daysSinceLastEdit": 69,
+        "loc": 92,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 44,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 97"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/inventory.ts"
+    },
+    {
+      "id": "src/pricing.ts",
+      "path": "src/pricing.ts",
+      "metrics": {
+        "path": "src/pricing.ts",
+        "sizeBytes": 3100,
+        "commits90d": 2,
+        "daysSinceLastEdit": 78,
+        "loc": 104,
+        "todoCount": 4,
+        "inboundRefs": 3
+      },
+      "score": 43,
+      "type": "tombstone",
+      "reasons": [
+        "4 TODO comments",
+        "Going stale"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/pricing.ts"
+    },
+    {
+      "id": "src/coupons.ts",
+      "path": "src/coupons.ts",
+      "metrics": {
+        "path": "src/coupons.ts",
+        "sizeBytes": 4100,
+        "commits90d": 1,
+        "daysSinceLastEdit": 95,
+        "loc": 140,
+        "todoCount": 3,
+        "inboundRefs": 2
+      },
+      "score": 42,
+      "type": "tombstone",
+      "reasons": [
+        "3 TODO comments",
+        "Going stale"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/coupons.ts"
+    },
+    {
+      "id": "src/shipping.ts",
+      "path": "src/shipping.ts",
+      "metrics": {
+        "path": "src/shipping.ts",
+        "sizeBytes": 3700,
+        "commits90d": 1,
+        "daysSinceLastEdit": 96,
+        "loc": 128,
+        "todoCount": 6,
+        "inboundRefs": 1
+      },
+      "score": 41,
+      "type": "tombstone",
+      "reasons": [
+        "6 TODO comments",
+        "Going stale"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/shipping.ts"
+    },
+    {
+      "id": "src/tax.ts",
+      "path": "src/tax.ts",
+      "metrics": {
+        "path": "src/tax.ts",
+        "sizeBytes": 4000,
+        "commits90d": 2,
+        "daysSinceLastEdit": 105,
+        "loc": 140,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 40,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 125"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/tax.ts"
+    },
+    {
+      "id": "lib/db.ts",
+      "path": "lib/db.ts",
+      "metrics": {
+        "path": "lib/db.ts",
+        "sizeBytes": 4300,
+        "commits90d": 0,
+        "daysSinceLastEdit": 114,
+        "loc": 152,
+        "todoCount": 3,
+        "inboundRefs": 3
+      },
+      "score": 39,
+      "type": "tombstone",
+      "reasons": [
+        "3 TODO comments",
+        "Going stale"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/db.ts"
+    },
+    {
+      "id": "lib/cache.ts",
+      "path": "lib/cache.ts",
+      "metrics": {
+        "path": "lib/cache.ts",
+        "sizeBytes": 4600,
+        "commits90d": 1,
+        "daysSinceLastEdit": 123,
+        "loc": 164,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 38,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 139"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/cache.ts"
+    },
+    {
+      "id": "lib/logger.ts",
+      "path": "lib/logger.ts",
+      "metrics": {
+        "path": "lib/logger.ts",
+        "sizeBytes": 4900,
+        "commits90d": 2,
+        "daysSinceLastEdit": 132,
+        "loc": 176,
+        "todoCount": 5,
+        "inboundRefs": 1
+      },
+      "score": 45,
+      "type": "tombstone",
+      "reasons": [
+        "5 TODO comments",
+        "Going stale"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/logger.ts"
+    },
+    {
+      "id": "api/webhooks.ts",
+      "path": "api/webhooks.ts",
+      "metrics": {
+        "path": "api/webhooks.ts",
+        "sizeBytes": 5200,
+        "commits90d": 0,
+        "daysSinceLastEdit": 141,
+        "loc": 188,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 44,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 153"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/webhooks.ts"
+    },
+    {
+      "id": "api/admin.ts",
+      "path": "api/admin.ts",
+      "metrics": {
+        "path": "api/admin.ts",
+        "sizeBytes": 5500,
+        "commits90d": 1,
+        "daysSinceLastEdit": 150,
+        "loc": 200,
+        "todoCount": 2,
+        "inboundRefs": 3
+      },
+      "score": 43,
+      "type": "tombstone",
+      "reasons": [
+        "2 TODO comments",
+        "Going stale"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/admin.ts"
+    },
+    {
+      "id": "docs/MIGRATION.md",
+      "path": "docs/MIGRATION.md",
+      "metrics": {
+        "path": "docs/MIGRATION.md",
+        "sizeBytes": 5800,
+        "commits90d": 2,
+        "daysSinceLastEdit": 159,
+        "loc": 212,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 42,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 167"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/docs/MIGRATION.md"
+    },
+    {
+      "id": "config/flags.json",
+      "path": "config/flags.json",
+      "metrics": {
+        "path": "config/flags.json",
+        "sizeBytes": 6100,
+        "commits90d": 0,
+        "daysSinceLastEdit": 168,
+        "loc": 224,
+        "todoCount": 4,
+        "inboundRefs": 1
+      },
+      "score": 41,
+      "type": "tombstone",
+      "reasons": [
+        "4 TODO comments",
+        "Going stale"
+      ],
+      "directory": "config",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/config/flags.json"
+    },
+    {
+      "id": "test/flaky_checkout.test.ts",
+      "path": "test/flaky_checkout.test.ts",
+      "metrics": {
+        "path": "test/flaky_checkout.test.ts",
+        "sizeBytes": 6400,
+        "commits90d": 1,
+        "daysSinceLastEdit": 177,
+        "loc": 236,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 40,
+      "type": "tombstone",
+      "reasons": [
+        "No commits in 90 days",
+        "Days since last edit: 181"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/flaky_checkout.test.ts"
+    },
+    {
+      "id": "package.json",
+      "path": "package.json",
+      "metrics": {
+        "path": "package.json",
+        "sizeBytes": 800,
+        "commits90d": 2,
+        "daysSinceLastEdit": 3,
+        "loc": 40,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/package.json"
+    },
+    {
+      "id": "README.md",
+      "path": "README.md",
+      "metrics": {
+        "path": "README.md",
+        "sizeBytes": 850,
+        "commits90d": 3,
+        "daysSinceLastEdit": 4,
+        "loc": 43,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/README.md"
+    },
+    {
+      "id": "tsconfig.json",
+      "path": "tsconfig.json",
+      "metrics": {
+        "path": "tsconfig.json",
+        "sizeBytes": 900,
+        "commits90d": 4,
+        "daysSinceLastEdit": 5,
+        "loc": 46,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/tsconfig.json"
+    },
+    {
+      "id": "next.config.ts",
+      "path": "next.config.ts",
+      "metrics": {
+        "path": "next.config.ts",
+        "sizeBytes": 950,
+        "commits90d": 5,
+        "daysSinceLastEdit": 6,
+        "loc": 49,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "(root)",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/next.config.ts"
+    },
+    {
+      "id": "src/app.ts",
+      "path": "src/app.ts",
+      "metrics": {
+        "path": "src/app.ts",
+        "sizeBytes": 1000,
+        "commits90d": 6,
+        "daysSinceLastEdit": 7,
+        "loc": 52,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/app.ts"
+    },
+    {
+      "id": "src/index.ts",
+      "path": "src/index.ts",
+      "metrics": {
+        "path": "src/index.ts",
+        "sizeBytes": 1050,
+        "commits90d": 7,
+        "daysSinceLastEdit": 8,
+        "loc": 55,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/index.ts"
+    },
+    {
+      "id": "src/types.ts",
+      "path": "src/types.ts",
+      "metrics": {
+        "path": "src/types.ts",
+        "sizeBytes": 1100,
+        "commits90d": 2,
+        "daysSinceLastEdit": 9,
+        "loc": 58,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/types.ts"
+    },
+    {
+      "id": "src/auth.ts",
+      "path": "src/auth.ts",
+      "metrics": {
+        "path": "src/auth.ts",
+        "sizeBytes": 1150,
+        "commits90d": 3,
+        "daysSinceLastEdit": 10,
+        "loc": 61,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/auth.ts"
+    },
+    {
+      "id": "src/session.ts",
+      "path": "src/session.ts",
+      "metrics": {
+        "path": "src/session.ts",
+        "sizeBytes": 1200,
+        "commits90d": 4,
+        "daysSinceLastEdit": 11,
+        "loc": 64,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/session.ts"
+    },
+    {
+      "id": "src/orders.ts",
+      "path": "src/orders.ts",
+      "metrics": {
+        "path": "src/orders.ts",
+        "sizeBytes": 1250,
+        "commits90d": 5,
+        "daysSinceLastEdit": 12,
+        "loc": 67,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/orders.ts"
+    },
+    {
+      "id": "src/payments.ts",
+      "path": "src/payments.ts",
+      "metrics": {
+        "path": "src/payments.ts",
+        "sizeBytes": 1300,
+        "commits90d": 6,
+        "daysSinceLastEdit": 13,
+        "loc": 70,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/payments.ts"
+    },
+    {
+      "id": "src/catalog.ts",
+      "path": "src/catalog.ts",
+      "metrics": {
+        "path": "src/catalog.ts",
+        "sizeBytes": 1350,
+        "commits90d": 7,
+        "daysSinceLastEdit": 14,
+        "loc": 73,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/catalog.ts"
+    },
+    {
+      "id": "src/search.ts",
+      "path": "src/search.ts",
+      "metrics": {
+        "path": "src/search.ts",
+        "sizeBytes": 1400,
+        "commits90d": 2,
+        "daysSinceLastEdit": 15,
+        "loc": 76,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "src",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/src/search.ts"
+    },
+    {
+      "id": "lib/http.ts",
+      "path": "lib/http.ts",
+      "metrics": {
+        "path": "lib/http.ts",
+        "sizeBytes": 1450,
+        "commits90d": 3,
+        "daysSinceLastEdit": 16,
+        "loc": 79,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/http.ts"
+    },
+    {
+      "id": "lib/env.ts",
+      "path": "lib/env.ts",
+      "metrics": {
+        "path": "lib/env.ts",
+        "sizeBytes": 1500,
+        "commits90d": 4,
+        "daysSinceLastEdit": 17,
+        "loc": 82,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/env.ts"
+    },
+    {
+      "id": "lib/errors.ts",
+      "path": "lib/errors.ts",
+      "metrics": {
+        "path": "lib/errors.ts",
+        "sizeBytes": 1550,
+        "commits90d": 5,
+        "daysSinceLastEdit": 18,
+        "loc": 85,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/errors.ts"
+    },
+    {
+      "id": "lib/money.ts",
+      "path": "lib/money.ts",
+      "metrics": {
+        "path": "lib/money.ts",
+        "sizeBytes": 1600,
+        "commits90d": 6,
+        "daysSinceLastEdit": 19,
+        "loc": 88,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/money.ts"
+    },
+    {
+      "id": "lib/ids.ts",
+      "path": "lib/ids.ts",
+      "metrics": {
+        "path": "lib/ids.ts",
+        "sizeBytes": 1650,
+        "commits90d": 7,
+        "daysSinceLastEdit": 20,
+        "loc": 91,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/ids.ts"
+    },
+    {
+      "id": "lib/validate.ts",
+      "path": "lib/validate.ts",
+      "metrics": {
+        "path": "lib/validate.ts",
+        "sizeBytes": 1700,
+        "commits90d": 2,
+        "daysSinceLastEdit": 21,
+        "loc": 94,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "lib",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/lib/validate.ts"
+    },
+    {
+      "id": "api/checkout.ts",
+      "path": "api/checkout.ts",
+      "metrics": {
+        "path": "api/checkout.ts",
+        "sizeBytes": 1750,
+        "commits90d": 3,
+        "daysSinceLastEdit": 22,
+        "loc": 97,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/checkout.ts"
+    },
+    {
+      "id": "api/cart.ts",
+      "path": "api/cart.ts",
+      "metrics": {
+        "path": "api/cart.ts",
+        "sizeBytes": 1800,
+        "commits90d": 4,
+        "daysSinceLastEdit": 3,
+        "loc": 100,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/cart.ts"
+    },
+    {
+      "id": "api/health.ts",
+      "path": "api/health.ts",
+      "metrics": {
+        "path": "api/health.ts",
+        "sizeBytes": 1850,
+        "commits90d": 5,
+        "daysSinceLastEdit": 4,
+        "loc": 103,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/health.ts"
+    },
+    {
+      "id": "api/products.ts",
+      "path": "api/products.ts",
+      "metrics": {
+        "path": "api/products.ts",
+        "sizeBytes": 1900,
+        "commits90d": 6,
+        "daysSinceLastEdit": 5,
+        "loc": 106,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "api",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/api/products.ts"
+    },
+    {
+      "id": "components/Cart.tsx",
+      "path": "components/Cart.tsx",
+      "metrics": {
+        "path": "components/Cart.tsx",
+        "sizeBytes": 1950,
+        "commits90d": 7,
+        "daysSinceLastEdit": 6,
+        "loc": 109,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "components",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/components/Cart.tsx"
+    },
+    {
+      "id": "components/CheckoutForm.tsx",
+      "path": "components/CheckoutForm.tsx",
+      "metrics": {
+        "path": "components/CheckoutForm.tsx",
+        "sizeBytes": 2000,
+        "commits90d": 2,
+        "daysSinceLastEdit": 7,
+        "loc": 112,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "components",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/components/CheckoutForm.tsx"
+    },
+    {
+      "id": "components/ProductCard.tsx",
+      "path": "components/ProductCard.tsx",
+      "metrics": {
+        "path": "components/ProductCard.tsx",
+        "sizeBytes": 2050,
+        "commits90d": 3,
+        "daysSinceLastEdit": 8,
+        "loc": 115,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "components",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/components/ProductCard.tsx"
+    },
+    {
+      "id": "components/Header.tsx",
+      "path": "components/Header.tsx",
+      "metrics": {
+        "path": "components/Header.tsx",
+        "sizeBytes": 2100,
+        "commits90d": 4,
+        "daysSinceLastEdit": 9,
+        "loc": 118,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "components",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/components/Header.tsx"
+    },
+    {
+      "id": "hooks/useCart.ts",
+      "path": "hooks/useCart.ts",
+      "metrics": {
+        "path": "hooks/useCart.ts",
+        "sizeBytes": 2150,
+        "commits90d": 5,
+        "daysSinceLastEdit": 10,
+        "loc": 121,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "hooks",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/hooks/useCart.ts"
+    },
+    {
+      "id": "hooks/useCheckout.ts",
+      "path": "hooks/useCheckout.ts",
+      "metrics": {
+        "path": "hooks/useCheckout.ts",
+        "sizeBytes": 2200,
+        "commits90d": 6,
+        "daysSinceLastEdit": 11,
+        "loc": 124,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "hooks",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/hooks/useCheckout.ts"
+    },
+    {
+      "id": "utils/format.ts",
+      "path": "utils/format.ts",
+      "metrics": {
+        "path": "utils/format.ts",
+        "sizeBytes": 2250,
+        "commits90d": 7,
+        "daysSinceLastEdit": 12,
+        "loc": 127,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "utils",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/utils/format.ts"
+    },
+    {
+      "id": "utils/dates.ts",
+      "path": "utils/dates.ts",
+      "metrics": {
+        "path": "utils/dates.ts",
+        "sizeBytes": 2300,
+        "commits90d": 2,
+        "daysSinceLastEdit": 13,
+        "loc": 130,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "utils",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/utils/dates.ts"
+    },
+    {
+      "id": "utils/url.ts",
+      "path": "utils/url.ts",
+      "metrics": {
+        "path": "utils/url.ts",
+        "sizeBytes": 2350,
+        "commits90d": 3,
+        "daysSinceLastEdit": 14,
+        "loc": 133,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "utils",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/utils/url.ts"
+    },
+    {
+      "id": "test/checkout.test.ts",
+      "path": "test/checkout.test.ts",
+      "metrics": {
+        "path": "test/checkout.test.ts",
+        "sizeBytes": 2400,
+        "commits90d": 4,
+        "daysSinceLastEdit": 15,
+        "loc": 136,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 13,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/checkout.test.ts"
+    },
+    {
+      "id": "test/cart.test.ts",
+      "path": "test/cart.test.ts",
+      "metrics": {
+        "path": "test/cart.test.ts",
+        "sizeBytes": 2450,
+        "commits90d": 5,
+        "daysSinceLastEdit": 16,
+        "loc": 139,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 14,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/cart.test.ts"
+    },
+    {
+      "id": "test/pricing.test.ts",
+      "path": "test/pricing.test.ts",
+      "metrics": {
+        "path": "test/pricing.test.ts",
+        "sizeBytes": 2500,
+        "commits90d": 6,
+        "daysSinceLastEdit": 17,
+        "loc": 142,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 15,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/pricing.test.ts"
+    },
+    {
+      "id": "test/auth.test.ts",
+      "path": "test/auth.test.ts",
+      "metrics": {
+        "path": "test/auth.test.ts",
+        "sizeBytes": 2550,
+        "commits90d": 7,
+        "daysSinceLastEdit": 18,
+        "loc": 145,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 16,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/auth.test.ts"
+    },
+    {
+      "id": "test/orders.test.ts",
+      "path": "test/orders.test.ts",
+      "metrics": {
+        "path": "test/orders.test.ts",
+        "sizeBytes": 2600,
+        "commits90d": 2,
+        "daysSinceLastEdit": 19,
+        "loc": 148,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 5,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "test",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/test/orders.test.ts"
+    },
+    {
+      "id": "fixtures/cart.json",
+      "path": "fixtures/cart.json",
+      "metrics": {
+        "path": "fixtures/cart.json",
+        "sizeBytes": 2650,
+        "commits90d": 3,
+        "daysSinceLastEdit": 20,
+        "loc": 151,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 6,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/fixtures/cart.json"
+    },
+    {
+      "id": "fixtures/products.json",
+      "path": "fixtures/products.json",
+      "metrics": {
+        "path": "fixtures/products.json",
+        "sizeBytes": 2700,
+        "commits90d": 4,
+        "daysSinceLastEdit": 21,
+        "loc": 154,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 7,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "fixtures",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/fixtures/products.json"
+    },
+    {
+      "id": "docs/ARCHITECTURE.md",
+      "path": "docs/ARCHITECTURE.md",
+      "metrics": {
+        "path": "docs/ARCHITECTURE.md",
+        "sizeBytes": 2750,
+        "commits90d": 5,
+        "daysSinceLastEdit": 22,
+        "loc": 157,
+        "todoCount": 0,
+        "inboundRefs": 5
+      },
+      "score": 8,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/docs/ARCHITECTURE.md"
+    },
+    {
+      "id": "docs/API.md",
+      "path": "docs/API.md",
+      "metrics": {
+        "path": "docs/API.md",
+        "sizeBytes": 2800,
+        "commits90d": 6,
+        "daysSinceLastEdit": 3,
+        "loc": 160,
+        "todoCount": 0,
+        "inboundRefs": 1
+      },
+      "score": 9,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "docs",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/docs/API.md"
+    },
+    {
+      "id": "config/routes.ts",
+      "path": "config/routes.ts",
+      "metrics": {
+        "path": "config/routes.ts",
+        "sizeBytes": 2850,
+        "commits90d": 7,
+        "daysSinceLastEdit": 4,
+        "loc": 163,
+        "todoCount": 0,
+        "inboundRefs": 2
+      },
+      "score": 10,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "config",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/config/routes.ts"
+    },
+    {
+      "id": "scripts/seed.ts",
+      "path": "scripts/seed.ts",
+      "metrics": {
+        "path": "scripts/seed.ts",
+        "sizeBytes": 2900,
+        "commits90d": 2,
+        "daysSinceLastEdit": 5,
+        "loc": 166,
+        "todoCount": 0,
+        "inboundRefs": 3
+      },
+      "score": 11,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/scripts/seed.ts"
+    },
+    {
+      "id": "scripts/lint.sh",
+      "path": "scripts/lint.sh",
+      "metrics": {
+        "path": "scripts/lint.sh",
+        "sizeBytes": 2950,
+        "commits90d": 3,
+        "daysSinceLastEdit": 6,
+        "loc": 169,
+        "todoCount": 0,
+        "inboundRefs": 4
+      },
+      "score": 12,
+      "type": "healthy",
+      "reasons": [
+        "Healthy module"
+      ],
+      "directory": "scripts",
+      "githubUrl": "https://github.com/codebase-crypt/haunted-checkout/blob/main/scripts/lint.sh"
+    }
+  ],
+  "hauntingGrade": "haunted",
+  "truncated": false,
+  "analyzedAt": 1796054395895,
+  "ghostDetection": {
+    "status": "full",
+    "scannedFiles": 63
+  }
+}
