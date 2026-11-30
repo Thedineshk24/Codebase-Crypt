@@ -1,11 +1,13 @@
 'use client'
 
-import { memo, useMemo } from 'react'
+import { memo, useEffect, useMemo } from 'react'
 import {
   ReactFlow,
   MiniMap,
   Controls,
   Background,
+  useNodesInitialized,
+  useReactFlow,
   type Node,
   type NodeProps,
 } from '@xyflow/react'
@@ -32,16 +34,17 @@ const TYPE_COLOR: Record<HauntingType, string> = {
 }
 
 const TYPE_STYLE: Record<HauntingType, string> = {
-  ghost: 'border-spectral crypt-glow crypt-glow-spectral crypt-ghost-anim',
-  'cursed-relic': 'border-ember crypt-glow crypt-glow-ember crypt-cursed-anim',
-  tombstone: 'border-moss',
+  ghost: 'border-spectral crypt-glow crypt-glow-spectral crypt-ghost-anim crypt-node-ghost',
+  'cursed-relic': 'border-ember crypt-glow crypt-glow-ember crypt-cursed-anim crypt-node-cursed',
+  tombstone: 'border-moss crypt-node-tombstone',
   healthy: 'border-bone/10',
 }
 
 const ChamberNode = memo(function ChamberNode({ data }: NodeProps<ChamberFlowNode>) {
   return (
-    <div className="h-full w-full rounded-lg border border-bone/10 bg-stone">
-      <div className="flex h-9 items-center border-b border-bone/10 px-4 font-mono text-xs tracking-[0.12em] text-ash uppercase">
+    <div className="h-full w-full rounded-xl border border-candle/15 bg-stone/95">
+      <div className="flex h-9 items-center border-b border-candle/10 bg-raised/60 px-4 font-mono text-xs tracking-[0.12em] text-ash uppercase">
+        <span className="mr-2 inline-block size-1.5 rounded-full bg-candle/70" aria-hidden />
         {data.name}
       </div>
     </div>
@@ -60,13 +63,13 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
       aria-label={`${node.type}: ${node.path}, score ${node.score}`}
       onClick={activate}
       onKeyDown={(e) => {
-        if (e.key === 'Enter') {
+        if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault()
           activate()
         }
       }}
       className={cn(
-        'flex h-full w-full cursor-pointer flex-col justify-center relative rounded-md border-2 bg-raised px-3 font-mono text-bone outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-candle',
+        'relative flex h-full w-full cursor-pointer flex-col justify-center rounded-md border-2 bg-raised px-3 font-mono text-bone outline-none transition-opacity duration-200 focus-visible:ring-2 focus-visible:ring-candle',
         TYPE_STYLE[node.type],
         dimmed ? 'opacity-20' : 'opacity-100',
       )}
@@ -84,6 +87,29 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
 
 const nodeTypes = { chamber: ChamberNode, file: FileNode }
 
+/** Refit after nodes report dimensions — the `fitView` prop alone can race mount. */
+function FitViewWhenReady() {
+  const ready = useNodesInitialized()
+  const { fitView } = useReactFlow()
+  useEffect(() => {
+    if (!ready) return
+    let cancelled = false
+    const run = () => {
+      if (!cancelled) void fitView({ padding: 0.12, duration: 0 })
+    }
+    const a = requestAnimationFrame(() => {
+      requestAnimationFrame(run)
+    })
+    const t = window.setTimeout(run, 50)
+    return () => {
+      cancelled = true
+      cancelAnimationFrame(a)
+      window.clearTimeout(t)
+    }
+  }, [ready, fitView])
+  return null
+}
+
 export function CryptMap({
   data,
   highlightedIds,
@@ -100,6 +126,9 @@ export function CryptMap({
       type: 'chamber',
       position: { x: c.x, y: c.y },
       data: { name: c.name },
+      // Explicit width/height so xyflow v13 treats nodes as measured (style alone is not enough).
+      width: c.width,
+      height: c.height,
       style: { width: c.width, height: c.height },
       draggable: false,
       selectable: false,
@@ -119,6 +148,8 @@ export function CryptMap({
           dimmed: !!highlightedIds && !highlightedIds.has(f.node.id),
           onActivate: onNodeClick,
         },
+        width: f.width,
+        height: f.height,
         style: { width: f.width, height: f.height },
         draggable: false,
         connectable: false,
@@ -137,10 +168,10 @@ export function CryptMap({
         nodesDraggable={false}
         nodesConnectable={false}
         forceColorMode="dark"
-        fitView
         minZoom={0.05}
         proOptions={{ hideAttribution: true }}
       >
+        <FitViewWhenReady />
         <MiniMap
           pannable
           zoomable

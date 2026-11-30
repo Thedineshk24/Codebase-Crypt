@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils'
 function Artifact({ className, ...props }: React.ComponentProps<'div'>) {
   return (
     <div
-      className={cn('flex max-h-[80vh] w-full flex-col overflow-hidden rounded-lg border border-bone/10 bg-raised surface-highlight', className)}
+      className={cn('flex max-h-[80vh] w-full flex-col overflow-hidden rounded-2xl border border-candle/25 bg-raised pumpkin-glow-sm surface-highlight', className)}
       {...props}
     />
   )
