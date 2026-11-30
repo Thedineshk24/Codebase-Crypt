@@ -1,11 +1,13 @@
 'use client'
 
-import { memo, useMemo } from 'react'
+import { memo, useEffect, useMemo } from 'react'
 import {
   ReactFlow,
   MiniMap,
   Controls,
   Background,
+  useNodesInitialized,
+  useReactFlow,
   type Node,
   type NodeProps,
 } from '@xyflow/react'
@@ -85,6 +87,29 @@ const FileNode = memo(function FileNode({ data }: NodeProps<FileFlowNode>) {
 
 const nodeTypes = { chamber: ChamberNode, file: FileNode }
 
+/** Refit after nodes report dimensions — the `fitView` prop alone can race mount. */
+function FitViewWhenReady() {
+  const ready = useNodesInitialized()
+  const { fitView } = useReactFlow()
+  useEffect(() => {
+    if (!ready) return
+    let cancelled = false
+    const run = () => {
+      if (!cancelled) void fitView({ padding: 0.12, duration: 0 })
+    }
+    const a = requestAnimationFrame(() => {
+      requestAnimationFrame(run)
+    })
+    const t = window.setTimeout(run, 50)
+    return () => {
+      cancelled = true
+      cancelAnimationFrame(a)
+      window.clearTimeout(t)
+    }
+  }, [ready, fitView])
+  return null
+}
+
 export function CryptMap({
   data,
   highlightedIds,
@@ -101,6 +126,9 @@ export function CryptMap({
       type: 'chamber',
       position: { x: c.x, y: c.y },
       data: { name: c.name },
+      // Explicit width/height so xyflow v13 treats nodes as measured (style alone is not enough).
+      width: c.width,
+      height: c.height,
       style: { width: c.width, height: c.height },
       draggable: false,
       selectable: false,
@@ -120,6 +148,8 @@ export function CryptMap({
           dimmed: !!highlightedIds && !highlightedIds.has(f.node.id),
           onActivate: onNodeClick,
         },
+        width: f.width,
+        height: f.height,
         style: { width: f.width, height: f.height },
         draggable: false,
         connectable: false,
@@ -138,10 +168,10 @@ export function CryptMap({
         nodesDraggable={false}
         nodesConnectable={false}
         forceColorMode="dark"
-        fitView
         minZoom={0.05}
         proOptions={{ hideAttribution: true }}
       >
+        <FitViewWhenReady />
         <MiniMap
           pannable
           zoomable
