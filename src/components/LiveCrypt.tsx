@@ -90,5 +90,5 @@ export function LiveCrypt({
       />
     )
   }
-  return <CryptExplorer data={state.data} />
+  return <CryptExplorer key={`${owner}/${repo}`} data={state.data} />
 }

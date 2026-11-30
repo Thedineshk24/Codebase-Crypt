@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { HalloweenPumpkin } from '@/components/HalloweenDecor'
 import { CryptMap } from '@/components/CryptMap'
@@ -9,24 +9,54 @@ import { InspectorDrawer } from '@/components/InspectorDrawer'
 import { matchNodes, type EntityFilter } from '@/lib/filter'
 import type { CryptData, CryptNode } from '@/types'
 
+const REVEAL_MS = 1200
+
 export function CryptExplorer({ data }: { data: CryptData }) {
   const [filter, setFilter] = useState<EntityFilter>('all')
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<CryptNode | null>(null)
+  const [exorcisedIds, setExorcisedIds] = useState<Set<string>>(() => new Set())
+  const [revealing, setRevealing] = useState(() => {
+    if (typeof window === 'undefined') return true
+    return !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  })
+
+  useEffect(() => {
+    // Parent remounts this explorer per repo (`key=owner/repo`); only schedule the end of reveal.
+    if (!revealing) return
+    const t = window.setTimeout(() => setRevealing(false), REVEAL_MS)
+    return () => window.clearTimeout(t)
+  }, [revealing])
 
   const highlightedIds = useMemo(
     () => matchNodes(data.nodes, filter, query),
     [data.nodes, filter, query],
   )
 
+  const onExorcised = useCallback((nodeId: string) => {
+    setExorcisedIds((prev) => {
+      if (prev.has(nodeId)) return prev
+      const next = new Set(prev)
+      next.add(nodeId)
+      return next
+    })
+  }, [])
+
   return (
-    <main className="relative h-screen w-full overflow-hidden bg-void">
+    <main className="relative h-[100dvh] w-full overflow-hidden bg-void">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,color-mix(in_srgb,var(--color-candle)_8%,transparent),transparent_55%)]"
       />
-      <CryptMap data={data} highlightedIds={highlightedIds} onNodeClick={setSelected} />
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col items-start gap-2 p-3 sm:p-4">
+      <CryptMap
+        data={data}
+        highlightedIds={highlightedIds}
+        selectedId={selected?.id ?? null}
+        exorcisedIds={exorcisedIds}
+        reveal={revealing}
+        onNodeClick={setSelected}
+      />
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col items-start gap-2 p-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:p-4">
         <Link
           href="/"
           className="pointer-events-auto inline-flex items-center gap-2 rounded-md border border-candle/25 bg-stone/95 px-2.5 py-1.5 text-sm text-ash transition-colors duration-150 ease-[ease] hover:border-candle/50 hover:text-candle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
@@ -51,7 +81,9 @@ export function CryptExplorer({ data }: { data: CryptData }) {
         owner={data.owner}
         repo={data.repo}
         node={selected}
+        exorcised={selected ? exorcisedIds.has(selected.id) : false}
         onClose={() => setSelected(null)}
+        onExorcised={onExorcised}
       />
     </main>
   )

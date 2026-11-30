@@ -42,7 +42,9 @@ async function Crypt({ params }: { params: Params }) {
   }
 
   const fixture = getFixture(owner, repo)
-  if (fixture) return <CryptExplorer data={fixture} />
+  if (fixture) {
+    return <CryptExplorer key={`${owner}/${repo}`} data={fixture} />
+  }
 
   return <LiveCrypt owner={owner} repo={repo} demos={<DemoCryptCards />} />
 }

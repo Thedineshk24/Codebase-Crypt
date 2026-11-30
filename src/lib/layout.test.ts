@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import fc from 'fast-check'
-import { layoutCrypt, CANVAS_WRAP } from './layout'
+import { layoutCrypt, locScale, CANVAS_WRAP } from './layout'
 import type { CryptNode, CryptData, HauntingType } from '@/types'
 import expressData from '../../fixtures/expressjs-express.json'
 import fastapiData from '../../fixtures/fastapi-fastapi.json'
@@ -110,6 +110,16 @@ describe('layoutCrypt properties', () => {
         expect(files.map((f) => f.id).sort()).toEqual(nodes.map((n) => n.id).sort())
       }),
     )
+  })
+})
+
+describe('locScale', () => {
+  it('clamps between 1 and 1.6', () => {
+    expect(locScale(undefined, 100)).toBe(1)
+    expect(locScale(0, 100)).toBe(1)
+    expect(locScale(50, 100)).toBe(1.3)
+    expect(locScale(100, 100)).toBe(1.6)
+    expect(locScale(500, 100)).toBe(1.6)
   })
 })
 

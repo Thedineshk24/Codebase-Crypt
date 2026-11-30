@@ -100,10 +100,50 @@ body {
   border-radius: inherit;
   pointer-events: none;
   box-shadow: 0 0 18px 3px color-mix(in srgb, var(--glow-color) 60%, transparent);
-  opacity: 0.85;
+  /* Score drives glow strength (req 6.3); opacity-only animation elsewhere. */
+  opacity: calc(0.35 + 0.65 * var(--glow-strength, 0.85));
 }
 .crypt-glow-ember { --glow-color: var(--color-ember); }
 .crypt-glow-spectral { --glow-color: var(--color-spectral); }
+
+/* Exorcised: light gutters out, faint candle wisp remains for the session. */
+.crypt-exorcised {
+  filter: saturate(0.45) brightness(0.78);
+  border-color: color-mix(in srgb, var(--color-candle) 45%, transparent) !important;
+}
+.crypt-exorcised::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--color-candle);
+  box-shadow: 0 0 10px 2px color-mix(in srgb, var(--color-candle) 55%, transparent);
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Crypt reveal: chambers first, then Hauntings by ascending score (~1.2s). */
+@keyframes crypt-reveal-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.crypt-revealing .crypt-reveal-chamber,
+.crypt-revealing .crypt-reveal-file {
+  opacity: 0;
+  animation: crypt-reveal-in 0.45s var(--ease-out) forwards;
+  animation-delay: calc(var(--reveal-i, 0) * 35ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  .crypt-revealing .crypt-reveal-chamber,
+  .crypt-revealing .crypt-reveal-file {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
 
 /* Tombstone: arched top. Ghost: soft translucent edge. Cursed: ember crack. */
 .crypt-node-tombstone {
