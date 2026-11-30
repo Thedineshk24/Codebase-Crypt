@@ -5,9 +5,14 @@ import { DemoCryptCards } from '@/components/DemoCryptCards'
 import { ErrorCard } from '@/components/ErrorCard'
 import { LiveCrypt } from '@/components/LiveCrypt'
 import { isValidRepoRef } from '@/lib/crypt-params'
+import { parseEntityFilter } from '@/lib/crypt-url'
 import { DEMO_REPOS, getFixture } from '@/lib/fixtures'
+import { GRADES } from '@/lib/grades'
+import { countByType } from '@/lib/filter'
+import { SITE_NAME } from '@/lib/site'
 
 type Params = PageProps<'/crypt/[owner]/[repo]'>['params']
+type SearchParams = PageProps<'/crypt/[owner]/[repo]'>['searchParams']
 
 export function generateStaticParams() {
   return DEMO_REPOS.map(({ owner, repo }) => ({ owner, repo }))
@@ -17,25 +22,56 @@ export async function generateMetadata({
   params,
 }: PageProps<'/crypt/[owner]/[repo]'>): Promise<Metadata> {
   const { owner, repo } = await params
+  const fixture = getFixture(owner, repo)
+  const grade = fixture ? GRADES[fixture.hauntingGrade].label : null
+  const counts = fixture ? countByType(fixture.nodes) : null
+  const title = grade ? `${owner}/${repo} — ${grade}` : `${owner}/${repo}`
+  const description = counts
+    ? `${owner}/${repo} Crypt (${grade}): ${counts.ghost} Ghosts, ${counts['cursed-relic']} Cursed Relics, ${counts.tombstone} Tombstones.`
+    : `Explore ${owner}/${repo} as a haunted crypt on ${SITE_NAME}.`
+
   return {
-    title: `${owner}/${repo} — Codebase Crypt`,
+    title,
+    description,
     alternates: {
       canonical: `/crypt/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`,
+    },
+    openGraph: {
+      title: `${title} · ${SITE_NAME}`,
+      description,
+      type: 'website',
+      url: `/crypt/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${title} · ${SITE_NAME}`,
+      description,
     },
   }
 }
 
-// params are read inside <Suspense> so the route keeps an instant static shell.
-export default function CryptPage({ params }: PageProps<'/crypt/[owner]/[repo]'>) {
+export default function CryptPage({
+  params,
+  searchParams,
+}: PageProps<'/crypt/[owner]/[repo]'>) {
   return (
     <Suspense fallback={<CryptShell />}>
-      <Crypt params={params} />
+      <Crypt params={params} searchParams={searchParams} />
     </Suspense>
   )
 }
 
-async function Crypt({ params }: { params: Params }) {
+async function Crypt({
+  params,
+  searchParams,
+}: {
+  params: Params
+  searchParams: SearchParams
+}) {
   const { owner, repo } = await params
+  const sp = await searchParams
+  const initialFile = typeof sp.file === 'string' ? sp.file : null
+  const initialFilter = parseEntityFilter(typeof sp.filter === 'string' ? sp.filter : null)
 
   if (!isValidRepoRef(owner, repo)) {
     return <ErrorCard kind="not_found" owner={owner} repo={repo} demos={<DemoCryptCards />} />
@@ -43,10 +79,25 @@ async function Crypt({ params }: { params: Params }) {
 
   const fixture = getFixture(owner, repo)
   if (fixture) {
-    return <CryptExplorer key={`${owner}/${repo}`} data={fixture} />
+    return (
+      <CryptExplorer
+        key={`${owner}/${repo}`}
+        data={fixture}
+        initialFile={initialFile}
+        initialFilter={initialFilter}
+      />
+    )
   }
 
-  return <LiveCrypt owner={owner} repo={repo} demos={<DemoCryptCards />} />
+  return (
+    <LiveCrypt
+      owner={owner}
+      repo={repo}
+      demos={<DemoCryptCards />}
+      initialFile={initialFile}
+      initialFilter={initialFilter}
+    />
+  )
 }
 
 function CryptShell() {

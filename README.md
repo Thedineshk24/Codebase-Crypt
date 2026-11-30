@@ -4,6 +4,8 @@ Summon a public GitHub repository and explore it as a **haunted crypt**. Every l
 
 Halloween / Kiroween costume-contest UI: purple night, pumpkin candlelight, ectoplasm, and tombstone moss.
 
+**Start here:** the story demo [`codebase-crypt/haunted-checkout`](/crypt/codebase-crypt/haunted-checkout?file=src%2Fcheckout.ts&filter=cursed-relic) (63 files, grade Haunted) — opens on the Cursed Relic `checkout.ts`. Deep links support `?file=` and `?filter=`.
+
 ## Getting Started
 
 ```bash

@@ -1,13 +1,16 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
-import { ExternalLink, Skull } from 'lucide-react'
+import { Check, Copy, ExternalLink, Skull } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { ArtifactClose } from '@/components/ui/artifact'
 import { ExorciseModal } from '@/components/ExorciseModal'
+import { cryptDeepLink } from '@/lib/crypt-url'
+import type { EntityFilter } from '@/lib/filter'
 import { rescoreWithTodos } from '@/lib/scoring'
 import { cn } from '@/lib/utils'
+import { siteUrl } from '@/lib/site'
 import type { CryptNode, HauntingType } from '@/types'
 
 interface FileInfo {
@@ -54,6 +57,7 @@ function Body({
   owner,
   repo,
   node,
+  filter,
   exorcised,
   onClose,
   onExorcised,
@@ -61,6 +65,7 @@ function Body({
   owner: string
   repo: string
   node: CryptNode
+  filter: EntityFilter
   exorcised: boolean
   onClose: () => void
   onExorcised: (nodeId: string) => void
@@ -68,6 +73,7 @@ function Body({
   const [info, setInfo] = useState<FileInfo | null>(null)
   const [failed, setFailed] = useState(false)
   const [exorcising, setExorcising] = useState(false)
+  const [copiedLink, setCopiedLink] = useState(false)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -173,6 +179,22 @@ function Body({
               ? 'Generate Kiro Spec'
               : 'Exorcise with Kiro Spec'}
         </Button>
+        <Button
+          variant="outline"
+          onClick={async () => {
+            const url = `${siteUrl()}${cryptDeepLink(owner, repo, { file: node.path, filter })}`
+            try {
+              await navigator.clipboard.writeText(url)
+              setCopiedLink(true)
+              window.setTimeout(() => setCopiedLink(false), 2000)
+            } catch {
+              // clipboard unavailable
+            }
+          }}
+        >
+          {copiedLink ? <Check className="size-4" /> : <Copy className="size-4" />}
+          {copiedLink ? 'Link copied' : 'Copy deep link'}
+        </Button>
         <a
           href={`https://github.com/${owner}/${repo}/blob/HEAD/${node.path}`}
           target="_blank"
@@ -211,6 +233,7 @@ export function InspectorDrawer({
   owner,
   repo,
   node,
+  filter = 'all',
   exorcised = false,
   onClose,
   onExorcised,
@@ -218,6 +241,7 @@ export function InspectorDrawer({
   owner: string
   repo: string
   node: CryptNode | null
+  filter?: EntityFilter
   exorcised?: boolean
   onClose: () => void
   onExorcised: (nodeId: string) => void
@@ -261,6 +285,7 @@ export function InspectorDrawer({
           owner={owner}
           repo={repo}
           node={node}
+          filter={filter}
           exorcised={exorcised}
           onClose={onClose}
           onExorcised={onExorcised}

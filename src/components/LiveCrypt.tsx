@@ -5,6 +5,7 @@ import { CryptExplorer } from '@/components/CryptExplorer'
 import { ErrorCard, type ErrorKind } from '@/components/ErrorCard'
 import { SummonLoader } from '@/components/SummonLoader'
 import { errorKindForStatus } from '@/lib/crypt-params'
+import type { EntityFilter } from '@/lib/filter'
 import type { CryptData } from '@/types'
 
 export const LIVE_TIMEOUT_MS = 20_000
@@ -18,10 +19,14 @@ export function LiveCrypt({
   owner,
   repo,
   demos,
+  initialFile = null,
+  initialFilter = 'all',
 }: {
   owner: string
   repo: string
   demos: ReactNode
+  initialFile?: string | null
+  initialFilter?: EntityFilter
 }) {
   const [state, setState] = useState<State>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
@@ -50,7 +55,7 @@ export function LiveCrypt({
         const data = (await res.json()) as CryptData
         setState({ status: 'ready', data })
       } catch (e) {
-        if (controller.signal.aborted && !timedOut) return // unmounted or retried
+        if (controller.signal.aborted && !timedOut) return
         setState({
           status: 'error',
           kind: 'error',
@@ -90,5 +95,12 @@ export function LiveCrypt({
       />
     )
   }
-  return <CryptExplorer key={`${owner}/${repo}`} data={state.data} />
+  return (
+    <CryptExplorer
+      key={`${owner}/${repo}`}
+      data={state.data}
+      initialFile={initialFile}
+      initialFilter={initialFilter}
+    />
+  )
 }
