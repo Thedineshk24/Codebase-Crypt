@@ -58,12 +58,10 @@ export default function Home() {
       <SiteHeader />
 
       <main className="relative flex-1 overflow-x-hidden">
-        <div aria-hidden className="halloween-fog crypt-fog-drift absolute inset-x-0 top-[28rem] h-80" />
-        <div aria-hidden className="halloween-fog crypt-fog-drift absolute inset-x-0 bottom-40 h-72 [animation-delay:4s]" />
-        <HalloweenMoon className="crypt-candle-flicker pointer-events-none absolute top-10 right-6 size-20 opacity-85 sm:top-16 sm:right-16 sm:size-28" />
-        <HalloweenBat className="crypt-bat-drift pointer-events-none absolute top-28 left-4 size-12 text-ash/70 sm:left-20 sm:size-16" />
-        <HalloweenBat className="crypt-bat-drift pointer-events-none absolute top-52 right-[28%] size-10 text-ash/50 [animation-delay:1.2s]" />
-        <HalloweenBat className="crypt-bat-drift pointer-events-none absolute top-[36rem] left-[18%] size-9 text-ash/40 [animation-delay:2.4s]" />
+        {/* Static atmosphere only — infinite fog/bat/flicker loops were AI slop + jank. */}
+        <div aria-hidden className="halloween-fog absolute inset-x-0 top-[28rem] h-80 opacity-70" />
+        <HalloweenMoon className="pointer-events-none absolute top-10 right-6 size-20 opacity-70 sm:top-16 sm:right-16 sm:size-28" />
+        <HalloweenBat className="pointer-events-none absolute top-28 left-4 size-12 text-ash/50 sm:left-20 sm:size-16" />
 
         {/* Hero — intentionally tall */}
         <section
@@ -76,7 +74,7 @@ export default function Home() {
           </div>
           <h1 className="type-display max-w-4xl text-6xl text-bone sm:text-8xl lg:text-9xl">
             Walk any repo as a{" "}
-            <span className="text-candle crypt-candle-flicker inline-block">haunted crypt</span>
+            <span className="text-candle">haunted crypt</span>
           </h1>
           <p className="mt-7 mb-4 max-w-2xl text-base text-ash sm:text-xl">
             Summon a public GitHub repository and see which files haunt it. Light means debt:
@@ -208,7 +206,7 @@ export default function Home() {
         {/* Closing CTA */}
         <section className="relative z-10 mx-auto w-full max-w-6xl px-4 py-20 sm:px-6 sm:py-24">
           <div className="overflow-hidden rounded-3xl border border-candle/30 bg-raised px-6 py-12 text-center pumpkin-glow-lg surface-highlight sm:px-12 sm:py-16">
-            <HalloweenPumpkin className="crypt-candle-flicker mx-auto mb-5 size-14" />
+            <HalloweenPumpkin className="mx-auto mb-5 size-14" />
             <h2 className="type-display text-4xl text-bone sm:text-5xl">
               Ready to light the jack-o&apos;-lanterns?
             </h2>

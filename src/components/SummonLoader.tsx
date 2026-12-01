@@ -24,7 +24,7 @@ export function SummonLoader({ owner, repo }: { owner: string; repo: string }) {
     <main className="halloween-sky flex min-h-[100dvh] flex-1 items-center justify-center px-4">
       <div className="relative flex w-full max-w-lg flex-col items-center gap-5 overflow-hidden rounded-2xl border border-candle/30 bg-stone px-8 py-12 text-center pumpkin-glow-md surface-highlight">
         <div aria-hidden className="haunt-stripe absolute inset-x-0 top-0 h-1.5 opacity-80" />
-        <HalloweenPumpkin className="crypt-candle-flicker size-16" />
+        <HalloweenPumpkin className="size-16" />
         <HalloweenGate className="h-16 w-full max-w-xs opacity-70" />
         <p className="type-display text-3xl break-all text-bone sm:text-4xl">
           {owner}/{repo}

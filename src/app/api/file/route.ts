@@ -17,8 +17,12 @@ export async function GET(request: NextRequest) {
   }
 
   const content = await fetchRawFile(owner, repo, path)
+  // 404 (not zeros) so the inspector keeps map metrics instead of wiping LOC/TODOs.
   if (content === null) {
-    return Response.json({ loc: 0, todoCount: 0, todoLines: [], imports: [] }, { headers: CACHE })
+    return Response.json(
+      { error: 'not_found', message: 'File not found in repository' },
+      { status: 404, headers: CACHE },
+    )
   }
   return Response.json(parseFile(content), { headers: CACHE })
 }

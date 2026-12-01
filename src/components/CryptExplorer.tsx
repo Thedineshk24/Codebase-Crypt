@@ -48,13 +48,11 @@ export function CryptExplorer({
       file: selected?.path ?? null,
       filter,
     })
-    const current = `${pathname}${typeof window !== 'undefined' ? window.location.search : ''}`
-    if (next !== current && next !== pathname) {
-      router.replace(next, { scroll: false })
-    } else if (!selected && filter === 'all' && typeof window !== 'undefined' && window.location.search) {
-      router.replace(pathname, { scroll: false })
-    }
-  }, [selected, filter, data.owner, data.repo, pathname, router])
+    if (typeof window === 'undefined') return
+    const current = `${window.location.pathname}${window.location.search}`
+    if (next === current) return
+    router.replace(next, { scroll: false })
+  }, [selected, filter, data.owner, data.repo, router])
 
   const highlightedIds = useMemo(
     () => matchNodes(data.nodes, filter, query),
