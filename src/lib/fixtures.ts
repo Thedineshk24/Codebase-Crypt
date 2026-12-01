@@ -2,7 +2,11 @@ import expressData from '../../fixtures/expressjs-express.json'
 import fastapiData from '../../fixtures/fastapi-fastapi.json'
 import reactData from '../../fixtures/facebook-react.json'
 import hauntedCheckoutData from '../../fixtures/codebase-crypt-haunted-checkout.json'
+import { storySeance, unavailableSeance } from '@/lib/seance'
 import type { CryptData } from '@/types'
+
+const SNAPSHOT_NOTE =
+  'This demo is a snapshot. Open codebase-crypt/haunted-checkout for a story séance.'
 
 const FIXTURES: Record<string, CryptData> = {
   'expressjs/express': expressData as unknown as CryptData,
@@ -12,7 +16,12 @@ const FIXTURES: Record<string, CryptData> = {
 }
 
 export function getFixture(owner: string, repo: string): CryptData | null {
-  return FIXTURES[`${owner}/${repo}`] ?? null
+  const data = FIXTURES[`${owner}/${repo}`]
+  if (!data) return null
+  if (`${owner}/${repo}` === 'codebase-crypt/haunted-checkout') {
+    return { ...data, seance: storySeance(data.nodes) }
+  }
+  return { ...data, seance: unavailableSeance(SNAPSHOT_NOTE) }
 }
 
 export const DEMO_REPOS = [

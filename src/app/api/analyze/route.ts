@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { fetchFileTree, fetchCommitHistory } from '@/lib/github'
 import { normalize, scoreFile, classifyFile, computeHauntingGrade } from '@/lib/scoring'
+import { buildCommitSeance, unavailableSeance } from '@/lib/seance'
 import { fetchRawFile } from '@/lib/raw-file'
 import { scanReferences } from '@/lib/refs'
 import type { CryptNode, CryptData } from '@/types'
@@ -66,8 +67,9 @@ export async function GET(request: NextRequest) {
   const sizeNorms = normalize(files.map(f => f.sizeBytes))
 
   // Build nodes
+  const seanceFiles: Parameters<typeof buildCommitSeance>[0] = []
   const nodes: CryptNode[] = files.map((file, idx) => {
-    const { commits90d, daysSinceLastEdit } = infos[idx]
+    const { commits90d, daysSinceLastEdit, commitDates } = infos[idx]
 
     const churnNorm = churnNorms[idx]
     const ageNorm = ageNorms[idx]
@@ -100,8 +102,21 @@ export async function GET(request: NextRequest) {
     const lastSlash = file.path.lastIndexOf('/')
     const directory = lastSlash >= 0 ? file.path.slice(0, lastSlash) : '.'
 
+    const id = String(idx)
+    seanceFiles.push({
+      id,
+      path: file.path,
+      sizeBytes: file.sizeBytes,
+      todoCount,
+      inboundRefs,
+      ghostEligible,
+      commitDates: commitDates ?? [],
+      presentScore: score,
+      presentType: type,
+    })
+
     return {
-      id: String(idx),
+      id,
       path: file.path,
       metrics: {
         path: file.path,
@@ -118,6 +133,11 @@ export async function GET(request: NextRequest) {
   })
 
   const hauntingGrade = computeHauntingGrade(nodes)
+  const seance = historyAvailable
+    ? buildCommitSeance(seanceFiles, hauntingGrade)
+    : unavailableSeance(
+        'Séance needs per-file commit dates. Add a GITHUB_TOKEN and summon again.',
+      )
 
   const cryptData: CryptData = {
     owner,
@@ -127,6 +147,7 @@ export async function GET(request: NextRequest) {
     truncated,
     analyzedAt: Date.now(),
     ghostDetection: scan.ghostDetection,
+    seance,
   }
 
   return NextResponse.json(cryptData, {

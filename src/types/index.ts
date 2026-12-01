@@ -22,6 +22,32 @@ export interface CryptNode {
   directory: string
 }
 
+/** One sampled moment in a Séance. `nodes` is keyed by CryptNode id. */
+export interface SeanceNodeState {
+  score: number
+  type: HauntingType
+  commits90d?: number
+  daysSinceLastEdit?: number
+}
+
+export interface SeanceFrame {
+  /** Days before the Summon. 0 is today. */
+  daysAgo: number
+  label: string
+  hauntingGrade: HauntingGrade
+  nodes: Record<string, SeanceNodeState>
+}
+
+export type SeanceKind = 'commits' | 'story' | 'unavailable'
+
+export interface Seance {
+  kind: SeanceKind
+  /** Oldest first. The last frame is today when a séance can play. */
+  frames: SeanceFrame[]
+  /** Plain-language limit: story vs live commits, or why playback is off. */
+  note: string
+}
+
 export interface CryptData {
   owner: string
   repo: string
@@ -30,6 +56,7 @@ export interface CryptData {
   truncated: boolean
   analyzedAt: number
   ghostDetection: GhostDetection
+  seance?: Seance
 }
 
 /**
