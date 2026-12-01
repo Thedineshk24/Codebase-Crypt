@@ -104,14 +104,14 @@ describe('Ghost rule end to end', () => {
   })
 
   it('a file in a language without a detector is never a Ghost', () => {
-    const { types, ghostDetection } = classifyAll({ 'main.go': 'package main', 'util.go': 'package main', 'x.ts': '' })
-    expect(types.get('util.go')).not.toBe('ghost')
+    const { types, ghostDetection } = classifyAll({ 'src/main.zig': 'pub fn main() void {}', 'src/util.zig': '', 'x.ts': '' })
+    expect(types.get('src/util.zig')).not.toBe('ghost')
     expect(ghostDetection.status).toBe('full')
   })
 
   it('reports unsupported (with the language) when no displayed file has a detector', () => {
-    const { ghostDetection, types } = classifyAll({ 'main.go': '', 'pkg/a.go': '', 'pkg/b.go': '' })
-    expect(ghostDetection).toEqual({ status: 'unsupported', language: 'Go' })
+    const { ghostDetection, types } = classifyAll({ 'src/main.zig': '', 'src/a.zig': '', 'src/b.zig': '' })
+    expect(ghostDetection).toEqual({ status: 'unsupported', language: 'Zig' })
     expect([...types.values()]).not.toContain('ghost')
   })
 
@@ -135,6 +135,7 @@ describe('ghostExclusion', () => {
     ['src/a.test.ts', 'entrypoint'],
     ['pkg/foo_test.py', 'test'],
     ['pkg/test_foo.py', 'test'],
+    ['pkg/foo_test.go', 'test'],
     ['conftest.py', 'test'],
     ['db/migrations/0001_init.py', 'migration'],
     ['scripts/release.js', 'script'],

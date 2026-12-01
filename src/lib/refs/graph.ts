@@ -9,6 +9,7 @@ import { basename, collectDirs, dirname, indexStems, joinPath } from './paths'
 import { computePythonRoots, pythonEntryModules, resolvePythonModule } from './python'
 import { DETECTORS } from './registry'
 import type { ReferenceDetector, RepoContext } from './types'
+import { mentionsName } from './words'
 
 export function buildRepoContext(
   allPaths: Iterable<string>,
@@ -40,7 +41,7 @@ export function computeReferenceGraph(
   ctx: RepoContext,
   detectors: readonly ReferenceDetector[] = DETECTORS,
 ): ReferenceGraph {
-  // Phase 1 (name-search detectors, #18): declared names → declaring paths.
+  // Phase 1: declared names → declaring paths (name-search detectors).
   const declarations = new Map<string, string[]>()
   for (const [path, body] of bodies) {
     for (const d of detectors) {
@@ -69,10 +70,22 @@ export function computeReferenceGraph(
       for (const u of result.unresolved) for (const c of u.candidates) if (c !== path) unresolvedTargets.add(c)
     }
   }
+  // A name that appears in a manifest, route, or project file is in use.
+  if (declarations.size > 0 && ctx.configBodies.size > 0) {
+    const blobs = [...ctx.configBodies.values()]
+    for (const [name, declPaths] of declarations) {
+      if (!blobs.some(body => mentionsName(body, name))) continue
+      for (const decl of declPaths) {
+        const set = importers.get(decl)
+        if (set) set.add('\0config')
+        else importers.set(decl, new Set(['\0config']))
+      }
+    }
+  }
   return { importers, unresolvedTargets }
 }
 
-const PATH_TOKEN_RE = /[\w./-]+\.(?:[cm]?[jt]sx?|py)\b|(?:\.{0,2}\/)?[\w-]+(?:\/[\w.-]+)+/g
+const PATH_TOKEN_RE = /[\w./-]+\.(?:[cm]?[jt]sx?|scala|swift|java|dart|php|kts|cpp|cxx|hpp|hxx|exs|cs|kt|go|rs|rb|ex|cc|hh|py|h|c)\b|(?:\.{0,2}\/)?[\w-]+(?:\/[\w.-]+)+/g
 
 /**
  * Files named in build or config files: package.json main/module/bin/exports/scripts,
@@ -158,7 +171,15 @@ export function assessGhosts(input: {
 }): GhostAssessment {
   const { displayedPaths, ctx, bodies, graph, completeness } = input
   const detectors = input.detectors ?? DETECTORS
-  const covered = (p: string) => detectors.some(d => d.covers(p))
+  const covered = (p: string) => {
+    const body = bodies.get(p)
+    return detectors.some(d => {
+      if (!d.covers(p)) return false
+      if (!d.ghostCandidate) return true
+      if (body === undefined) return false
+      return d.ghostCandidate(p, body)
+    })
+  }
 
   let ghostDetection: GhostDetection
   if (!displayedPaths.some(covered)) {
