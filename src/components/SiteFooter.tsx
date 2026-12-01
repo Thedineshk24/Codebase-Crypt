@@ -14,6 +14,18 @@ export function SiteFooter() {
             Every light on the map is a real maintenance signal. Summon a public GitHub repository,
             inspect Hauntings, and Exorcise them into a Kiro spec bundle.
           </p>
+          <p className="mt-4 text-sm text-ash">
+            Made in love by{' '}
+            <a
+              href="https://x.com/thedineshk24"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-bone underline decoration-bone/30 underline-offset-4 transition-colors duration-150 hover:text-candle hover:decoration-candle focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
+            >
+              Dinesh Katariya
+              <span className="sr-only"> on X</span>
+            </a>
+          </p>
         </div>
         <div className="flex flex-wrap gap-3 text-sm">
           <a
