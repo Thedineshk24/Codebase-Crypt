@@ -28,6 +28,14 @@ const TABS = [
 type TabKey = (typeof TABS)[number]['value']
 
 const CLIENT_TIMEOUT_MS = 15000
+/** Even a fast LLM response holds the ritual for this long (req 9). */
+const MIN_RITUAL_MS = 1400
+const RITUAL_LINES = [
+  'Dimming the Inspector…',
+  'The node light gutters out…',
+  'A wisp rises from the file…',
+  'Materializing the Kiro spec…',
+]
 
 function isSpec(v: unknown): v is ExorciseSpec {
   if (typeof v !== 'object' || v === null) return false
@@ -41,25 +49,55 @@ function Body({
   path,
   metrics,
   onClose,
+  onComplete,
 }: {
   owner: string
   repo: string
   path: string
   metrics: ExorciseMetrics
   onClose: () => void
+  onComplete?: () => void
 }) {
   const [result, setResult] = useState<Result | null>(null)
   const [tab, setTab] = useState<TabKey>('requirements')
   const [copied, setCopied] = useState(false)
   const [downloadError, setDownloadError] = useState(false)
+  const [ritualLine, setRitualLine] = useState(0)
   const copyTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const metricsRef = useRef(metrics)
+  const completed = useRef(false)
+  const onCompleteRef = useRef(onComplete)
+  const startedAt = useRef(0)
+  useEffect(() => {
+    onCompleteRef.current = onComplete
+  })
+
+  useEffect(() => {
+    const id = window.setInterval(() => {
+      setRitualLine((i) => (i >= RITUAL_LINES.length - 1 ? i : i + 1))
+    }, 450)
+    return () => window.clearInterval(id)
+  }, [])
 
   useEffect(() => {
     let cancelled = false
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), CLIENT_TIMEOUT_MS)
-    const fallback = () => setResult({ spec: buildFallbackSpec(path, metricsRef.current), source: 'fallback' })
+    startedAt.current = performance.now()
+
+    const finish = async (r: Result) => {
+      const elapsed = performance.now() - startedAt.current
+      const wait = Math.max(0, MIN_RITUAL_MS - elapsed)
+      if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait))
+      if (cancelled) return
+      setResult(r)
+      if (!completed.current) {
+        completed.current = true
+        onCompleteRef.current?.()
+      }
+    }
+    const fallback = () =>
+      void finish({ spec: buildFallbackSpec(path, metricsRef.current), source: 'fallback' })
 
     fetch('/api/exorcise', {
       method: 'POST',
@@ -74,7 +112,7 @@ function Body({
         const source = (data as { source?: unknown }).source === 'gemini' ? 'gemini' : 'fallback'
         if (cancelled) return
         const note = (data as { note?: unknown }).note
-        setResult({
+        await finish({
           spec: { requirements: data.requirements, design: data.design, tasks: data.tasks },
           source,
           note: typeof note === 'string' && note ? note : undefined,
@@ -86,7 +124,6 @@ function Body({
       .finally(() => clearTimeout(timer))
 
     return () => {
-      // Modal closed or unmounted: drop the request quietly.
       cancelled = true
       clearTimeout(timer)
       controller.abort()
@@ -130,8 +167,13 @@ function Body({
 
   if (!result) {
     return (
-      <div className="flex h-48 items-center justify-center rounded-lg border border-bone/10 bg-raised surface-highlight" role="status">
-        <p className="shimmer font-mono text-sm">Summoning spec…</p>
+      <div
+        className="exorcise-ritual flex h-56 flex-col items-center justify-center gap-4 overflow-hidden rounded-2xl border border-candle/25 bg-raised pumpkin-glow-md surface-highlight"
+        role="status"
+      >
+        <div aria-hidden className="exorcise-wisp" />
+        <p className="type-display text-2xl text-candle">Ritual in progress</p>
+        <p className="shimmer font-mono text-sm">{RITUAL_LINES[ritualLine]}</p>
       </div>
     )
   }
@@ -183,6 +225,7 @@ export function ExorciseModal({
   path,
   metrics,
   onClose,
+  onComplete,
 }: {
   open: boolean
   owner: string
@@ -190,16 +233,26 @@ export function ExorciseModal({
   path: string
   metrics: ExorciseMetrics
   onClose: () => void
+  onComplete?: () => void
 }) {
   return (
     <Dialog
       open={open}
       onClose={onClose}
       label="Exorcise with Kiro Spec"
-      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none"
+      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none"
     >
       {/* Mounted only while open so each opening starts in the loading state. */}
-      {open && <Body owner={owner} repo={repo} path={path} metrics={metrics} onClose={onClose} />}
+      {open && (
+        <Body
+          owner={owner}
+          repo={repo}
+          path={path}
+          metrics={metrics}
+          onClose={onClose}
+          onComplete={onComplete}
+        />
+      )}
     </Dialog>
   )
 }

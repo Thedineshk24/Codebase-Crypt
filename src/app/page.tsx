@@ -5,6 +5,7 @@ import {
   HalloweenMoon,
   HalloweenPumpkin,
 } from "@/components/HalloweenDecor";
+import { HeroCryptPreview } from "@/components/HeroCryptPreview";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SummonForm } from "@/components/summon-form";
@@ -83,6 +84,7 @@ export default function Home() {
           </p>
           <HalloweenGate className="mb-10 h-20 w-full max-w-md opacity-80 sm:h-28" />
           <SummonForm />
+          <HeroCryptPreview />
           <p className="mt-8 text-sm text-ash">
             Prefer a guided tour?{" "}
             <a href="#demos" className="text-candle underline-offset-4 hover:underline">
@@ -90,6 +92,37 @@ export default function Home() {
             </a>
             .
           </p>
+        </section>
+
+        {/* Grades strip */}
+        <section
+          aria-labelledby="grades-heading"
+          className="relative z-10 border-y border-bone/10 bg-void/50"
+        >
+          <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+            <h2 id="grades-heading" className="type-display text-3xl text-bone sm:text-4xl">
+              Haunting Grades for the whole crypt
+            </h2>
+            <p className="mt-3 max-w-2xl text-ash">
+              A repository earns one grade from the share of files that are Hauntings — never a label on a single file.
+            </p>
+            <dl className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { grade: "Sanctified", hint: "Almost no Hauntings", className: "text-ash border-bone/20" },
+                { grade: "Restless", hint: "A few restless files", className: "text-moss border-moss/35" },
+                { grade: "Haunted", hint: "Debt is widespread", className: "text-candle border-candle/40" },
+                { grade: "Cursed", hint: "The crypt is overrun", className: "text-ember border-ember/40" },
+              ].map((g) => (
+                <div
+                  key={g.grade}
+                  className={`rounded-xl border bg-stone/70 px-4 py-4 surface-highlight ${g.className}`}
+                >
+                  <dt className="type-display text-2xl">{g.grade}</dt>
+                  <dd className="mt-1 text-sm text-ash">{g.hint}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </section>
 
         {/* Hauntings legend */}
