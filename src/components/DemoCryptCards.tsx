@@ -72,9 +72,7 @@ export function DemoCryptCards() {
                       <dd className="mt-1 font-mono text-xl font-medium text-moss">{s.tombstones}</dd>
                     </div>
                   </dl>
-                  <p className="mt-4 text-sm font-medium text-candle opacity-0 transition-opacity duration-150 group-hover:opacity-100">
-                    Enter crypt →
-                  </p>
+                  <p className="mt-4 text-sm font-medium text-candle">Enter crypt →</p>
                 </CardContent>
               </Card>
             </Link>

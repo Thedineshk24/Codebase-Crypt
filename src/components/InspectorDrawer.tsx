@@ -6,11 +6,11 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { ArtifactClose } from '@/components/ui/artifact'
 import { ExorciseModal } from '@/components/ExorciseModal'
-import { cryptDeepLink } from '@/lib/crypt-url'
+import { absoluteCryptDeepLink } from '@/lib/crypt-url'
+import { githubFileUrl, isSyntheticDemo } from '@/lib/github-file-url'
 import type { EntityFilter } from '@/lib/filter'
 import { rescoreWithTodos } from '@/lib/scoring'
 import { cn } from '@/lib/utils'
-import { siteUrl } from '@/lib/site'
 import type { CryptNode, HauntingType } from '@/types'
 
 interface FileInfo {
@@ -74,8 +74,22 @@ function Body({
   const [failed, setFailed] = useState(false)
   const [exorcising, setExorcising] = useState(false)
   const [copiedLink, setCopiedLink] = useState(false)
+  const synthetic = isSyntheticDemo(owner, repo)
+  const githubHref = githubFileUrl(owner, repo, node.path)
 
   useEffect(() => {
+    // Story fixtures have no real GitHub source — use embedded metrics.
+    if (synthetic) {
+      setInfo({
+        loc: node.metrics.loc ?? 0,
+        todoCount: node.metrics.todoCount ?? 0,
+        todoLines: [],
+        imports: [],
+      })
+      setFailed(false)
+      return
+    }
+
     const controller = new AbortController()
     const qs = new URLSearchParams({ owner, repo, path: node.path })
     fetch(`/api/file?${qs}`, { signal: controller.signal })
@@ -88,16 +102,23 @@ function Body({
         if (err?.name !== 'AbortError') setFailed(true)
       })
     return () => controller.abort()
-  }, [owner, repo, node.path])
+  }, [owner, repo, node.path, node.metrics.loc, node.metrics.todoCount, synthetic])
 
   const markDone = useCallback(() => onExorcised(node.id), [node.id, onExorcised])
 
   const basename = node.path.split('/').pop() ?? node.path
-  const loading = info === null && !failed
+  const loading = !synthetic && info === null && !failed
   const baseTodos = node.metrics.todoCount ?? 0
-  const score = info ? rescoreWithTodos(node.score, baseTodos, info.todoCount) : node.score
+  // Only rescore when we actually fetched live TODO lines — never when the
+  // file API 404'd (zeros) or for synthetic fixtures that already baked TODOs in.
+  const score =
+    info && !failed && !synthetic
+      ? rescoreWithTodos(node.score, baseTodos, info.todoCount)
+      : node.score
   const delta = score - node.score
   const color = TYPE_BADGE[node.type]
+  const displayLoc = info?.loc ?? node.metrics.loc
+  const displayTodos = info?.todoCount ?? node.metrics.todoCount
   const visibleTodos = info?.todoLines.slice(0, MAX_TODOS) ?? []
   const hiddenTodos = info ? info.todoLines.length - visibleTodos.length : 0
 
@@ -142,16 +163,26 @@ function Body({
             <Row label="Size">{formatBytes(node.metrics.sizeBytes)}</Row>
             <Row label="Commits (90d)">{node.metrics.commits90d}</Row>
             <Row label="Days since last edit">{node.metrics.daysSinceLastEdit}</Row>
-            <Row label="LOC">{loading ? <Skeleton /> : info ? info.loc : '—'}</Row>
-            <Row label="TODOs">{loading ? <Skeleton /> : info ? info.todoCount : '—'}</Row>
+            <Row label="LOC">
+              {loading ? <Skeleton /> : displayLoc !== undefined ? displayLoc : '—'}
+            </Row>
+            <Row label="TODOs">
+              {loading ? <Skeleton /> : displayTodos !== undefined ? displayTodos : '—'}
+            </Row>
             <Row label="Imported by">
               {node.metrics.inboundRefs === undefined
                 ? '—'
                 : `${node.metrics.inboundRefs} ${node.metrics.inboundRefs === 1 ? 'file' : 'files'}`}
             </Row>
-            <Row label="Imports">{loading ? <Skeleton /> : info ? info.imports.length : '—'}</Row>
+            <Row label="Imports">
+              {loading ? <Skeleton /> : info ? info.imports.length : '—'}
+            </Row>
           </dl>
-          {failed && <p className="mt-2 text-xs text-ash">Couldn’t load file details.</p>}
+          {failed && (
+            <p className="mt-2 text-xs text-ash">
+              Couldn’t load live file details — showing map metrics.
+            </p>
+          )}
         </section>
 
         {info && info.todoLines.length > 0 && (
@@ -182,7 +213,7 @@ function Body({
         <Button
           variant="outline"
           onClick={async () => {
-            const url = `${siteUrl()}${cryptDeepLink(owner, repo, { file: node.path, filter })}`
+            const url = absoluteCryptDeepLink(owner, repo, { file: node.path, filter })
             try {
               await navigator.clipboard.writeText(url)
               setCopiedLink(true)
@@ -195,15 +226,21 @@ function Body({
           {copiedLink ? <Check className="size-4" /> : <Copy className="size-4" />}
           {copiedLink ? 'Link copied' : 'Copy deep link'}
         </Button>
-        <a
-          href={`https://github.com/${owner}/${repo}/blob/HEAD/${node.path}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-bone/20 text-sm font-medium text-bone transition-transform duration-150 ease-out active:scale-[0.97] hover:border-bone/35 hover:bg-bone/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
-        >
-          <ExternalLink className="size-4" />
-          View on GitHub
-        </a>
+        {githubHref ? (
+          <a
+            href={githubHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-bone/20 text-sm font-medium text-bone transition-transform duration-150 ease-out active:scale-[0.97] hover:border-bone/35 hover:bg-bone/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
+          >
+            <ExternalLink className="size-4" />
+            View on GitHub
+          </a>
+        ) : (
+          <p className="rounded-md border border-bone/10 px-3 py-2 text-center text-xs text-ash">
+            Story fixture — not a live GitHub repo
+          </p>
+        )}
       </footer>
 
       <ExorciseModal
@@ -215,8 +252,8 @@ function Body({
           score,
           type: node.type,
           commits90d: node.metrics.commits90d,
-          loc: info?.loc ?? node.metrics.loc,
-          todoCount: info?.todoCount ?? node.metrics.todoCount,
+          loc: displayLoc,
+          todoCount: displayTodos,
         }}
         onClose={() => setExorcising(false)}
         onComplete={markDone}
