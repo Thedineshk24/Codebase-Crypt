@@ -31,8 +31,8 @@ export function SummonForm() {
         <Input
           id="repo-url"
           name="repo-url"
-          className="font-mono"
-          placeholder="https://github.com/owner/repo"
+          className="h-12 font-mono text-base"
+          placeholder="owner/repo"
           value={value}
           onChange={(e) => setValue(e.target.value)}
           autoComplete="off"

@@ -36,6 +36,8 @@ export function selectConfigFiles(allPaths: readonly string[]): string[] {
     ...pick(p => basename(p) === 'package.json', 80),
     ...pick(isAliasConfigPath, 30),
     ...pick(p => BUILD_CONFIG_RE.test(p), 30),
+    ...pick(p => /(?:^|\/)(?:go\.mod|composer\.json|pubspec\.yaml)$/.test(p), 20),
+    ...pick(p => /(?:^|\/)AndroidManifest\.xml$/.test(p) || /(?:^|\/)routes\.rb$/.test(p) || /\.csproj$/i.test(p), 20),
   ]
 }
 

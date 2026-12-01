@@ -15,7 +15,7 @@ const HAUNTINGS = [
     name: "Ghost",
     color: "text-spectral border-spectral/40",
     glow: "crypt-glow crypt-glow-spectral",
-    body: "Nothing imports it, and nobody has touched it lately — likely dead code waiting in the dark.",
+    body: "Nothing else references it, and nobody has touched it lately — likely dead code waiting in the dark.",
     metric: "0 inbound refs + stale edits",
   },
   {
@@ -38,7 +38,7 @@ const RITUAL = [
   {
     step: "01",
     title: "Summon",
-    body: "Paste a public GitHub URL. We map the tree, commit spirits, and Haunting Scores into a Crypt.",
+    body: "Paste a public GitHub URL. We map the tree, follow references where a detector exists, and score each file.",
   },
   {
     step: "02",
@@ -60,19 +60,19 @@ export default function Home() {
       <main className="relative flex-1 overflow-x-hidden">
         {/* Static atmosphere only — infinite fog/bat/flicker loops were AI slop + jank. */}
         <div aria-hidden className="halloween-fog absolute inset-x-0 top-[28rem] h-80 opacity-70" />
-        <HalloweenMoon className="pointer-events-none absolute top-10 right-6 size-20 opacity-70 sm:top-16 sm:right-16 sm:size-28" />
-        <HalloweenBat className="pointer-events-none absolute top-28 left-4 size-12 text-ash/50 sm:left-20 sm:size-16" />
+        <HalloweenMoon className="pointer-events-none absolute top-16 right-16 hidden size-28 opacity-70 sm:block" />
+        <HalloweenBat className="pointer-events-none absolute top-28 left-20 hidden size-16 text-ash/50 sm:block" />
 
         {/* Hero — intentionally tall */}
         <section
           id="summon"
-          className="relative z-10 mx-auto flex min-h-[88vh] w-full max-w-6xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 sm:py-28"
+          className="relative z-10 mx-auto flex min-h-[70svh] w-full max-w-6xl flex-col items-center justify-center px-4 py-12 text-center sm:min-h-[88vh] sm:px-6 sm:py-28"
         >
-          <div className="mb-6 flex items-center gap-2 rounded-full border border-candle/35 bg-stone/80 px-4 py-1.5 text-xs font-medium tracking-[0.14em] text-candle uppercase">
-            <HalloweenPumpkin className="size-5" />
+          <div className="mb-6 flex max-w-full items-center gap-2 rounded-full border border-candle/35 bg-stone/80 px-3 py-1.5 text-center text-[11px] font-medium tracking-[0.12em] text-candle uppercase sm:px-4 sm:text-xs sm:tracking-[0.14em]">
+            <HalloweenPumpkin className="size-5 shrink-0" />
             Kiroween costume contest
           </div>
-          <h1 className="type-display max-w-4xl text-6xl text-bone sm:text-8xl lg:text-9xl">
+          <h1 className="type-display max-w-4xl text-balance text-5xl text-bone sm:text-7xl lg:text-8xl">
             Walk any repo as a{" "}
             <span className="text-candle">haunted crypt</span>
           </h1>
@@ -153,6 +153,34 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+
+            <div className="mt-14 border-t border-bone/10 pt-10">
+              <h3 className="type-display text-3xl text-bone sm:text-4xl">
+                A Ghost only where a detector can prove it
+              </h3>
+              <p className="mt-3 max-w-2xl text-ash">
+                Some languages name the file they use. Others call a type and never import the file.
+                We follow both. If a language has no detector, the Crypt says so and marks no Ghosts.
+              </p>
+              <dl className="mt-8 grid gap-4 md:grid-cols-2">
+                <div className="rounded-2xl border border-bone/10 bg-void/40 px-5 py-5">
+                  <dt className="font-mono text-xs tracking-[0.14em] text-spectral uppercase">Import graph</dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-bone">
+                    JavaScript and TypeScript, Python, Go, Rust, PHP, Dart, Ruby, and C/C++ headers.
+                  </dd>
+                </div>
+                <div className="rounded-2xl border border-bone/10 bg-void/40 px-5 py-5">
+                  <dt className="font-mono text-xs tracking-[0.14em] text-spectral uppercase">Name search</dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-bone">
+                    Java, Kotlin, C#, Swift, Scala, Elixir, and Rails app code.
+                  </dd>
+                </div>
+              </dl>
+              <p className="mt-4 max-w-2xl text-sm text-ash">
+                Go counts a whole package, and <span className="font-mono text-bone/80">package main</span> is never a Ghost.
+                C and C++ source files are never Ghosts. Rails controllers, jobs, mailers, and channels are never Ghosts.
+              </p>
+            </div>
           </div>
         </section>
 

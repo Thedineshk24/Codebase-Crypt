@@ -129,9 +129,9 @@ function Body({
   const hiddenTodos = info ? info.todoLines.length - visibleTodos.length : 0
 
   return (
-    <div className="flex h-full flex-col overflow-y-auto">
-      <div aria-hidden className="haunt-stripe h-1 w-full opacity-70" />
-      <header className="flex items-start justify-between gap-3 border-b border-bone/10 p-4">
+    <div className="flex min-h-0 flex-1 flex-col">
+      <div aria-hidden className="haunt-stripe h-1 w-full shrink-0 opacity-70" />
+      <header className="flex shrink-0 items-start justify-between gap-3 border-b border-bone/10 p-4">
         <div className="min-w-0">
           <p className="mb-1 font-mono text-[10px] tracking-[0.14em] text-candle uppercase">Inspector</p>
           <h2 className="truncate font-mono text-lg font-semibold text-bone">{basename}</h2>
@@ -151,7 +151,7 @@ function Body({
         </div>
       </header>
 
-      <div className="flex-1 space-y-6 p-4">
+      <div className="min-h-0 flex-1 space-y-6 overflow-y-auto overscroll-contain p-4">
         {seanceInsight && (
           <section aria-labelledby="seance-h">
             <h3 id="seance-h" className="mb-2 font-mono text-xs tracking-[0.12em] text-ash uppercase">
@@ -230,7 +230,7 @@ function Body({
         )}
       </div>
 
-      <footer className="flex flex-col gap-2 border-t border-bone/10 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <footer className="flex shrink-0 flex-col gap-2 border-t border-bone/10 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
         <Button onClick={() => setExorcising(true)} disabled={exorcised}>
           <Skull className="size-4" />
           {exorcised
@@ -339,10 +339,10 @@ export function InspectorDrawer({
         // Desktop: right rail
         'md:inset-y-3 md:right-3 md:left-auto md:w-[min(100%-1.5rem,26rem)] md:rounded-2xl',
         // Mobile: bottom sheet
-        'inset-x-0 bottom-0 max-md:h-[min(75dvh,36rem)] max-md:rounded-t-2xl max-md:border-x-0 max-md:border-b-0',
+        'inset-x-0 bottom-0 max-md:h-[min(72dvh,36rem)] max-md:rounded-t-2xl max-md:border-x-0 max-md:border-b-0 max-md:overscroll-contain',
         open
           ? 'translate-y-0 opacity-100 md:translate-x-0'
-          : 'pointer-events-none translate-y-8 opacity-0 md:translate-x-4 md:translate-y-0',
+          : 'pointer-events-none translate-y-full opacity-0 md:translate-x-4 md:translate-y-0',
       )}
     >
       <div

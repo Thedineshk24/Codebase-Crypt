@@ -13,6 +13,7 @@ const TEST_RE = new RegExp(
     String.raw`\.(?:test|spec|stories|story|bench)\.[^/]+$`,
     String.raw`(?:^|/)test_[^/]*\.py$`,
     String.raw`_test\.py$`,
+    String.raw`_test\.go$`,
     String.raw`(?:^|/)conftest\.py$`,
   ].join('|'),
 )

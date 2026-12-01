@@ -43,7 +43,7 @@ function ArtifactAction({
       aria-label={label}
       title={label}
       className={cn(
-        'inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-xs text-ash transition-transform duration-150 ease-out active:scale-[0.97] hover:bg-bone/10 hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle',
+        'inline-flex h-11 items-center gap-1.5 rounded-md px-2 text-xs text-ash transition-transform duration-150 ease-out active:scale-[0.97] hover:bg-bone/10 hover:text-bone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle sm:h-8',
         className,
       )}
       {...props}
@@ -56,7 +56,7 @@ function ArtifactAction({
 
 function ArtifactClose({ className, label = 'Close', ...props }: React.ComponentProps<'button'> & { label?: string }) {
   return (
-    <ArtifactAction label={label} icon={X} className={cn('w-8 justify-center px-0', className)} {...props} />
+    <ArtifactAction label={label} icon={X} className={cn('w-11 justify-center px-0 sm:w-8', className)} {...props} />
   )
 }
 

@@ -72,6 +72,25 @@ export function CryptExplorer({
     router.replace(next, { scroll: false })
   }, [selected, filter, data.owner, data.repo, router])
 
+  // "/" focuses search unless the user is already typing or a dialog is open.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
+      const target = e.target
+      if (
+        target instanceof HTMLElement &&
+        (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)
+      ) {
+        return
+      }
+      if (document.querySelector('dialog[open]')) return
+      e.preventDefault()
+      document.getElementById('crypt-search')?.focus()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
+
   const highlightedIds = useMemo(
     () => matchNodes(view.nodes, filter, query),
     [view.nodes, filter, query],
@@ -119,7 +138,7 @@ export function CryptExplorer({
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col items-start gap-2 p-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:p-4">
         <Link
           href="/"
-          className="pointer-events-auto inline-flex items-center gap-2 rounded-md border border-candle/25 bg-stone/95 px-2.5 py-1.5 text-sm text-ash transition-colors duration-150 ease-[ease] hover:border-candle/50 hover:text-candle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
+          className="pointer-events-auto inline-flex min-h-10 items-center gap-2 rounded-md border border-candle/25 bg-stone/95 px-2.5 py-1.5 text-sm text-ash transition-colors duration-150 ease-[ease] hover:border-candle/50 hover:text-candle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
         >
           <HalloweenPumpkin className="size-4" />
           ← Crypt gates
@@ -154,8 +173,8 @@ export function CryptExplorer({
           onShowWorsened={showWorsened}
         />
       </div>
-      <p className="pointer-events-none absolute bottom-3 left-3 z-10 hidden rounded-md border border-bone/10 bg-stone/90 px-2.5 py-1.5 font-mono text-[11px] tracking-wide text-ash uppercase sm:block">
-        Light = Haunting · click a file to inspect
+      <p className="pointer-events-none absolute bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-20 z-10 hidden rounded-md border border-bone/10 bg-stone/90 px-2.5 py-1.5 font-mono text-[11px] tracking-wide text-ash uppercase sm:block">
+        / search · click a file
       </p>
       <InspectorDrawer
         owner={data.owner}

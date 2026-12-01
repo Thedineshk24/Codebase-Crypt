@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { Check, Copy, Download } from 'lucide-react'
+import { Button } from '@/components/ui/button'
 import { Dialog } from '@/components/ui/dialog'
+import { Input } from '@/components/ui/input'
 import {
   Artifact,
   ArtifactAction,
@@ -15,6 +17,18 @@ import {
 } from '@/components/ui/artifact'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { buildFallbackSpec, type ExorciseMetrics, type ExorciseSpec } from '@/lib/exorcise-fallback'
+import {
+  canPickDirectory,
+  detectKiroDesktop,
+  joinAbsolute,
+  kiroOpenFileUrl,
+  kiroRootPlaceholder,
+  loadKiroRoot,
+  pickWorkspaceDirectory,
+  saveKiroRoot,
+  specFolder,
+  writeSpecBundle,
+} from '@/lib/kiro-link'
 import { buildSpecZip, slugify } from '@/lib/zip'
 
 type Source = 'gemini' | 'fallback'
@@ -62,6 +76,18 @@ function Body({
   const [tab, setTab] = useState<TabKey>('requirements')
   const [copied, setCopied] = useState(false)
   const [downloadError, setDownloadError] = useState(false)
+  const [kiroRoot, setKiroRoot] = useState(loadKiroRoot)
+  const [kiroOs] = useState(() =>
+    detectKiroDesktop(
+      typeof navigator === 'undefined'
+        ? undefined
+        : { userAgent: navigator.userAgent, platform: navigator.platform },
+    ),
+  )
+  const [wroteFolder, setWroteFolder] = useState<string | null>(null)
+  const [kiroNote, setKiroNote] = useState<string | null>(null)
+  const [kiroError, setKiroError] = useState<string | null>(null)
+  const [writing, setWriting] = useState(false)
   const [ritualLine, setRitualLine] = useState(0)
   const copyTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const metricsRef = useRef(metrics)
@@ -147,6 +173,39 @@ function Body({
     }
   }
 
+  const requirementsUrl = (() => {
+    if (!wroteFolder) return null
+    const full = joinAbsolute(kiroRoot, ...wroteFolder.split('/'), 'requirements.md')
+    return full ? kiroOpenFileUrl(full) : null
+  })()
+
+  const writeForKiro = async () => {
+    if (!result) return
+    setKiroError(null)
+    setKiroNote(null)
+    if (!canPickDirectory()) {
+      setWroteFolder(specFolder(slug))
+      setKiroNote(
+        'This browser can’t write into a local folder. Download the zip, unzip it at the repo root, then open the file in Kiro.',
+      )
+      return
+    }
+    try {
+      setWriting(true)
+      const root = await pickWorkspaceDirectory()
+      const folder = await writeSpecBundle(root, slug, result.spec)
+      setWroteFolder(folder)
+      setKiroNote(
+        'Wrote the spec bundle. If Kiro already has this folder open, it shows up under Specs. Otherwise open requirements.md below.',
+      )
+    } catch (err) {
+      if (err instanceof DOMException && err.name === 'AbortError') return
+      setKiroError('Couldn’t write the spec into that folder.')
+    } finally {
+      setWriting(false)
+    }
+  }
+
   const download = async () => {
     if (!result) return
     setDownloadError(false)
@@ -179,7 +238,7 @@ function Body({
   }
 
   return (
-    <Artifact>
+    <Artifact className="max-md:h-full max-md:max-h-none max-md:rounded-none">
       <ArtifactHeader>
         <div className="min-w-0">
           <ArtifactTitle>{title}</ArtifactTitle>
@@ -213,6 +272,50 @@ function Body({
           ))}
         </Tabs>
         {downloadError && <p role="alert" className="mt-3 text-xs text-ember">Could not build the zip.</p>}
+        <div className="mt-4 rounded-xl border border-bone/10 p-3">
+          <p className="text-sm font-medium text-bone">Open in Kiro</p>
+          <p className="mt-1 text-xs leading-relaxed text-ash">
+            Kiro IDE on macOS, Windows, and Linux opens a file that is already on disk (
+            <span className="font-mono">kiro://file/…</span>). Pick your local clone and we write{' '}
+            <span className="font-mono">{specFolder(slug)}</span>. Paste the full path the way that computer
+            writes it.
+          </p>
+          <Button type="button" className="mt-3" onClick={writeForKiro} disabled={writing}>
+            {writing ? 'Writing spec…' : 'Write spec to folder'}
+          </Button>
+          {wroteFolder && (
+            <label className="mt-3 block text-xs text-ash">
+              Full path of that folder
+              <Input
+                className="mt-1 h-11 font-mono text-base sm:h-9 sm:text-sm"
+                value={kiroRoot}
+                spellCheck={false}
+                placeholder={kiroRootPlaceholder(kiroOs)}
+                onChange={(e) => {
+                  setKiroRoot(e.target.value)
+                  saveKiroRoot(e.target.value)
+                }}
+              />
+            </label>
+          )}
+          {requirementsUrl && (
+            <a
+              href={requirementsUrl}
+              className="mt-3 inline-flex h-10 items-center justify-center rounded-md border border-bone/20 px-4 text-sm font-medium text-bone transition-transform duration-150 ease-out active:scale-[0.97] hover:border-candle/40 hover:bg-bone/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-candle"
+            >
+              Open requirements.md in Kiro
+            </a>
+          )}
+          {wroteFolder && !requirementsUrl && (
+            <p className="mt-2 text-xs text-ash">Enter that folder’s full path to build the Kiro link.</p>
+          )}
+          {kiroNote && <p className="mt-2 text-xs text-ash">{kiroNote}</p>}
+          {kiroError && (
+            <p role="alert" className="mt-2 text-xs text-ember">
+              {kiroError}
+            </p>
+          )}
+        </div>
       </ArtifactContent>
     </Artifact>
   )
@@ -240,7 +343,7 @@ export function ExorciseModal({
       open={open}
       onClose={onClose}
       label="Exorcise with Kiro Spec"
-      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none"
+      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:m-0 max-md:h-[100dvh] max-md:max-h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none max-md:pt-[env(safe-area-inset-top)] max-md:pb-[env(safe-area-inset-bottom)]"
     >
       {/* Mounted only while open so each opening starts in the loading state. */}
       {open && (

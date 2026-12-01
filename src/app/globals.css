@@ -38,6 +38,14 @@
   }
 }
 
+@custom-variant group-hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:is(:where(.group):hover *) {
+      @slot;
+    }
+  }
+}
+
 /* Display type: 24 px and up only (title, Haunting Grade, headings, modal titles). */
 @utility type-display {
   font-family: var(--font-display);
@@ -53,6 +61,7 @@
 
 html {
   color-scheme: dark;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -60,6 +69,18 @@ body {
   color: var(--color-bone);
   font-family: var(--font-sans);
   line-height: 1.5;
+}
+
+/* Press feedback is :active. Kill the browser's gray tap flash and the 300ms delay. */
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+[role="button"] {
+  user-select: none;
 }
 
 ::selection {
@@ -86,6 +107,32 @@ body {
   border: 1px solid color-mix(in srgb, var(--color-bone) 10%, transparent);
   border-radius: 6px;
   overflow: hidden;
+}
+/* Keep zoom off the home indicator. The minimap is a desktop overview. */
+.react-flow__panel.react-flow__controls,
+.react-flow__panel.react-flow__minimap {
+  margin: 0;
+}
+.react-flow__controls {
+  left: max(0.75rem, env(safe-area-inset-left));
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+.react-flow__minimap {
+  right: max(0.75rem, env(safe-area-inset-right));
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+@media (max-width: 639px) {
+  .react-flow__minimap { display: none; }
+}
+@media (pointer: coarse) {
+  .react-flow__controls-button {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .react-flow__controls-button svg {
+    max-width: 1rem;
+    max-height: 1rem;
+  }
 }
 
 /* Haunting glow. The light is a static shadow on a pseudo-element; only its
