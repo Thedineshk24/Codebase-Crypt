@@ -3,7 +3,7 @@ import { HalloweenPumpkin } from '@/components/HalloweenDecor'
 
 export function SiteFooter() {
   return (
-    <footer className="relative z-10 border-t border-bone/10 bg-stone/40">
+    <footer className="relative z-10 border-t border-bone/10 bg-stone/40 pb-[env(safe-area-inset-bottom)]">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-12 sm:flex-row sm:items-end sm:justify-between sm:px-6">
         <div className="max-w-md">
           <div className="mb-3 flex items-center gap-2 text-bone">

@@ -202,13 +202,23 @@ export function CryptMap({
         <MiniMap
           pannable
           zoomable
+          style={{
+            right: 'max(0.75rem, env(safe-area-inset-right))',
+            bottom: 'max(0.75rem, env(safe-area-inset-bottom))',
+          }}
           nodeColor={(n) =>
             n.type === 'file'
               ? TYPE_COLOR[(n.data as FileData).node.type]
               : 'var(--color-stone)'
           }
         />
-        <Controls showInteractive={false} />
+        <Controls
+          showInteractive={false}
+          style={{
+            left: 'max(0.75rem, env(safe-area-inset-left))',
+            bottom: 'max(0.75rem, env(safe-area-inset-bottom))',
+          }}
+        />
         <Background color="var(--color-raised)" bgColor="var(--color-void)" gap={24} />
       </ReactFlow>
     </div>

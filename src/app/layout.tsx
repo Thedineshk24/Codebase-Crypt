@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Geist, JetBrains_Mono } from "next/font/google";
 import { SITE_NAME, SITE_TAGLINE, siteUrl } from "@/lib/site";
 import "./globals.css";
@@ -20,6 +20,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const base = siteUrl()
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#0B0712",
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(base),

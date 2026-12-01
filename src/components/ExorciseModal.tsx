@@ -238,7 +238,7 @@ function Body({
   }
 
   return (
-    <Artifact>
+    <Artifact className="max-md:h-full max-md:max-h-none max-md:rounded-none">
       <ArtifactHeader>
         <div className="min-w-0">
           <ArtifactTitle>{title}</ArtifactTitle>
@@ -287,7 +287,7 @@ function Body({
             <label className="mt-3 block text-xs text-ash">
               Full path of that folder
               <Input
-                className="mt-1 h-9 font-mono text-sm"
+                className="mt-1 h-11 font-mono text-base sm:h-9 sm:text-sm"
                 value={kiroRoot}
                 spellCheck={false}
                 placeholder={kiroRootPlaceholder(kiroOs)}
@@ -343,7 +343,7 @@ export function ExorciseModal({
       open={open}
       onClose={onClose}
       label="Exorcise with Kiro Spec"
-      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none"
+      className="inset-0 m-auto w-[min(48rem,calc(100vw-2rem))] max-w-none max-md:m-0 max-md:h-[100dvh] max-md:max-h-[100dvh] max-md:w-full max-md:max-w-none max-md:rounded-none max-md:pt-[env(safe-area-inset-top)] max-md:pb-[env(safe-area-inset-bottom)]"
     >
       {/* Mounted only while open so each opening starts in the loading state. */}
       {open && (
