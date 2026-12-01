@@ -60,19 +60,19 @@ export default function Home() {
       <main className="relative flex-1 overflow-x-hidden">
         {/* Static atmosphere only — infinite fog/bat/flicker loops were AI slop + jank. */}
         <div aria-hidden className="halloween-fog absolute inset-x-0 top-[28rem] h-80 opacity-70" />
-        <HalloweenMoon className="pointer-events-none absolute top-10 right-6 size-20 opacity-70 sm:top-16 sm:right-16 sm:size-28" />
-        <HalloweenBat className="pointer-events-none absolute top-28 left-4 size-12 text-ash/50 sm:left-20 sm:size-16" />
+        <HalloweenMoon className="pointer-events-none absolute top-16 right-16 hidden size-28 opacity-70 sm:block" />
+        <HalloweenBat className="pointer-events-none absolute top-28 left-20 hidden size-16 text-ash/50 sm:block" />
 
         {/* Hero — intentionally tall */}
         <section
           id="summon"
-          className="relative z-10 mx-auto flex min-h-[88vh] w-full max-w-6xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 sm:py-28"
+          className="relative z-10 mx-auto flex min-h-[70svh] w-full max-w-6xl flex-col items-center justify-center px-4 py-12 text-center sm:min-h-[88vh] sm:px-6 sm:py-28"
         >
-          <div className="mb-6 flex items-center gap-2 rounded-full border border-candle/35 bg-stone/80 px-4 py-1.5 text-xs font-medium tracking-[0.14em] text-candle uppercase">
-            <HalloweenPumpkin className="size-5" />
+          <div className="mb-6 flex max-w-full items-center gap-2 rounded-full border border-candle/35 bg-stone/80 px-3 py-1.5 text-center text-[11px] font-medium tracking-[0.12em] text-candle uppercase sm:px-4 sm:text-xs sm:tracking-[0.14em]">
+            <HalloweenPumpkin className="size-5 shrink-0" />
             Kiroween costume contest
           </div>
-          <h1 className="type-display max-w-4xl text-6xl text-bone sm:text-8xl lg:text-9xl">
+          <h1 className="type-display max-w-4xl text-balance text-5xl text-bone sm:text-7xl lg:text-8xl">
             Walk any repo as a{" "}
             <span className="text-candle">haunted crypt</span>
           </h1>
