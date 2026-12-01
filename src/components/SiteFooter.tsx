@@ -15,7 +15,7 @@ export function SiteFooter() {
             inspect Hauntings, and Exorcise them into a Kiro spec bundle.
           </p>
           <p className="mt-4 text-sm text-ash">
-            Made in love by{' '}
+            Built by{' '}
             <a
               href="https://x.com/thedineshk24"
               target="_blank"
