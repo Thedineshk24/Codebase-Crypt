@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
-import { usePathname, useRouter } from 'next/navigation'
+import { useRouter } from 'next/navigation'
 import { HalloweenPumpkin } from '@/components/HalloweenDecor'
 import { CryptMap } from '@/components/CryptMap'
 import { HUD } from '@/components/HUD'
@@ -23,7 +23,6 @@ export function CryptExplorer({
   initialFilter?: EntityFilter
 }) {
   const router = useRouter()
-  const pathname = usePathname()
   const [filter, setFilter] = useState<EntityFilter>(initialFilter)
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<CryptNode | null>(() => {
