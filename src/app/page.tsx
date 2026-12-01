@@ -15,7 +15,7 @@ const HAUNTINGS = [
     name: "Ghost",
     color: "text-spectral border-spectral/40",
     glow: "crypt-glow crypt-glow-spectral",
-    body: "Nothing imports it, and nobody has touched it lately — likely dead code waiting in the dark.",
+    body: "Nothing else references it, and nobody has touched it lately — likely dead code waiting in the dark.",
     metric: "0 inbound refs + stale edits",
   },
   {
@@ -38,7 +38,7 @@ const RITUAL = [
   {
     step: "01",
     title: "Summon",
-    body: "Paste a public GitHub URL. We map the tree, commit spirits, and Haunting Scores into a Crypt.",
+    body: "Paste a public GitHub URL. We map the tree, follow references where a detector exists, and score each file.",
   },
   {
     step: "02",
@@ -153,6 +153,34 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+
+            <div className="mt-14 border-t border-bone/10 pt-10">
+              <h3 className="type-display text-3xl text-bone sm:text-4xl">
+                A Ghost only where a detector can prove it
+              </h3>
+              <p className="mt-3 max-w-2xl text-ash">
+                Some languages name the file they use. Others call a type and never import the file.
+                We follow both. If a language has no detector, the Crypt says so and marks no Ghosts.
+              </p>
+              <dl className="mt-8 grid gap-4 md:grid-cols-2">
+                <div className="rounded-2xl border border-bone/10 bg-void/40 px-5 py-5">
+                  <dt className="font-mono text-xs tracking-[0.14em] text-spectral uppercase">Import graph</dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-bone">
+                    JavaScript and TypeScript, Python, Go, Rust, PHP, Dart, Ruby, and C/C++ headers.
+                  </dd>
+                </div>
+                <div className="rounded-2xl border border-bone/10 bg-void/40 px-5 py-5">
+                  <dt className="font-mono text-xs tracking-[0.14em] text-spectral uppercase">Name search</dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-bone">
+                    Java, Kotlin, C#, Swift, Scala, Elixir, and Rails app code.
+                  </dd>
+                </div>
+              </dl>
+              <p className="mt-4 max-w-2xl text-sm text-ash">
+                Go counts a whole package, and <span className="font-mono text-bone/80">package main</span> is never a Ghost.
+                C and C++ source files are never Ghosts. Rails controllers, jobs, mailers, and channels are never Ghosts.
+              </p>
+            </div>
           </div>
         </section>
 
