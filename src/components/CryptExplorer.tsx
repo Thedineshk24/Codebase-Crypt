@@ -1,6 +1,6 @@
 'use client'
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { HalloweenPumpkin } from '@/components/HalloweenDecor'
@@ -36,8 +36,6 @@ export function CryptExplorer({
   const frameCount = seance.frames.length
   const [seanceIndex, setSeanceIndex] = useState(() => Math.max(0, frameCount - 1))
   const [playing, setPlaying] = useState(false)
-  const seanceIndexRef = useRef(seanceIndex)
-  seanceIndexRef.current = seanceIndex
   const [revealing, setRevealing] = useState(() => {
     if (typeof window === 'undefined') return true
     return !window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -50,17 +48,14 @@ export function CryptExplorer({
   }, [revealing])
 
   useEffect(() => {
-    if (!playing) return
-    if (frameCount < 2) return
-    const id = window.setInterval(() => {
-      if (seanceIndexRef.current >= frameCount - 1) {
-        setPlaying(false)
-        return
-      }
-      setSeanceIndex((i) => Math.min(frameCount - 1, i + 1))
+    if (!playing || frameCount < 2 || seanceIndex >= frameCount - 1) return
+    const id = window.setTimeout(() => {
+      const next = Math.min(frameCount - 1, seanceIndex + 1)
+      setSeanceIndex(next)
+      if (next >= frameCount - 1) setPlaying(false)
     }, 800)
-    return () => window.clearInterval(id)
-  }, [playing, frameCount])
+    return () => window.clearTimeout(id)
+  }, [playing, frameCount, seanceIndex])
 
   const view = useMemo(() => projectSeance(data, seanceIndex), [data, seanceIndex])
   const worsened = useMemo(() => mostWorsened(seance, data.nodes), [seance, data.nodes])
