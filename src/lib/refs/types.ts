@@ -2,8 +2,8 @@
  * Shared types for the reference scan (ADR 0001).
  *
  * A detector reads one source file and reports which repo files it references.
- * Import-graph detectors (JS/TS, Python here; Go, Rust, PHP, Dart, Ruby, C/C++ in #17)
- * resolve specifiers to repo paths. Name-search detectors (#18) implement `declares`
+ * Import-graph detectors (JS/TS, Python, Go, Rust, PHP, Dart, Ruby, C/C++)
+ * resolve specifiers to repo paths. Name-search detectors implement `declares`
  * so the scan can build `RepoContext.declarations`, then resolve used names to the
  * declaring paths in `detect`.
  */
@@ -79,6 +79,12 @@ export interface ReferenceDetector {
    * inbound references may be a Ghost. Files no detector covers are never Ghosts.
    */
   covers(path: string): boolean
+  /**
+   * When set, a fetched body can refuse Ghost eligibility even though `covers` is true
+   * (Go `package main`, or a name-search file that declares no recognizable names).
+   * A missing body is treated as not eligible.
+   */
+  ghostCandidate?(path: string, body: string): boolean
   /** Optional first pass for name-search detectors: top-level names declared in `path`. */
   declares?(path: string, body: string): string[]
   detect(path: string, body: string, ctx: RepoContext): DetectorResult
