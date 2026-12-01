@@ -20,6 +20,8 @@ Optional env (see `.env.example`):
 - `GITHUB_TOKEN` — raises GitHub API rate limits for live Summons
 - `GOOGLE_GENERATIVE_AI_API_KEY` — powers Exorcise via Gemini (falls back to a template otherwise)
 
+After Exorcise, **Write spec to folder** saves `.kiro/specs/exorcise-…` into a local clone (Chromium). Paste that folder’s full path and **Open requirements.md in Kiro** uses `kiro://file/…`. Kiro has to be installed; the link cannot carry the spec text itself.
+
 ## Scripts
 
 | Command | Purpose |

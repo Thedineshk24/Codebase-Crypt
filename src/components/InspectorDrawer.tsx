@@ -70,25 +70,25 @@ function Body({
   onClose: () => void
   onExorcised: (nodeId: string) => void
 }) {
-  const [info, setInfo] = useState<FileInfo | null>(null)
+  const synthetic = isSyntheticDemo(owner, repo)
+  const githubHref = githubFileUrl(owner, repo, node.path)
+  const [info, setInfo] = useState<FileInfo | null>(() =>
+    synthetic
+      ? {
+          loc: node.metrics.loc ?? 0,
+          todoCount: node.metrics.todoCount ?? 0,
+          todoLines: [],
+          imports: [],
+        }
+      : null,
+  )
   const [failed, setFailed] = useState(false)
   const [exorcising, setExorcising] = useState(false)
   const [copiedLink, setCopiedLink] = useState(false)
-  const synthetic = isSyntheticDemo(owner, repo)
-  const githubHref = githubFileUrl(owner, repo, node.path)
 
   useEffect(() => {
-    // Story fixtures have no real GitHub source — use embedded metrics.
-    if (synthetic) {
-      setInfo({
-        loc: node.metrics.loc ?? 0,
-        todoCount: node.metrics.todoCount ?? 0,
-        todoLines: [],
-        imports: [],
-      })
-      setFailed(false)
-      return
-    }
+    // Story fixtures have no real GitHub source — metrics are embedded on the node.
+    if (synthetic) return
 
     const controller = new AbortController()
     const qs = new URLSearchParams({ owner, repo, path: node.path })
