@@ -2,29 +2,85 @@ import type { ExorciseSpec } from '@/lib/exorcise-fallback'
 
 const PATH_KEY = 'codebase-crypt:kiro-root'
 
-/** Kiro IDE registers `kiro://` and opens an existing local file. It cannot receive file contents in the URL. */
-export function kiroOpenFileUrl(absolutePath: string): string | null {
-  const raw = absolutePath.trim()
-  if (!raw || /^[a-z][a-z0-9+.-]*:\/\//i.test(raw)) return null
+/** Desktop OSes that ship the Kiro IDE. The URL scheme is the same; the path text is not. */
+export type KiroDesktop = 'macos' | 'windows' | 'linux'
 
-  const unix = raw.replace(/\\/g, '/')
-  if (/^[A-Za-z]:\//.test(unix)) return `kiro://file/${unix}`
-  if (unix.startsWith('/')) return `kiro://file${unix}`
+export function detectKiroDesktop(input?: { userAgent?: string; platform?: string }): KiroDesktop {
+  const blob = `${input?.platform ?? ''} ${input?.userAgent ?? ''}`.toLowerCase()
+  if (blob.includes('win')) return 'windows'
+  if (blob.includes('mac') || blob.includes('iphone') || blob.includes('ipad')) return 'macos'
+  return 'linux'
+}
+
+export function kiroRootPlaceholder(os: KiroDesktop): string {
+  if (os === 'windows') return 'C:\\Users\\you\\repo'
+  if (os === 'linux') return '/home/you/repo'
+  return '/Users/you/repo'
+}
+
+function unquote(raw: string): string {
+  const t = raw.trim()
+  if ((t.startsWith('"') && t.endsWith('"')) || (t.startsWith("'") && t.endsWith("'"))) {
+    return t.slice(1, -1).trim()
+  }
+  return t
+}
+
+/**
+ * Absolute path Kiro can open: macOS/Linux (`/Users`, `/home`, `/Volumes`),
+ * Windows drives (`C:\` or `C:/`), UNC (`\\server\share`), or a `file://` URL.
+ */
+export function normalizeAbsolute(input: string): string | null {
+  let raw = unquote(input)
+  if (!raw) return null
+
+  if (/^file:/i.test(raw)) {
+    try {
+      const url = new URL(raw)
+      raw = decodeURIComponent(url.pathname)
+      if (/^\/[A-Za-z]:\//.test(raw)) raw = raw.slice(1)
+    } catch {
+      return null
+    }
+  }
+
+  if (/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)) return null
+
+  const slashed = raw.replace(/\\/g, '/')
+  if (slashed.startsWith('//') && slashed.length > 2) return slashed.replace(/\/+$/, '')
+  if (/^[A-Za-z]:\//.test(slashed)) return slashed.replace(/\/+$/, '')
+  if (slashed.startsWith('/') && slashed.length > 1) return slashed.replace(/\/+$/, '')
   return null
 }
 
-export function isAbsolutePath(path: string): boolean {
-  const p = path.trim()
-  return p.startsWith('/') || /^[A-Za-z]:[\\/]/.test(p)
+function encodeKiroPath(normalized: string): string {
+  return normalized
+    .split('/')
+    .map((seg) => (seg === '' || /^[A-Za-z]:$/.test(seg) ? seg : encodeURIComponent(seg)))
+    .join('/')
 }
 
-/** Join an absolute repo root with spec-relative segments, keeping the root's slash style. */
+/** Kiro IDE registers `kiro://` on macOS, Windows, and Linux and opens an existing local file. */
+export function kiroOpenFileUrl(absolutePath: string): string | null {
+  const normalized = normalizeAbsolute(absolutePath)
+  if (!normalized) return null
+  const encoded = encodeKiroPath(normalized)
+  return encoded.startsWith('/') ? `kiro://file${encoded}` : `kiro://file/${encoded}`
+}
+
+export function isAbsolutePath(path: string): boolean {
+  return normalizeAbsolute(path) !== null
+}
+
+/** Join an absolute repo root with spec-relative segments. */
 export function joinAbsolute(root: string, ...parts: string[]): string | null {
-  const trimmed = root.trim()
-  if (!isAbsolutePath(trimmed)) return null
-  const sep = trimmed.includes('\\') && !trimmed.includes('/') ? '\\' : '/'
-  const base = trimmed.replace(/[\\/]+$/, '')
-  return [base, ...parts].join(sep)
+  const normalized = normalizeAbsolute(root)
+  if (!normalized) return null
+  const typed = unquote(root)
+  const windows = /^[A-Za-z]:[\\/]/.test(typed) || typed.startsWith('\\\\')
+  if (!windows) return [normalized, ...parts].join('/')
+  const base = typed.replace(/[\\/]+$/, '')
+  return [base, ...parts].join('\\')
 }
 
 export function specFolder(slug: string): string {

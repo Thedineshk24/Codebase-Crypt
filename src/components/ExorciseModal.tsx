@@ -19,8 +19,10 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { buildFallbackSpec, type ExorciseMetrics, type ExorciseSpec } from '@/lib/exorcise-fallback'
 import {
   canPickDirectory,
+  detectKiroDesktop,
   joinAbsolute,
   kiroOpenFileUrl,
+  kiroRootPlaceholder,
   loadKiroRoot,
   pickWorkspaceDirectory,
   saveKiroRoot,
@@ -75,6 +77,13 @@ function Body({
   const [copied, setCopied] = useState(false)
   const [downloadError, setDownloadError] = useState(false)
   const [kiroRoot, setKiroRoot] = useState(loadKiroRoot)
+  const [kiroOs] = useState(() =>
+    detectKiroDesktop(
+      typeof navigator === 'undefined'
+        ? undefined
+        : { userAgent: navigator.userAgent, platform: navigator.platform },
+    ),
+  )
   const [wroteFolder, setWroteFolder] = useState<string | null>(null)
   const [kiroNote, setKiroNote] = useState<string | null>(null)
   const [kiroError, setKiroError] = useState<string | null>(null)
@@ -266,9 +275,10 @@ function Body({
         <div className="mt-4 rounded-xl border border-bone/10 p-3">
           <p className="text-sm font-medium text-bone">Open in Kiro</p>
           <p className="mt-1 text-xs leading-relaxed text-ash">
-            Kiro can open a file that is already on disk (<span className="font-mono">kiro://file/…</span>), not
-            the spec text itself. Pick your local clone and we write{' '}
-            <span className="font-mono">{specFolder(slug)}</span>.
+            Kiro IDE on macOS, Windows, and Linux opens a file that is already on disk (
+            <span className="font-mono">kiro://file/…</span>). Pick your local clone and we write{' '}
+            <span className="font-mono">{specFolder(slug)}</span>. Paste the full path the way that computer
+            writes it.
           </p>
           <Button type="button" className="mt-3" onClick={writeForKiro} disabled={writing}>
             {writing ? 'Writing spec…' : 'Write spec to folder'}
@@ -280,7 +290,7 @@ function Body({
                 className="mt-1 h-9 font-mono text-sm"
                 value={kiroRoot}
                 spellCheck={false}
-                placeholder="/Users/you/repo"
+                placeholder={kiroRootPlaceholder(kiroOs)}
                 onChange={(e) => {
                   setKiroRoot(e.target.value)
                   saveKiroRoot(e.target.value)
