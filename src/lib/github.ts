@@ -92,6 +92,8 @@ export interface CommitInfo {
   daysSinceLastEdit: number
   /** false when per-file history could not be fetched (REST fallback); metrics are placeholders */
   historyAvailable?: boolean
+  /** Commit timestamps in ms (newest sample, up to 20). Present only when per-file history loaded. */
+  commitDates?: number[]
 }
 
 export async function fetchCommitHistory(
@@ -153,14 +155,17 @@ export async function fetchCommitHistory(
         }
 
         const nodes: Array<{ committedDate: string }> = historyData.nodes ?? []
-        const commits90d = nodes.filter(n => new Date(n.committedDate) >= ninetyDaysAgo).length
+        const commitDates = nodes
+          .map((n) => Date.parse(n.committedDate))
+          .filter((t) => !Number.isNaN(t))
+        const commits90d = commitDates.filter((t) => t >= ninetyDaysAgo.getTime()).length
 
-        const latestDate = nodes.length > 0 ? new Date(nodes[0].committedDate) : null
+        const latestDate = commitDates.length > 0 ? Math.max(...commitDates) : null
         const daysSinceLastEdit = latestDate
-          ? Math.floor((now - latestDate.getTime()) / (1000 * 60 * 60 * 24))
+          ? Math.floor((now - latestDate) / (1000 * 60 * 60 * 24))
           : 365
 
-        result.set(path, { commits90d, daysSinceLastEdit })
+        result.set(path, { commits90d, daysSinceLastEdit, historyAvailable: true, commitDates })
       })
     }))
 

@@ -6,11 +6,11 @@ Halloween / Kiroween costume-contest UI: purple night, pumpkin candlelight, ecto
 
 **Live:** [codebase-crypt.vercel.app](https://codebase-crypt.vercel.app)
 
-**Start here:** the story demo [`codebase-crypt/haunted-checkout`](https://codebase-crypt.vercel.app/crypt/codebase-crypt/haunted-checkout?file=src%2Fcheckout.ts&filter=cursed-relic) (63 files, grade Haunted) — opens on the Cursed Relic `checkout.ts`. Deep links support `?file=` and `?filter=`.
+**Start here:** the story demo [`codebase-crypt/haunted-checkout`](https://codebase-crypt.vercel.app/crypt/codebase-crypt/haunted-checkout?file=src%2Fcheckout.ts&filter=cursed-relic) (63 files, grade Haunted) — opens on the Cursed Relic `checkout.ts`. Deep links support `?file=` and `?filter=`. That crypt also has a **Séance**: play or scrub a scripted 12-week arc. Live Summons with `GITHUB_TOKEN` replay real commit heat instead.
 
 ## A minute in the Crypt
 
-1. Open the [story crypt](https://codebase-crypt.vercel.app/crypt/codebase-crypt/haunted-checkout?file=src%2Fcheckout.ts&filter=cursed-relic). The grade is Haunted. The lit file is `src/checkout.ts`.
+1. Open the [story crypt](https://codebase-crypt.vercel.app/crypt/codebase-crypt/haunted-checkout?file=src%2Fcheckout.ts&filter=cursed-relic). The grade is Haunted. The lit file is `src/checkout.ts`. Scrub the Séance to watch the 12-week arc.
 2. Read the inspector: churn, TODOs, and the Haunting Score are the reasons it is a Cursed Relic.
 3. Choose **Exorcise with Kiro Spec**. The bundle is `requirements.md`, `design.md`, and `tasks.md`. Copy it, download the zip, or write it into a local clone and open `requirements.md` in Kiro.
 4. Or Summon a real repository: `expressjs/express`. Demo crypts are fixtures, so they open without a GitHub call. A live Summon reads the public tree.

@@ -224,8 +224,8 @@ export default function Home() {
               Or visit a demo crypt
             </h2>
             <p className="mt-4 mb-10 max-w-2xl text-base text-ash sm:text-lg">
-              Pre-mapped fixtures load instantly — no GitHub token required. Pick one and start
-              filtering Hauntings.
+              Pre-mapped fixtures load instantly — no GitHub token required. The haunted-checkout
+              story crypt includes a Séance: scrub twelve weeks and watch Hauntings ignite.
             </p>
             <DemoCryptCards />
           </div>

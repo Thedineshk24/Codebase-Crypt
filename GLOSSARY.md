@@ -54,6 +54,10 @@ _Avoid_: Repo score, health grade
 To analyze a repository and open its Crypt.
 _Avoid_: Scan, import, load
 
+**Séance**:
+To replay how a Crypt's Hauntings changed across sampled moments (commit heat, or a labeled story arc on a fixture).
+_Avoid_: Timeline, history mode, playback, time travel
+
 **Exorcise**:
 To generate a spec bundle (requirements.md, design.md, tasks.md) that refactors one Haunting.
 _Avoid_: Fix, cleanse, generate spec

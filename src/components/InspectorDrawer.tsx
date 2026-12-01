@@ -8,6 +8,7 @@ import { ArtifactClose } from '@/components/ui/artifact'
 import { ExorciseModal } from '@/components/ExorciseModal'
 import { absoluteCryptDeepLink } from '@/lib/crypt-url'
 import { githubFileUrl, isSyntheticDemo } from '@/lib/github-file-url'
+import type { SeanceInsight } from '@/lib/seance'
 import type { EntityFilter } from '@/lib/filter'
 import { rescoreWithTodos } from '@/lib/scoring'
 import { cn } from '@/lib/utils'
@@ -57,6 +58,8 @@ function Body({
   owner,
   repo,
   node,
+  present,
+  seanceInsight,
   filter,
   exorcised,
   onClose,
@@ -65,6 +68,9 @@ function Body({
   owner: string
   repo: string
   node: CryptNode
+  /** Today’s node — Exorcise always targets the live file, not a past frame. */
+  present: CryptNode | null
+  seanceInsight: SeanceInsight | null
   filter: EntityFilter
   exorcised: boolean
   onClose: () => void
@@ -146,6 +152,29 @@ function Body({
       </header>
 
       <div className="min-h-0 flex-1 space-y-6 overflow-y-auto overscroll-contain p-4">
+        {seanceInsight && (
+          <section aria-labelledby="seance-h">
+            <h3 id="seance-h" className="mb-2 font-mono text-xs tracking-[0.12em] text-ash uppercase">
+              Séance
+            </h3>
+            <dl>
+              <Row label="First haunted">{seanceInsight.firstHaunted}</Row>
+              <Row label="Peak score">
+                {seanceInsight.peakScore}
+                <span className="ml-2 text-ash">{seanceInsight.peakLabel}</span>
+              </Row>
+              <Row label="Since first sample">
+                {seanceInsight.delta > 0 ? `+${seanceInsight.delta}` : seanceInsight.delta}
+              </Row>
+            </dl>
+            {!seanceInsight.onToday && (
+              <p className="mt-2 text-xs text-ash">
+                Showing {seanceInsight.frameLabel}. Exorcise uses today’s file.
+              </p>
+            )}
+          </section>
+        )}
+
         {node.reasons.length > 0 && (
           <section aria-labelledby="reasons-h">
             <h3 id="reasons-h" className="mb-2 font-mono text-xs tracking-[0.12em] text-ash uppercase">Why it haunts</h3>
@@ -249,11 +278,11 @@ function Body({
         repo={repo}
         path={node.path}
         metrics={{
-          score,
-          type: node.type,
-          commits90d: node.metrics.commits90d,
-          loc: displayLoc,
-          todoCount: displayTodos,
+          score: present?.score ?? score,
+          type: present?.type ?? node.type,
+          commits90d: present?.metrics.commits90d ?? node.metrics.commits90d,
+          loc: present?.metrics.loc ?? displayLoc,
+          todoCount: present?.metrics.todoCount ?? displayTodos,
         }}
         onClose={() => setExorcising(false)}
         onComplete={markDone}
@@ -270,6 +299,8 @@ export function InspectorDrawer({
   owner,
   repo,
   node,
+  present = null,
+  seanceInsight = null,
   filter = 'all',
   exorcised = false,
   onClose,
@@ -278,6 +309,8 @@ export function InspectorDrawer({
   owner: string
   repo: string
   node: CryptNode | null
+  present?: CryptNode | null
+  seanceInsight?: SeanceInsight | null
   filter?: EntityFilter
   exorcised?: boolean
   onClose: () => void
@@ -322,6 +355,8 @@ export function InspectorDrawer({
           owner={owner}
           repo={repo}
           node={node}
+          present={present}
+          seanceInsight={seanceInsight}
           filter={filter}
           exorcised={exorcised}
           onClose={onClose}
