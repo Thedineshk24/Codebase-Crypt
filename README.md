@@ -63,7 +63,7 @@ Those specs, steering files, hooks, and property tests are the Kiro trail in the
 
 About 5–6 hours were spent building in the Kiro IDE, on the 4,000 hackathon credits, with Anthropic's frontier models, OpenAI's 5.6 family, and Grok 4.7 available. Another 3–4 hours had already gone into setting the project up. Most of the building happened in Cursor on mobile web. The IDE session kept hitting the limits below, and Cursor was where the work could continue.
 
-The Kiro IDE presented as VS Code with extensions and a modified UI, and that UI had bugs.
+It felt like using VS Code with a Kiro extension, not an AI-powered IDE like Cursor or Antigravity.
 
 ### What got in the way
 
