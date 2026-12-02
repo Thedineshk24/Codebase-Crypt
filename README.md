@@ -57,7 +57,35 @@ Property-based tests (`fast-check`) cover scoring and classification, filters, m
 
 Exorcise is the part a visitor runs. It turns one Haunting into a spec bundle, then `kiro://file/…` opens `requirements.md` in Kiro IDE on macOS, Windows, or Linux once that file is on disk.
 
-Kiro use on this project is those specs, steering files, hooks, and property tests, plus Exorcise opening a spec in Kiro IDE. The files in [`.kiro/skills/`](./.kiro/skills) are a vendored skill library. See [Pre-existing code](#pre-existing-code).
+Those specs, steering files, hooks, and property tests are the Kiro trail in the repo, and Exorcise still opens a spec in Kiro IDE. The files in [`.kiro/skills/`](./.kiro/skills) are a vendored skill library. See [Pre-existing code](#pre-existing-code).
+
+### Where the hours went
+
+About 5–6 hours were spent building in the Kiro IDE, on the 4,000 hackathon credits, with Anthropic's frontier models, OpenAI's 5.6 family, and Grok 4.7 available. Another 3–4 hours had already gone into setting the project up. Most of the building happened in Cursor on mobile web. The IDE session kept hitting the limits below, and Cursor was where the work could continue.
+
+The Kiro IDE presented as VS Code with extensions and a modified UI, and that UI had bugs.
+
+### What got in the way
+
+1. **Project understanding.** Indexing and codebase understanding were unreliable. The agent sometimes could not hold the project context.
+2. **Model reliability.** The selected model sometimes errored, and the session then fell back to a lower model in the same family. Sonnet 5.5 fell back to Sonnet 5.
+3. **Agent harness.** The harness around those frontier models was the limit: tool orchestration, error recovery, codebase awareness, and execution reliability.
+4. **Context management.** The IDE has no manual summarise or compact control. After a long stretch in the same chat, context use still sat around 27–37%.
+5. **Credits and model names.** Credit cost changes sharply with the model, and the differences are hard to predict before you send the turn. GPT 5.6 cost more credits than Opus 5.5 in some cases. Grok 4.7 is labelled a preview model in Kiro. The stable Grok 4.7 has already been in daily use for months. The name on the picker should match the model people already know.
+6. **Long-running tasks.** The workflow this project needed was: hand the work to an agent, close the laptop, and come back to progress. That is normal in Cursor. Kiro Cloud Sessions are the feature for it, and they were not part of this build.
+
+### What Kiro should learn
+
+The harness is the product. A frontier model pays off when the IDE around it understands the codebase, orchestrates tools, recovers from errors, manages context, and finishes work that outlives the laptop.
+
+From this build, that means:
+
+- Indexing the agent can actually use, so project context holds for the whole session.
+- A selected model that stays selected. A drop to a lower model in the same family should be a choice the user sees, with the name of the model that answered.
+- Tool calls that recover when a tool fails, and a turn that still finishes.
+- A manual summarise or compact control, including when the meter is only at 27–37%.
+- Credit cost shown before the turn, as plainly as Cursor shows it. Ship the stable model name. Grok 4.7 should not be labelled preview while that stable release is already what people use.
+- Long-running work that survives a closed laptop. Cloud Sessions should be the obvious way to leave a task running and pick it up later.
 
 ## Pre-existing code
 
